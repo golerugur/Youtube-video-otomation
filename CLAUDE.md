@@ -1,0 +1,85 @@
+# Video Otomasyon — proje beyni
+
+Uçtan uca video üretim otomasyonu. Orkestrasyon **n8n**'de çalışır; ajan takımı, "ikinci beyin" sayfası ve
+pixel görünümlü ajan paneli bu depoda yaşar. Bu dosya her oturumda ve her bağlam sıkıştırmasından sonra
+yeniden yüklenir: burada yazanlar sohbet geçmişinden daha güvenilirdir.
+
+## Değişmez kurallar
+
+1. **Dil.** Kullanıcıyla ve proje içeriklerinde Türkçe. Teknik kimlikler (model id, node adı, dosya yolu) özgün kalır.
+2. **Plan önce.** n8n workflow'ları ve web sayfaları, `docs/plan/index.html` içindeki iş akışı + wireframe'ler
+   kullanıcı tarafından onaylanmadan kurulmaz. Onay durumu aşağıdaki "Durum" bölümünde tutulur.
+3. **Higgsfield modeli onaya tabi.** Model seçimi kullanıcıya gerçek kredi maliyetiyle önerilir, onay beklenir.
+   Onay yoksa kredi harcayan üretim çağrısı (`generate_*`) yapılmaz. Ücretsiz fiyat tahmini (`estimate_*`) serbest.
+4. **Ajan paneli korunur.** `web/ajan-paneli/` altındaki dosyalar kullanıcıya aittir ve kullanıcı elle değiştirebilir.
+   Panele dokunmadan önce dosyaları **diskten oku**; hafızadan/özetten yeniden yazma. Her anlamlı değişiklikten
+   sonra git commit at. Kullanıcının oynayacağı ayarlar kodun başında ya da `web/ajan-paneli/ayarlar.js` içinde durur.
+5. **Gizli bilgi yok.** API anahtarı, token, şifre depoya, sohbete ya da workflow koduna yazılmaz.
+   Kullanıcı bunları n8n kimlik bilgilerine (Credentials) kendisi girer. `.env.example` yalnızca anahtar **adlarını** taşır.
+6. **İndirme/kurulum izne tabi.** Program kurmak (winget), üçüncü taraf skill ya da n8n topluluk node'u indirmek
+   için kullanıcıdan dosya adı + kaynak + boyut belirtilerek açık izin alınır.
+7. **Tek kaynak.** Ajan takımının tanımı yalnızca `ajanlar/takim.json` + `ajanlar/promptlar/` içindedir.
+   Panel, n8n ve `.claude/agents/` oradan türetilir; aynı bilgiyi iki yerde elle tutma.
+8. **Faz faz.** İş numaralı fazlarla yürür (aşağıda "Durum"). Yalnızca içinde bulunulan fazın işi yapılır.
+   Faz kapanış raporu verilip kullanıcı onaylamadan sonraki fazın dosyası, workflow'u, kurulumu ya da üretimi
+   başlatılmaz; hazırlık niteliğinde okuma ve araştırma serbesttir. "Faz" proje kurulum adımıdır, "aşama" tek
+   bir videonun üretim hattındaki adımdır.
+9. **İstemler ve yedek.** Kullanıcının her yeni istemi aynı turda, değiştirilmeden `docs/istemler.md` dosyasına
+   eklenir. Her anlamlı değişiklikten sonra `betikler/yedekle.ps1` çalıştırılır ve git commit atılır. Yedekler ve
+   git geçmişi silinmez, üzerine yazılmaz. Sıkıştırmadan sonra bir kuraldan ya da istemden emin değilsen
+   özete değil diskteki dosyalara bak; özet ile dosya çelişirse dosya geçerlidir.
+
+## Dosya haritası
+
+| Yol | İçerik |
+|---|---|
+| `docs/plan/index.html` | Plan paketi: iş akışı, wireframe'ler, model önerisi, araç denetimi (tek dosya, kendi kendine yeter) |
+| `docs/istemler.md` | İstem günlüğü: kullanıcının istemleri kelimesi kelimesine (bu dosyanın sonunda içe aktarılır) |
+| `docs/kararlar.md` | Karar günlüğü: ne, neden, hangi tarihte, kim onayladı |
+| `docs/araclar.md` | Araç bağlantı durumu, gereken kimlik bilgileri, kurulum izinleri |
+| `ajanlar/takim.json` | Ajan takımı (kimlik, rol, sorumluluk, araç, girdi/çıktı, durum anahtarları) |
+| `ajanlar/promptlar/*.md` | Her ajanın sistem talimatı (n8n LLM adımlarında ve Claude Code alt ajanlarında kullanılır) |
+| `.claude/agents/*.md` | Claude Code alt ajan tanımları (`ajanlar/` kaynağından türetilir) |
+| `web/ikinci-beyin/` | "İkinci beyin": otomasyonun tüm süreçlerini anlatan, mobil uyumlu sayfa |
+| `web/ajan-paneli/` | Pixel görünümlü canlı ajan paneli (n8n durum akışını okur) |
+| `n8n/` | n8n workflow kaynak kodları ve kurulum notları |
+| `referanslar/` | İzlenen YouTube / Instagram / TikTok videolarının analiz notları |
+| `betikler/yedekle.ps1` | Anlık yedek betiği (ayarları dosyanın başında) |
+| `.claude/settings.json` | PreCompact kancası: her sıkıştırmadan önce yedek betiğini çağırır |
+
+## Ortam (2026-12-06 itibarıyla doğrulandı)
+
+- Kurulu: git, VS Code, winget, CapCut masaüstü. **Kurulu değil:** Node/npm, Python, GitHub CLI, ffmpeg, yt-dlp, Docker.
+- Bu oturuma bağlı servisler: n8n, Higgsfield, ElevenLabs, Notion (+ Google Drive/Sheets/Docs, Canva).
+- Bağlayıcısı olmayanlar: Suno, CapCut, GitHub.
+- n8n örneği boş başladı; kimlik bilgisi olarak yalnızca Gmail ve Google Sheets tanımlı, LLM kimliği yok.
+
+## Durum
+
+Fazların kapsamı, teslimatı ve çıkış koşulu `docs/plan/index.html` içindeki "Faz planı" bölümündedir.
+
+- **Faz 0 — Plan ve onay:** sürüyor (iş akışı, wireframe'ler, model önerisi, araç denetimi, yedek düzeni).
+  Kullanıcı onayı: **bekleniyor**.
+- Faz 1 — Temel ve bağlantılar: GitHub deposu, araç bağlantıları ve kimlik bilgileri, izinli kurulumlar,
+  skiller, ajan takımı dosyaları, Notion veritabanları.
+- Faz 2 — Web sayfaları: ajan paneli (demo veriyle) ve ikinci beyin.
+- Faz 3 — n8n çekirdek hattı: durum tabloları, durum akışı, orkestratör, fikirden senaryoya ve K1 onayı.
+  Kredi harcanmaz.
+- Faz 4 — Üretim hattı: ses, müzik, görsel; onaylı Higgsfield modeli; K2 onayı.
+- Faz 5 — Kurgu, son rötuş, kalite kontrol: CapCut teslim paketi; K3 onayı.
+- Faz 6 — Yayın ve öğrenme: yayın paketi, analiz, arşiv.
+
+## Yedekleme
+
+- Yedek kökü `%USERPROFILE%\Yedekler\video-otomasyon` klasörüdür (proje klasörünün ve OneDrive'ın dışında).
+  Her yedek tarih damgalı bir klasördür: `proje\` (birebir kopya, `.git` dahil), `hafiza\`,
+  `istemler-otomatik.md`, `YEDEK-BILGI.txt`.
+- Elle yedek: `powershell -File betikler\yedekle.ps1 -Etiket <kısa-ad>`. Değişiklik yoksa yeni klasör açmaz.
+- Otomatik yedek: `.claude/settings.json` içindeki PreCompact kancası. Kanca ayrıca özetleyiciye "istemleri
+  kelimesi kelimesine koru" talimatını ve istem günlüğünü iletir.
+- Geri yükleme: dosyayı yedekteki `proje\` altından geri kopyala ya da `git log` ile bulup
+  `git checkout <commit> -- <yol>` kullan.
+
+## Kullanıcı istemleri (kelimesi kelimesine)
+
+@docs/istemler.md

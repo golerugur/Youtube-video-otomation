@@ -1,0 +1,23 @@
+{
+  "hooks": {
+    "PreCompact": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell.exe",
+            "args": [
+              "-NoProfile",
+              "-NonInteractive",
+              "-File",
+              "${CLAUDE_PROJECT_DIR}/betikler/yedekle.ps1",
+              "-Kanca"
+            ],
+            "timeout": 120,
+            "statusMessage": "Sıkıştırma öncesi yedek alınıyor"
+          }
+        ]
+      }
+    ]
+  }
+}

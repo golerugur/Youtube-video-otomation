@@ -1,0 +1,34 @@
+# Gizli bilgiler — asla depoya girmez
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+gizli/
+
+# Claude Code yerel ayarları
+.claude/settings.local.json
+
+# Üretilen medya ve ara çıktılar (büyük dosyalar; kaynakları Notion/Higgsfield/Drive'da durur)
+ciktilar/
+medya/
+*.mp4
+*.mov
+*.wav
+*.mp3
+
+# Sıkıştırma öncesi otomatik yedekler
+.yedekler/
+
+# Bağımlılıklar ve derleme çıktıları
+node_modules/
+dist/
+__pycache__/
+.venv/
+
+# İşletim sistemi / editör
+Thumbs.db
+desktop.ini
+.DS_Store
+*.tmp
+~$*

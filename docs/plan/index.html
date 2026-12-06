@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video Otomasyon Planı</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=Pixelify+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Düzen: çağrı kâğıdı (call sheet). Solda sabit içindekiler, sağda tek sütun belge.
+     Aşamalar klaket numarasıyla, departmanlar renk çubuğu tonlarıyla işaretlenir. */
+  --zemin:#EEF2F2; --yuzey:#FFFFFF; --murekkep:#0F1C1E; --soluk:#53666A; --cizgi:#CBD6D8; --vurgu:#0A6C7A;
+  --vurgu-zemin:#D9EEF1; --vurgu-ustu:#FFFFFF;
+  --iyi:#1C7443; --iyi-zemin:#DDF1E4; --uyari:#8F5200; --uyari-zemin:#FAE9CC; --kritik:#AE2A22; --kritik-zemin:#F9DEDB;
+  --d-yon:#0F1C1E; --d-gel:#A87B00; --d-urt:#AD2F84; --d-pos:#2C56CC; --d-dag:#27824F;
+  --tel-cizgi:#7C8E91; --tel-dolgu:#DDE4E5;
+  --f-baslik:"Barlow Condensed","Arial Narrow","Roboto Condensed",Arial,sans-serif;
+  --f-govde:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,"Cascadia Mono",Consolas,monospace;
+  --f-piksel:"Pixelify Sans","IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --zemin:#0C1415; --yuzey:#141F21; --murekkep:#E4EDEE; --soluk:#94A8AB; --cizgi:#2B3B3E; --vurgu:#56CAD6;
+    --vurgu-zemin:#12363B; --vurgu-ustu:#062126;
+    --iyi:#6FD49A; --iyi-zemin:#143524; --uyari:#F0B55A; --uyari-zemin:#3A2A0C; --kritik:#FF8A80; --kritik-zemin:#431A17;
+    --d-yon:#E4EDEE; --d-gel:#E2B93B; --d-urt:#E67CC4; --d-pos:#7FA2FF; --d-dag:#6FD49A;
+    --tel-cizgi:#6F8589; --tel-dolgu:#24383B;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --zemin:#0C1415; --yuzey:#141F21; --murekkep:#E4EDEE; --soluk:#94A8AB; --cizgi:#2B3B3E; --vurgu:#56CAD6;
+  --vurgu-zemin:#12363B; --vurgu-ustu:#062126;
+  --iyi:#6FD49A; --iyi-zemin:#143524; --uyari:#F0B55A; --uyari-zemin:#3A2A0C; --kritik:#FF8A80; --kritik-zemin:#431A17;
+  --d-yon:#E4EDEE; --d-gel:#E2B93B; --d-urt:#E67CC4; --d-pos:#7FA2FF; --d-dag:#6FD49A;
+  --tel-cizgi:#6F8589; --tel-dolgu:#24383B;
+}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+body{margin:0;background:var(--zemin);color:var(--murekkep);font:400 16px/1.55 var(--f-govde)}
+a{color:var(--vurgu);text-underline-offset:2px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--vurgu);outline-offset:2px;border-radius:2px}
+code{font:500 .86em var(--f-mono);background:var(--tel-dolgu);padding:.08em .34em;border-radius:3px;overflow-wrap:anywhere}
+h1,h2,h3,h4{font-family:var(--f-baslik);text-wrap:balance;margin:0;line-height:1.1}
+p{margin:0}
+
+/* ——— kabuk ——— */
+.kabuk{max-width:1300px;margin:0 auto;padding:0 20px 96px;display:grid;grid-template-columns:minmax(0,1fr);column-gap:44px}
+.icindekiler{padding:14px 0 0}
+.icindekiler ol{list-style:none;margin:0;padding:0 0 8px;display:flex;gap:6px;overflow-x:auto}
+.icindekiler a{display:block;white-space:nowrap;text-decoration:none;color:var(--soluk);font:500 12px/1 var(--f-mono);padding:8px 10px;border:1px solid var(--cizgi);border-radius:3px;background:var(--yuzey)}
+.icindekiler a:hover{color:var(--murekkep);border-color:var(--murekkep)}
+.icindekiler b{font-weight:600;color:var(--murekkep);margin-right:6px}
+.icindekiler-baslik{display:none}
+@media (min-width:1060px){
+  .kabuk{grid-template-columns:204px minmax(0,1fr)}
+  .icindekiler{position:sticky;top:0;align-self:start;max-height:100vh;overflow-y:auto;padding:36px 0 24px}
+  .icindekiler-baslik{display:block;font:600 11px/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--soluk);margin:0 0 12px}
+  .icindekiler ol{display:grid;gap:0;overflow:visible;border-left:1px solid var(--cizgi)}
+  .icindekiler a{border:0;border-left:2px solid transparent;margin-left:-1px;border-radius:0;background:none;padding:7px 0 7px 12px;white-space:normal;line-height:1.25}
+  .icindekiler a:hover{border-left-color:var(--murekkep)}
+}
+main{min-width:0}
+
+/* ——— künye ——— */
+.kunye{padding:40px 0 30px;border-bottom:2px solid var(--murekkep)}
+.ust-etiket{font:600 12px/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--vurgu);margin-bottom:14px}
+.kunye h1{font-size:clamp(40px,7vw,68px);font-weight:700;letter-spacing:-.01em;text-transform:uppercase}
+.giris{max-width:62ch;margin-top:14px;font-size:18px;color:var(--soluk)}
+.kunye-tablo{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;margin:26px 0 0;border:1px solid var(--murekkep);background:var(--yuzey)}
+.kunye-tablo div{padding:10px 14px;border-right:1px solid var(--cizgi);border-bottom:1px solid var(--cizgi);margin:0 -1px -1px 0}
+.kunye-tablo dt{font:600 10.5px/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--soluk);margin-bottom:6px}
+.kunye-tablo dd{margin:0;font-weight:500;font-size:15px}
+.departmanlar{list-style:none;display:flex;flex-wrap:wrap;gap:6px 18px;margin:18px 0 0;padding:0;font:500 12.5px/1.2 var(--f-mono);color:var(--soluk)}
+.departmanlar li{display:flex;align-items:center;gap:7px}
+.kare{display:inline-block;width:10px;height:10px;background:var(--r,var(--murekkep));flex:none}
+
+/* ——— bölümler ——— */
+section{padding:52px 0 8px;scroll-margin-top:8px}
+section>h2{font-size:34px;font-weight:600;display:flex;align-items:baseline;gap:12px;margin-bottom:14px}
+.no-b{font:600 13px/1 var(--f-mono);color:var(--vurgu-ustu);background:var(--murekkep);padding:5px 7px 4px;letter-spacing:.04em;flex:none;transform:translateY(-5px)}
+:root[data-theme="dark"] .no-b{color:var(--zemin)}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .no-b{color:var(--zemin)} }
+section h3{font-size:23px;font-weight:600;margin:34px 0 10px}
+section h4{font-size:18px;font-weight:600;margin:0 0 4px;letter-spacing:.01em}
+.metin{max-width:65ch;color:var(--murekkep)}
+.metin+.metin{margin-top:10px}
+.kucuk{font-size:14px;color:var(--soluk)}
+
+/* ——— haplar ——— */
+.hap{display:inline-flex;align-items:center;gap:6px;font:600 11.5px/1 var(--f-mono);padding:5px 8px 4px;border-radius:999px;background:var(--tel-dolgu);color:var(--murekkep);white-space:nowrap}
+.hap::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor;flex:none}
+.hap--iyi{background:var(--iyi-zemin);color:var(--iyi)}
+.hap--uyari{background:var(--uyari-zemin);color:var(--uyari)}
+.hap--kritik{background:var(--kritik-zemin);color:var(--kritik)}
+.hap--vurgu{background:var(--vurgu-zemin);color:var(--vurgu)}
+
+/* ——— karar kartları ——— */
+.kararlar{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:0;border-top:1px solid var(--murekkep)}
+.kararlar li{display:grid;grid-template-columns:54px minmax(0,1fr);gap:4px 14px;padding:16px 0;border-bottom:1px solid var(--cizgi);align-items:start}
+.karar-kod{font:600 15px/1.3 var(--f-mono);color:var(--vurgu)}
+.karar-govde{display:grid;gap:6px}
+.karar-govde p{max-width:68ch}
+.karar-govde .hap{justify-self:start}
+
+/* ——— şekil ——— */
+.sekil{margin:22px 0 0}
+.sekil svg{display:block;width:100%;height:auto;max-width:var(--en,760px)}
+.sekil figcaption,.tel-sekil figcaption{font-size:14px;color:var(--soluk);margin-top:10px;max-width:70ch}
+.sekil-kutu{background:var(--yuzey);border:1px solid var(--cizgi);padding:18px;overflow-x:auto}
+.sv-m{fill:currentColor;font-family:"IBM Plex Mono",ui-monospace,Consolas,monospace}
+.sv-g{fill:currentColor;font-family:"IBM Plex Sans",system-ui,"Segoe UI",sans-serif}
+
+/* ——— üretim hattı ——— */
+.hat{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:0}
+.hat>li{display:grid;grid-template-columns:54px minmax(0,1fr);column-gap:14px;position:relative;padding-bottom:16px}
+.hat>li::before{content:"";position:absolute;left:26px;top:0;bottom:0;width:2px;background:var(--cizgi)}
+.hat>li:last-child::before{display:none}
+.asama-no{position:relative;z-index:1;width:54px;height:44px;display:grid;place-items:center;background:var(--murekkep);color:var(--zemin);font:700 24px/1 var(--f-baslik);letter-spacing:.02em;border-bottom:5px solid var(--r,var(--murekkep))}
+.asama-govde{background:var(--yuzey);border:1px solid var(--cizgi);border-left:3px solid var(--r,var(--murekkep));padding:14px 16px 14px;display:grid;gap:8px;min-width:0}
+.asama-govde>p{max-width:70ch;font-size:15px}
+.asama-kunye{display:flex;flex-wrap:wrap;gap:6px 22px;margin:2px 0 0;font-size:13.5px}
+.asama-kunye div{display:flex;gap:7px;align-items:baseline;min-width:0}
+.asama-kunye dt{font:600 10.5px/1 var(--f-mono);letter-spacing:.07em;text-transform:uppercase;color:var(--soluk)}
+.asama-kunye dd{margin:0;overflow-wrap:anywhere}
+.kollar{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin-top:4px}
+.kol{border:1px dashed var(--tel-cizgi);padding:10px 12px;display:grid;gap:5px;align-content:start;font-size:14px;min-width:0}
+.kol b{font:600 16px/1.15 var(--f-baslik);letter-spacing:.02em}
+.kapi .asama-no{background:var(--yuzey);color:var(--uyari);border:2px solid var(--uyari);border-bottom-width:2px;transform:rotate(45deg) scale(.72);font-size:0}
+.kapi .asama-no::after{content:"";}
+.kapi-govde{border:1.5px solid var(--uyari);background:var(--uyari-zemin);padding:11px 14px;display:grid;gap:4px;font-size:14.5px;min-width:0}
+.kapi-govde b{font:700 17px/1.15 var(--f-baslik);letter-spacing:.03em;color:var(--uyari);text-transform:uppercase}
+.donus{font:500 12.5px/1.35 var(--f-mono);color:var(--soluk)}
+
+/* ——— tablolar ——— */
+.tablo-kaydir{overflow-x:auto;margin-top:18px;border:1px solid var(--cizgi);background:var(--yuzey)}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:620px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--cizgi);vertical-align:top}
+thead th{font:600 10.5px/1.2 var(--f-mono);letter-spacing:.07em;text-transform:uppercase;color:var(--soluk);border-bottom:1px solid var(--murekkep);white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+td.sayi,th.sayi{text-align:right;font-variant-numeric:tabular-nums;font-family:var(--f-mono);white-space:nowrap}
+tr.oneri td{background:var(--vurgu-zemin)}
+tr.oneri td:first-child{box-shadow:inset 3px 0 0 var(--vurgu)}
+td b{font-weight:600}
+
+/* ——— kadro ——— */
+.kadro{display:grid;gap:22px;margin-top:20px}
+.bolum-d{border-top:3px solid var(--r,var(--murekkep));background:var(--yuzey);border-left:1px solid var(--cizgi);border-right:1px solid var(--cizgi);border-bottom:1px solid var(--cizgi)}
+.bolum-d>header{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;padding:12px 16px 10px;border-bottom:1px solid var(--cizgi)}
+.bolum-d>header h3{margin:0;font-size:21px;text-transform:uppercase;letter-spacing:.03em}
+.bolum-d>header span{font-size:13.5px;color:var(--soluk)}
+.ajan{display:grid;grid-template-columns:minmax(0,1fr);gap:4px 20px;padding:12px 16px;border-bottom:1px solid var(--cizgi)}
+.ajan:last-child{border-bottom:0}
+.ajan-ad{display:flex;gap:9px;align-items:baseline;flex-wrap:wrap}
+.ajan-kod{font:600 11px/1 var(--f-mono);letter-spacing:.06em;color:var(--soluk);border:1px solid var(--cizgi);padding:3px 5px 2px}
+.ajan p{font-size:14.5px;max-width:74ch}
+.ajan .kucuk{font-size:13px}
+@media (min-width:860px){ .ajan{grid-template-columns:210px minmax(0,1fr) minmax(0,.8fr)} }
+
+/* ——— araç listesi ——— */
+.araclar{list-style:none;margin:18px 0 0;padding:0;border-top:1px solid var(--murekkep)}
+.araclar li{display:grid;grid-template-columns:minmax(0,1fr);gap:6px 18px;padding:13px 0;border-bottom:1px solid var(--cizgi)}
+.araclar h4{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}
+.araclar p{font-size:14.5px;max-width:74ch}
+@media (min-width:860px){ .araclar li{grid-template-columns:230px minmax(0,1fr)} }
+
+/* ——— wireframe (tel kafes) ——— */
+.tel-sekil{margin:26px 0 0}
+.tel-sekil figcaption{margin:0 0 10px}
+.tel-sekil figcaption b{font:600 13px/1 var(--f-mono);color:var(--murekkep);letter-spacing:.03em;margin-right:8px}
+.tel-kaydir{overflow-x:auto;padding:2px 2px 8px}
+.tel-sira{display:flex;flex-wrap:wrap;gap:22px;align-items:flex-start}
+.tel-sira>figure{margin:0}
+.tel{font:400 10px/1.3 var(--f-mono);color:var(--murekkep);background:var(--yuzey);border:1.5px solid var(--murekkep);position:relative;overflow:hidden}
+.tel *{min-width:0}
+.tel b{font-weight:600}
+.tel--masaustu{min-width:740px;border-radius:8px}
+.tel--mobil{width:236px;border-radius:22px;display:grid;grid-template-rows:auto 1fr auto;min-height:476px}
+.tel--cekmece{width:268px;border-radius:8px}
+.t-cubuk{display:flex;align-items:center;gap:5px;padding:5px 9px;border-bottom:1.5px solid var(--tel-cizgi);font-size:9px;color:var(--soluk)}
+.t-cubuk i{width:7px;height:7px;border-radius:50%;border:1.5px solid var(--tel-cizgi);display:block;flex:none}
+.t-adres{flex:1;border:1.5px solid var(--tel-cizgi);border-radius:8px;padding:1px 8px;margin-left:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.t-ust{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:9px 10px 6px;border-bottom:1.5px solid var(--tel-cizgi);font-weight:600}
+.t-alt{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;border-top:1.5px solid var(--tel-cizgi);text-align:center;font-size:8.5px}
+.t-alt span{padding:7px 2px 9px;border-right:1px solid var(--tel-dolgu)}
+.t-alt span:last-child{border-right:0}
+.t-alt .sec{background:var(--vurgu-zemin);color:var(--vurgu);font-weight:600}
+.t-govde{display:grid;gap:6px;padding:6px;align-content:start}
+.k{border:1.5px solid var(--tel-cizgi);border-radius:3px;padding:6px 7px;position:relative;display:grid;gap:4px;align-content:start}
+.k--kesik{border-style:dashed}
+.k--secili{background:var(--vurgu-zemin);border-color:var(--vurgu)}
+.k--koyu{background:var(--tel-dolgu)}
+.k--bos{border:0;padding:0}
+.et{font-size:8.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--soluk);font-weight:600}
+.cz{display:block;height:5px;border-radius:2px;background:var(--tel-dolgu);width:var(--w,100%)}
+.cz--kalin{height:10px;background:var(--tel-cizgi)}
+.gr{border:1.5px solid var(--tel-cizgi);border-radius:3px;min-height:var(--y,40px);background:
+  linear-gradient(to top right,transparent calc(50% - .7px),var(--tel-cizgi) calc(50% - .7px),var(--tel-cizgi) calc(50% + .7px),transparent calc(50% + .7px)),
+  linear-gradient(to bottom right,transparent calc(50% - .7px),var(--tel-cizgi) calc(50% - .7px),var(--tel-cizgi) calc(50% + .7px),transparent calc(50% + .7px))}
+.no{position:absolute;top:-1.5px;right:-1.5px;min-width:16px;height:16px;padding:0 3px;border-radius:0 2px 0 7px;background:var(--vurgu);color:var(--vurgu-ustu);font:600 9.5px/16px var(--f-mono);text-align:center;z-index:2}
+.sr{display:flex;gap:5px;align-items:center;flex-wrap:wrap}
+.sr--sabit{flex-wrap:nowrap}
+.sr>.cz{flex:1}
+.yg{display:grid;gap:4px;align-content:start}
+.cip{border:1.5px solid var(--tel-cizgi);border-radius:8px;padding:0 5px;font-size:8.5px;white-space:nowrap}
+.cip--dolu{background:var(--murekkep);color:var(--yuzey);border-color:var(--murekkep)}
+.dg{border:1.5px solid var(--murekkep);border-radius:3px;padding:3px 6px;font-size:9px;font-weight:600;text-align:center}
+.nk{display:inline-block;width:7px;height:7px;border-radius:50%;border:1.5px solid var(--tel-cizgi);flex:none}
+.nk--dolu{background:var(--murekkep);border-color:var(--murekkep)}
+.nk--simdi{background:var(--vurgu);border-color:var(--vurgu);outline:2px solid var(--vurgu-zemin)}
+.girinti{padding-left:9px;border-left:1.5px solid var(--tel-dolgu)}
+.sprite-yer{width:20px;height:22px;border:1.5px solid var(--tel-cizgi);border-radius:2px;flex:none;background:var(--tel-dolgu)}
+.masa{border:1.5px solid var(--tel-cizgi);border-radius:3px;padding:4px 5px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:1px 5px;align-items:center;font-size:8.5px;line-height:1.2}
+.masa .sprite-yer{grid-row:span 2}
+.masa i{font-style:normal;color:var(--soluk)}
+.masa--simdi{border-color:var(--vurgu);background:var(--vurgu-zemin)}
+.aciklama{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:7px;font-size:14px;max-width:78ch;counter-reset:acik}
+.aciklama li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:8px;align-items:baseline;counter-increment:acik}
+.aciklama li::before{content:counter(acik);font:600 10.5px/17px var(--f-mono);width:18px;height:17px;text-align:center;background:var(--vurgu);color:var(--vurgu-ustu);border-radius:2px}
+
+/* ——— piksel stil karosu ——— */
+.piksel{--p-zemin:#14162E;--p-yuzey:#1E2147;--p-cizgi:#3A3F7A;--p-yazi:#EFEDFF;--p-soluk:#A6A9D6;--p-sari:#FFD23F;--p-cam:#4DE2E8;--p-pembe:#FF6BA8;--p-yesil:#63E38A;--p-kirmizi:#FF5A5F;
+  color-scheme:dark;background:var(--p-zemin);color:var(--p-yazi);font-family:var(--f-piksel);padding:16px;border:3px solid #000;box-shadow:6px 6px 0 var(--murekkep);margin:22px 6px 0 0;display:grid;gap:14px;max-width:820px}
+.p-hud{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;font-size:15px}
+.p-hud b{color:var(--p-sari);font-weight:600;letter-spacing:.04em}
+.p-cubuk{flex:1 1 150px;height:14px;border:2px solid var(--p-yazi);background:#000;display:block}
+.p-cubuk i{display:block;height:100%;width:50%;background:repeating-linear-gradient(90deg,var(--p-sari) 0 8px,#E0A800 8px 10px)}
+.p-oda{background:var(--p-yuzey);border:2px solid var(--p-cizgi);box-shadow:inset 0 -4px 0 rgba(0,0,0,.35);padding:10px 10px 12px;display:grid;gap:10px;
+  background-image:linear-gradient(var(--p-cizgi) 1px,transparent 1px),linear-gradient(90deg,var(--p-cizgi) 1px,transparent 1px);background-size:24px 24px;background-position:-1px -1px}
+.p-oda>span{font-size:13px;letter-spacing:.08em;color:var(--p-soluk);background:var(--p-yuzey);justify-self:start;padding:0 6px}
+.p-masalar{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.p-masa{background:var(--p-zemin);border:2px solid #000;box-shadow:3px 3px 0 #000;padding:8px;display:grid;grid-template-columns:48px minmax(0,1fr);gap:4px 10px;align-items:center}
+.p-masa canvas{width:48px;height:56px;image-rendering:pixelated;grid-row:span 2}
+.p-masa strong{font-weight:600;font-size:15px;line-height:1.1}
+.p-durum{font-size:12px;letter-spacing:.05em;padding:2px 6px;border:2px solid currentColor;justify-self:start;line-height:1.2}
+.p-calis{color:var(--p-sari)} .p-onay{color:var(--p-cam)} .p-tamam{color:var(--p-yesil)} .p-hata{color:var(--p-kirmizi)} .p-bos{color:var(--p-soluk)}
+.p-masa--calis canvas{animation:zipla .7s steps(2,jump-none) infinite}
+@keyframes zipla{to{transform:translateY(-3px)}}
+@media (prefers-reduced-motion: reduce){ .p-masa--calis canvas{animation:none} }
+.p-palet{display:flex;flex-wrap:wrap;gap:8px;font-size:12px;color:var(--p-soluk)}
+.p-palet span{display:flex;align-items:center;gap:6px}
+.p-palet i{width:16px;height:16px;border:2px solid #000;background:var(--b);display:block}
+</style>
+</head>
+<body>
+<div class="kabuk">
+
+<nav class="icindekiler" aria-label="İçindekiler">
+  <p class="icindekiler-baslik">İçindekiler</p>
+  <ol>
+    <li><a href="#ozet"><b>01</b>Özet ve kararlar</a></li>
+    <li><a href="#sistem"><b>02</b>Sistem haritası</a></li>
+    <li><a href="#akis"><b>03</b>Üretim hattı</a></li>
+    <li><a href="#n8n"><b>04</b>n8n yapısı</a></li>
+    <li><a href="#ajanlar"><b>05</b>Ajan takımı</a></li>
+    <li><a href="#wireframe-beyin"><b>06</b>Wireframe: İkinci Beyin</a></li>
+    <li><a href="#wireframe-panel"><b>07</b>Wireframe: Ajan Paneli</a></li>
+    <li><a href="#model"><b>08</b>Higgsfield modeli</a></li>
+    <li><a href="#araclar"><b>09</b>Araç bağlantıları</a></li>
+    <li><a href="#skiller"><b>10</b>Skill planı</a></li>
+    <li><a href="#sorular"><b>11</b>Varsayımlar ve sorular</a></li>
+    <li><a href="#sonraki"><b>12</b>Onaydan sonra</a></li>
+  </ol>
+</nav>
+
+<main>
+<header class="kunye">
+  <p class="ust-etiket">Faz 0 · Plan paketi</p>
+  <h1>Video Otomasyon Planı</h1>
+  <p class="giris">Fikirden yayına uzanan üretim hattının iş akışı, iki web sayfasının wireframe'leri ve kuruluma geçmeden önce vermen gereken kararlar.</p>
+  <dl class="kunye-tablo">
+    <div><dt>Tarih</dt><dd>6 Aralık 2026</dd></div>
+    <div><dt>Sürüm</dt><dd>0.1 (ilk taslak)</dd></div>
+    <div><dt>Durum</dt><dd><span class="hap hap--uyari">Onay bekliyor</span></dd></div>
+    <div><dt>Kapsam</dt><dd>10 aşama · 3 onay kapısı · 14 ajan · 2 sayfa</dd></div>
+  </dl>
+  <ul class="departmanlar" aria-label="Departman renkleri">
+    <li><span class="kare" style="--r:var(--d-yon)"></span>Yönetim</li>
+    <li><span class="kare" style="--r:var(--d-gel)"></span>Geliştirme</li>
+    <li><span class="kare" style="--r:var(--d-urt)"></span>Üretim</li>
+    <li><span class="kare" style="--r:var(--d-pos)"></span>Post-prodüksiyon</li>
+    <li><span class="kare" style="--r:var(--d-dag)"></span>Dağıtım ve öğrenme</li>
+  </ul>
+</header>
+
+<!-- @@BOLUM:ozet -->
+<!-- @@BOLUM:sistem -->
+<!-- @@BOLUM:akis -->
+<!-- @@BOLUM:n8n -->
+<!-- @@BOLUM:ajanlar -->
+
+<section id="wireframe-beyin">
+  <h2><span class="no-b">06</span>Wireframe: İkinci Beyin</h2>
+  <p class="metin">Otomasyonun her sürecini, ajanını, aracını ve kararını birbirine bağlı notlar halinde tutan sayfa. Düz HTML, CSS ve JS dosyalarından oluşur, derleme adımı yoktur. Bilgisayarda dosyaya çift tıklayarak, telefonda GitHub Pages adresinden açılır.</p>
+  <p class="metin">Sekiz bölümü var: Harita, Süreçler, Ajanlar, Araçlar, Teknikler, Kararlar, Sorun giderme ve Sözlük. Her not aynı kalıbı izler, böylece aradığın şeyin sayfadaki yeri hep aynıdır.</p>
+
+  <figure class="tel-sekil">
+    <figcaption><b>İB-1</b>Masaüstü, süreç notu. Solda gezinme, ortada not, sağda bağlam.</figcaption>
+    <div class="tel-kaydir">
+      <div class="tel tel--masaustu">
+        <div class="t-cubuk"><i></i><i></i><i></i><span class="t-adres">ikinci-beyin/#surec-03-senaryo</span></div>
+        <div class="t-govde" style="grid-template-columns:21% minmax(0,1fr) 24%">
+          <div class="k">
+            <span class="no">1</span>
+            <b>İKİNCİ BEYİN</b>
+            <div class="k k--kesik"><span class="no">2</span><span class="et">Ara… ( / )</span></div>
+            <span class="et" style="margin-top:4px">Gezinme</span>
+            <span>Harita</span>
+            <span><b>Süreçler</b></span>
+            <div class="yg girinti">
+              <span>01 Fikir ve brif</span>
+              <span>02 Araştırma</span>
+              <span class="k k--secili" style="padding:2px 5px"><b>03 Senaryo</b></span>
+              <span>04 Sahne planı</span>
+              <span>05 Üretim</span>
+              <span>06 Kurgu</span>
+              <span>07 Son rötuş</span>
+              <span>08 Kalite kontrol</span>
+              <span>09 Yayın</span>
+              <span>10 Analiz ve arşiv</span>
+            </div>
+            <span>Ajanlar</span>
+            <span>Araçlar</span>
+            <span>Teknikler</span>
+            <span>Kararlar</span>
+            <span>Sorun giderme</span>
+            <span>Sözlük</span>
+            <div class="sr" style="margin-top:6px;border-top:1.5px solid var(--tel-dolgu);padding-top:6px"><span class="et">Güncellendi: bugün</span><span class="cip">Tema</span></div>
+          </div>
+          <div class="yg" style="gap:6px">
+            <div class="k k--bos"><span class="et">Süreçler › 03 Senaryo</span><span class="cz cz--kalin" style="--w:46%"></span></div>
+            <div class="k"><span class="no">3</span>
+              <div class="sr"><span class="cip">Sorumlu: Senarist</span><span class="cip">Araç: Claude</span><span class="cip">n8n: WF-03</span><span class="cip cip--dolu">Kapı: K1</span><span class="cip">Güncellendi: 2 gün önce</span></div>
+            </div>
+            <div class="k"><span class="no">4</span>
+              <div class="sr sr--sabit" style="align-items:stretch">
+                <div class="k k--koyu" style="flex:1"><span class="et">Girdi</span><span>Brif, teknik kartları</span></div>
+                <b style="align-self:center">→</b>
+                <div class="k k--koyu" style="flex:1"><span class="et">Çıktı</span><span>Senaryo, seslendirme metni</span></div>
+              </div>
+            </div>
+            <div class="k"><span class="no">5</span>
+              <span class="et">Adımlar</span>
+              <div class="sr sr--sabit"><b>1</b><span class="cz" style="--w:82%"></span></div>
+              <div class="sr sr--sabit"><b>2</b><span class="cz" style="--w:64%"></span></div>
+              <div class="sr sr--sabit"><b>3</b><span class="cz" style="--w:74%"></span></div>
+              <span class="et" style="margin-top:4px">Kontrol listesi</span>
+              <div class="sr sr--sabit"><span>☐</span><span class="cz" style="--w:58%"></span></div>
+              <div class="sr sr--sabit"><span>☐</span><span class="cz" style="--w:70%"></span></div>
+              <span class="et" style="margin-top:4px">Sık hatalar ve çözümü</span>
+              <div class="sr sr--sabit"><span>▸</span><span class="cz" style="--w:66%"></span></div>
+              <div class="sr sr--sabit"><span>▸</span><span class="cz" style="--w:48%"></span></div>
+            </div>
+          </div>
+          <div class="yg" style="gap:6px">
+            <div class="k"><span class="no">6</span>
+              <span class="et">Bu notta</span>
+              <span>Amaç</span><span>Girdi → Çıktı</span><span>Adımlar</span><span>Kontrol listesi</span><span>Sık hatalar</span>
+            </div>
+            <div class="k"><span class="no">7</span>
+              <span class="et">Bağlantılı notlar</span>
+              <div class="k k--kesik"><span class="et">Ajan</span><span>Senarist</span></div>
+              <div class="k k--kesik"><span class="et">Teknik</span><span>İlk 3 saniye kancası</span></div>
+              <div class="k k--kesik"><span class="et">Karar</span><span>Senaryo onayı Notion'da</span></div>
+            </div>
+            <div class="k"><span class="no">8</span>
+              <span class="et">Hattaki yeri</span>
+              <div class="sr sr--sabit" style="gap:4px"><span class="nk nk--dolu"></span><span class="nk nk--dolu"></span><span class="nk nk--simdi"></span><span class="nk"></span><span class="nk"></span><span class="nk"></span><span class="nk"></span><span class="nk"></span><span class="nk"></span><span class="nk"></span></div>
+              <span>‹ 02 Araştırma · 04 Sahne planı ›</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <ol class="aciklama">
+      <li>Gezinme sekiz bölümden oluşur. Süreçler açıkken 10 aşama üretim sırasıyla dizilir, seçili not vurgulanır.</li>
+      <li>Arama başlıkta, etikette ve gövdede yazarken sonuç verir. <code>/</code> tuşu aramaya odaklar.</li>
+      <li>Künye çipleri sorumlu ajanı, aracı, n8n workflow'unu ve varsa onay kapısını gösterir. Her çip ilgili nota götürür.</li>
+      <li>Girdi ve çıktı, aşamanın neyi alıp neyi teslim ettiğini tek satırda söyler.</li>
+      <li>Adımlar, kontrol listesi ve sık hatalar her süreç notunda aynı sırayla yer alır.</li>
+      <li>Bu notta, uzun notlarda başlıklar arasında atlamayı sağlar.</li>
+      <li>Bağlantılı notlar, bu nota bağlanan diğer notları listeler. Notların birbirini bulmasını sağlayan parça budur.</li>
+      <li>Hattaki yeri, 10 aşamalı hatta bu notun konumunu gösterir ve komşu aşamalara götürür.</li>
+    </ol>
+  </figure>
+
+  <figure class="tel-sekil">
+    <figcaption><b>İB-2</b>Masaüstü, Harita (açılış sayfası). Sistemin tamamı ve o anki durum tek ekranda.</figcaption>
+    <div class="tel-kaydir">
+      <div class="tel tel--masaustu">
+        <div class="t-cubuk"><i></i><i></i><i></i><span class="t-adres">ikinci-beyin/#harita</span></div>
+        <div class="t-govde" style="grid-template-columns:21% minmax(0,1fr)">
+          <div class="k">
+            <b>İKİNCİ BEYİN</b>
+            <div class="k k--kesik"><span class="et">Ara… ( / )</span></div>
+            <span class="k k--secili" style="padding:2px 5px"><b>Harita</b></span>
+            <span>Süreçler</span><span>Ajanlar</span><span>Araçlar</span><span>Teknikler</span><span>Kararlar</span><span>Sorun giderme</span><span>Sözlük</span>
+          </div>
+          <div class="yg" style="gap:6px">
+            <div class="k"><span class="no">1</span>
+              <span class="et">Şu an</span>
+              <div class="sr"><span class="cip cip--dolu">Video #012</span><span class="cip">Aşama 05 Üretim</span><span class="cip">1 onay bekliyor</span><span class="cip">Son olay: 2 dk önce</span><span class="dg" style="margin-left:auto">Ajan panelini aç</span></div>
+            </div>
+            <div style="display:grid;grid-template-columns:minmax(0,1fr) 34%;gap:6px">
+              <div class="k"><span class="no">2</span>
+                <span class="et">Sistem haritası (düğüme tıkla, notu aç)</span>
+                <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 16px;padding:8px 6px;text-align:center">
+                  <div class="k k--kesik">Notion</div><div class="k k--kesik">Claude</div><div class="k k--kesik">Higgsfield</div>
+                  <div class="k k--kesik">Sen</div><div class="k k--koyu"><b>n8n</b></div><div class="k k--kesik">ElevenLabs</div>
+                  <div class="k k--kesik">Ajan Paneli</div><div class="k k--kesik">CapCut</div><div class="k k--kesik">Suno</div>
+                </div>
+                <span class="et">Çizgiler veri yönünü gösterir</span>
+              </div>
+              <div class="yg" style="gap:6px">
+                <div class="k"><span class="no">3</span>
+                  <span class="et">Hızlı işlemler</span>
+                  <span class="dg">Yeni video başlat</span><span class="dg">Onay bekleyenler</span><span class="dg">Sorun giderme</span>
+                </div>
+                <div class="k"><span class="no">4</span>
+                  <span class="et">Son güncellenen notlar</span>
+                  <span class="cz" style="--w:84%"></span><span class="cz" style="--w:62%"></span><span class="cz" style="--w:76%"></span><span class="cz" style="--w:54%"></span>
+                </div>
+              </div>
+            </div>
+            <div class="k"><span class="no">5</span>
+              <span class="et">Yeni teknik kartları (izlenen videolardan)</span>
+              <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px">
+                <div class="k k--kesik"><span class="et">Kanca</span><span class="cz" style="--w:80%"></span><span class="cz" style="--w:55%"></span></div>
+                <div class="k k--kesik"><span class="et">Yapı</span><span class="cz" style="--w:70%"></span><span class="cz" style="--w:60%"></span></div>
+                <div class="k k--kesik"><span class="et">Kapanış</span><span class="cz" style="--w:76%"></span><span class="cz" style="--w:42%"></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <ol class="aciklama">
+      <li>Şu an şeridi, n8n durum akışından aktif videoyu, aşamayı ve bekleyen onayı okur. Akış kapalıysa şerit son bilinen durumu saatiyle gösterir.</li>
+      <li>Sistem haritası tıklanabilir. Her düğüm ilgili araç notunu, her çizgi ilgili süreç notunu açar.</li>
+      <li>Hızlı işlemler n8n formuna, Notion'daki onay listesine ve sorun giderme notlarına götürür.</li>
+      <li>Son güncellenen notlar, depoda en son değişen dosyaları sıralar.</li>
+      <li>Teknik kartları, izlettiğin YouTube, Instagram ve TikTok videolarından çıkarılan senaryo tekniklerini taşır.</li>
+    </ol>
+  </figure>
+
+  <figure class="tel-sekil">
+    <figcaption><b>İB-3 · İB-4 · İB-5</b>Mobil. Tek sütun, altta beş sekme, gezinme tam ekran çekmecede.</figcaption>
+    <div class="tel-sira">
+      <div class="tel tel--mobil">
+        <div class="t-ust"><span>☰</span><span>İkinci Beyin</span><span>⌕</span></div>
+        <div class="t-govde">
+          <div class="k"><span class="no">1</span><span class="et">Şu an</span><div class="sr"><span class="cip cip--dolu">#012</span><span class="cip">05 Üretim</span><span class="cip">1 onay</span></div></div>
+          <div class="k"><span class="no">2</span><span class="et">Sistem haritası</span>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;text-align:center">
+              <div class="k k--kesik">Sen</div><div class="k k--kesik">Notion</div>
+              <div class="k k--koyu" style="grid-column:span 2"><b>n8n</b></div>
+              <div class="k k--kesik">Claude</div><div class="k k--kesik">Higgsfield</div>
+              <div class="k k--kesik">ElevenLabs</div><div class="k k--kesik">Suno</div>
+              <div class="k k--kesik">CapCut</div><div class="k k--kesik">Ajan Paneli</div>
+            </div>
+          </div>
+          <div class="k"><span class="no">3</span><span class="et">Hızlı işlemler</span>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:5px"><span class="dg">Yeni video</span><span class="dg">Onaylar</span></div>
+          </div>
+          <div class="k"><span class="et">Son notlar</span><span class="cz" style="--w:80%"></span><span class="cz" style="--w:60%"></span></div>
+        </div>
+        <div class="t-alt"><span class="sec">Harita</span><span>Süreç</span><span>Ajan</span><span>Araç</span><span>Ara</span></div>
+      </div>
+
+      <div class="tel tel--mobil">
+        <div class="t-ust"><span>←</span><span>03 Senaryo</span><span>⋯</span></div>
+        <div class="t-govde">
+          <div class="sr sr--sabit" style="overflow:hidden"><span class="cip">Sorumlu: Senarist</span><span class="cip cip--dolu">Kapı: K1</span><span class="cip">n8n: WF-03</span></div>
+          <div class="k k--kesik"><span class="no">4</span><div class="sr sr--sabit" style="justify-content:space-between"><span class="et">Bu notta</span><span>▾</span></div></div>
+          <div class="k k--koyu"><span class="et">Girdi</span><span>Brif, teknik kartları</span></div>
+          <b style="text-align:center">↓</b>
+          <div class="k k--koyu"><span class="et">Çıktı</span><span>Senaryo, seslendirme metni</span></div>
+          <div class="k"><span class="et">Adımlar</span>
+            <div class="sr sr--sabit"><b>1</b><span class="cz"></span></div><div class="sr sr--sabit"><b>2</b><span class="cz" style="--w:70%"></span></div><div class="sr sr--sabit"><b>3</b><span class="cz" style="--w:84%"></span></div>
+          </div>
+          <div class="k"><span class="et">Kontrol listesi</span>
+            <div class="sr sr--sabit"><span>☐</span><span class="cz" style="--w:66%"></span></div><div class="sr sr--sabit"><span>☐</span><span class="cz" style="--w:78%"></span></div>
+          </div>
+          <div class="k"><span class="no">5</span><span class="et">Bağlantılı notlar (yana kaydır)</span>
+            <div class="sr sr--sabit" style="overflow:hidden"><div class="k k--kesik" style="flex:none;width:96px"><span class="et">Ajan</span><span>Senarist</span></div><div class="k k--kesik" style="flex:none;width:96px"><span class="et">Teknik</span><span>İlk 3 sn</span></div><div class="k k--kesik" style="flex:none;width:60px"><span class="et">Karar</span></div></div>
+          </div>
+        </div>
+        <div class="t-alt"><span>Harita</span><span class="sec">Süreç</span><span>Ajan</span><span>Araç</span><span>Ara</span></div>
+      </div>
+
+      <div class="tel tel--mobil">
+        <div class="t-ust"><span>✕</span><span>Menü</span><span></span></div>
+        <div class="t-govde">
+          <div class="k k--kesik"><span class="et">Ara…</span></div>
+          <div class="k"><span class="no">6</span>
+            <span>Harita</span>
+            <span><b>Süreçler ▾</b></span>
+            <div class="yg girinti"><span>01 Fikir ve brif</span><span>02 Araştırma</span><span class="k k--secili" style="padding:2px 5px"><b>03 Senaryo</b></span><span>04 Sahne planı</span><span>05 Üretim</span><span>06 … 10</span></div>
+            <span>Ajanlar ▸</span><span>Araçlar ▸</span><span>Teknikler ▸</span><span>Kararlar ▸</span><span>Sorun giderme ▸</span><span>Sözlük ▸</span>
+          </div>
+          <div class="k"><span class="no">7</span><span class="et">Görünüm</span><div class="sr"><span class="cip cip--dolu">Sistem</span><span class="cip">Açık</span><span class="cip">Koyu</span></div></div>
+          <div class="k k--kesik"><span class="et">Ajan paneline geç →</span></div>
+        </div>
+        <div class="t-alt"><span>Harita</span><span>Süreç</span><span>Ajan</span><span>Araç</span><span>Ara</span></div>
+      </div>
+    </div>
+    <ol class="aciklama">
+      <li>Şu an şeridi mobilde de en üsttedir, dokununca Ajan Paneli açılır.</li>
+      <li>Sistem haritası dar ekranda iki sütuna iner, n8n ortada kalır.</li>
+      <li>Hızlı işlemler başparmak hizasında iki büyük düğmedir.</li>
+      <li>Bu notta bölümü kapalı gelir, dokununca açılır. Sağ sütundaki içerik mobilde notun içine taşınır.</li>
+      <li>Bağlantılı notlar yana kayan kartlardır.</li>
+      <li>Menü tam ekran açılır, masaüstündeki sol sütunun aynısıdır.</li>
+      <li>Görünüm ayarı cihaz temasını izler, istersen açık ya da koyuya sabitlenir.</li>
+    </ol>
+  </figure>
+</section>
+
+<section id="wireframe-panel">
+  <h2><span class="no-b">07</span>Wireframe: Ajan Paneli</h2>
+  <p class="metin">Ajanların o an ne yaptığını gösteren canlı sayfa. n8n her adımda durum tablosuna bir satır yazar, panel bu tabloyu birkaç saniyede bir okur. n8n'e ulaşamazsa örnek veriyle demo kipinde çalışır ve bunu üst şeritte açıkça yazar.</p>
+  <p class="metin">Ajan adları, renkler, karakter çizimleri ve yenileme aralığı tek bir ayar dosyasında durur. Paneli süreç boyunca bu dosyadan değiştirebilirsin.</p>
+
+  <figure class="tel-sekil">
+    <figcaption><b>AP-1</b>Masaüstü, Stüdyo. Üstte durum şeridi, ortada beş odalı stüdyo katı, sağda onaylar ve günlük, altta üretim hattı.</figcaption>
+    <div class="tel-kaydir">
+      <div class="tel tel--masaustu">
+        <div class="t-cubuk"><i></i><i></i><i></i><span class="t-adres">ajan-paneli/</span></div>
+        <div class="t-govde">
+          <div class="k"><span class="no">1</span>
+            <div class="sr">
+              <b>AJAN PANELİ</b>
+              <span class="cip cip--dolu">Video #012</span>
+              <span style="flex:1 1 140px;display:grid;gap:2px"><span class="et">Aşama 05 / 10 · Üretim</span><span class="cz cz--kalin" style="--w:50%"></span></span>
+              <span class="cip">Higgsfield 707 kr</span><span class="cip">ElevenLabs 130 B karakter</span><span class="cip">Süre 00:14:32</span>
+              <span class="cip cip--dolu">● CANLI</span><span class="cip">Ayar</span>
+            </div>
+          </div>
+          <div style="display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:6px">
+            <div class="k"><span class="no">2</span>
+              <span class="et">Stüdyo katı</span>
+              <div style="display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px">
+                <div class="k k--kesik" style="grid-column:span 12"><span class="et">Yönetim</span>
+                  <div class="sr sr--sabit" style="align-items:stretch">
+                    <div class="masa" style="flex:0 0 150px"><span class="sprite-yer"></span><b>Direktör</b><i>Hattı izliyor</i></div>
+                    <div class="k k--koyu" style="flex:1"><span class="no">3</span><span class="et">İş emri panosu</span><span>Görüntü Operatörü: klip 5/8 · Seslendirmen: teslim etti · Müzisyen: teslim etti</span></div>
+                  </div>
+                </div>
+                <div class="k k--kesik" style="grid-column:span 5"><span class="et">Geliştirme</span>
+                  <div class="masa"><span class="sprite-yer"></span><b>Stratejist</b><i>Tamam</i></div>
+                  <div class="masa"><span class="sprite-yer"></span><b>Araştırmacı</b><i>Tamam</i></div>
+                  <div class="masa"><span class="sprite-yer"></span><b>Senarist</b><i>Tamam</i></div>
+                </div>
+                <div class="k k--kesik" style="grid-column:span 7"><span class="no">4</span><span class="et">Üretim</span>
+                  <div style="display:grid;grid-template-columns:1fr 1fr;gap:4px">
+                    <div class="masa"><span class="sprite-yer"></span><b>Görsel Yönetmen</b><i>Tamam</i></div>
+                    <div class="masa masa--simdi"><span class="sprite-yer"></span><b>Görüntü Operatörü</b><i>Çalışıyor 5/8</i></div>
+                    <div class="masa"><span class="sprite-yer"></span><b>Seslendirmen</b><i>Tamam</i></div>
+                    <div class="masa"><span class="sprite-yer"></span><b>Müzisyen</b><i>Tamam</i></div>
+                  </div>
+                </div>
+                <div class="k k--kesik" style="grid-column:span 6"><span class="et">Post-prodüksiyon</span>
+                  <div class="masa"><span class="sprite-yer"></span><b>Kurgucu</b><i>Sırada</i></div>
+                  <div class="masa"><span class="sprite-yer"></span><b>Editör</b><i>Boşta</i></div>
+                  <div class="masa"><span class="sprite-yer"></span><b>Kalite Kontrol</b><i>Boşta</i></div>
+                </div>
+                <div class="k k--kesik" style="grid-column:span 6"><span class="et">Dağıtım ve öğrenme</span>
+                  <div class="masa"><span class="sprite-yer"></span><b>Yayıncı</b><i>Boşta</i></div>
+                  <div class="masa"><span class="sprite-yer"></span><b>Analist</b><i>Boşta</i></div>
+                  <div class="masa"><span class="sprite-yer"></span><b>Arşivci</b><i>Not yazıyor</i></div>
+                </div>
+              </div>
+            </div>
+            <div class="yg" style="gap:6px">
+              <div class="k k--secili"><span class="no">5</span>
+                <span class="et">Onay bekleyenler</span>
+                <b>K2 · Kare ve bütçe onayı</b>
+                <span>8 kare hazır, tahmini 150 kr</span>
+                <span class="dg">İncele ve onayla</span>
+              </div>
+              <div class="k"><span class="no">6</span>
+                <span class="et">Olay günlüğü</span>
+                <div class="sr sr--sabit"><span class="et">14:32</span><span class="cz"></span></div>
+                <div class="sr sr--sabit"><span class="et">14:31</span><span class="cz" style="--w:70%"></span></div>
+                <div class="sr sr--sabit"><span class="et">14:29</span><span class="cz" style="--w:86%"></span></div>
+                <div class="sr sr--sabit"><span class="et">14:27</span><span class="cz" style="--w:58%"></span></div>
+                <div class="sr sr--sabit"><span class="et">14:24</span><span class="cz" style="--w:76%"></span></div>
+                <div class="sr sr--sabit"><span class="et">14:20</span><span class="cz" style="--w:64%"></span></div>
+                <div class="sr"><span class="cip cip--dolu">Tümü</span><span class="cip">Hata</span><span class="cip">Onay</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="k"><span class="no">7</span>
+            <span class="et">Üretim hattı</span>
+            <div class="sr sr--sabit" style="gap:3px;font-size:8.5px;text-align:center">
+              <span class="k k--koyu" style="flex:1;padding:3px 1px">01</span>
+              <span class="k k--koyu" style="flex:1;padding:3px 1px">02</span>
+              <span class="k k--koyu" style="flex:1;padding:3px 1px">03</span>
+              <b>◆</b>
+              <span class="k k--koyu" style="flex:1;padding:3px 1px">04</span>
+              <span class="k k--secili" style="flex:1.6;padding:3px 1px"><b>05 ◇ K2</b></span>
+              <span class="k" style="flex:1;padding:3px 1px">06</span>
+              <span class="k" style="flex:1;padding:3px 1px">07</span>
+              <span class="k" style="flex:1;padding:3px 1px">08</span>
+              <b>◇</b>
+              <span class="k" style="flex:1;padding:3px 1px">09</span>
+              <span class="k" style="flex:1;padding:3px 1px">10</span>
+            </div>
+            <span class="et">Dolu kutu: bitti · Vurgulu: sürüyor · ◆ geçilen kapı · ◇ bekleyen kapı</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <ol class="aciklama">
+      <li>Durum şeridi aktif videoyu, aşamayı, kalan Higgsfield kredisini, ElevenLabs karakterini ve geçen süreyi gösterir. Bağlantı göstergesi CANLI ya da DEMO yazar.</li>
+      <li>Stüdyo katı beş odadan oluşur, her oda bir departmandır. Her ajan masasında piksel bir karakter olarak durur.</li>
+      <li>İş emri panosu, Direktör'ün o an kime ne iş verdiğini yazar. İş bir ajandan diğerine geçerken panoda ve masalar arasında kısa bir devir animasyonu oynar.</li>
+      <li>Çalışan ajanın masası vurgulanır, karakteri hareket eder ve ilerlemesi (5/8) masada yazar. Durumlar: Boşta, Sırada, Çalışıyor, Onay bekliyor, Tamam, Hata.</li>
+      <li>Onay bekleyenler, senden karar isteyen kapıları en üstte tutar. Düğme seni Notion'daki onay kaydına götürür.</li>
+      <li>Olay günlüğü her ajan adımını saatiyle listeler, hata ve onay olaylarına süzülebilir.</li>
+      <li>Üretim hattı 10 aşamayı ve 3 kapıyı tek satırda gösterir. Bir aşamaya tıklayınca o aşamanın olayları ve çıktıları açılır.</li>
+    </ol>
+  </figure>
+
+  <figure class="tel-sekil">
+    <figcaption><b>AP-2 · AP-3 · AP-4</b>Ajan çekmecesi ve mobil. Telefonda stüdyo katı iki sütunlu kart ızgarasına, hat dikey listeye döner.</figcaption>
+    <div class="tel-sira">
+      <div class="tel tel--cekmece">
+        <div class="t-ust"><span>Ajan çekmecesi</span><span>✕</span></div>
+        <div class="t-govde">
+          <div class="k"><span class="no">1</span>
+            <div class="sr sr--sabit"><span class="sprite-yer" style="width:34px;height:38px"></span><div class="yg"><b>Görüntü Operatörü</b><span class="et">Üretim · OPR</span><span class="cip cip--dolu" style="justify-self:start">Çalışıyor</span></div></div>
+          </div>
+          <div class="k"><span class="no">2</span><span class="et">Şu anki iş</span><span>Sahne 5 klibi üretiliyor</span><span class="cz cz--kalin" style="--w:62%"></span><span class="et">5 / 8 klip · 3 dk 10 sn</span></div>
+          <div class="k"><span class="no">3</span><span class="et">Bu videoda</span>
+            <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:5px;text-align:center"><div class="k k--koyu"><b>94 kr</b><span class="et">Kredi</span></div><div class="k k--koyu"><b>11 dk</b><span class="et">Süre</span></div><div class="k k--koyu"><b>1</b><span class="et">Tekrar</span></div></div>
+          </div>
+          <div class="k"><span class="et">Girdi ve çıktı</span><span>← Sahne planı (Görsel Yönetmen)</span><span>→ Klipler (Kurgucu)</span></div>
+          <div class="k"><span class="et">Son olaylar</span><span class="cz"></span><span class="cz" style="--w:72%"></span><span class="cz" style="--w:84%"></span></div>
+          <div class="sr"><span class="dg" style="flex:1">Talimatını gör</span><span class="dg" style="flex:1">n8n'de aç</span></div>
+        </div>
+      </div>
+
+      <div class="tel tel--mobil">
+        <div class="t-ust"><span>AJAN PANELİ</span><span class="cip cip--dolu">● CANLI</span></div>
+        <div class="t-govde">
+          <div class="k"><span class="no">4</span><div class="sr sr--sabit"><span class="cip cip--dolu">#012</span><span style="flex:1;display:grid;gap:2px"><span class="et">05 / 10 · Üretim</span><span class="cz cz--kalin" style="--w:50%"></span></span></div></div>
+          <div class="k k--secili"><span class="no">5</span><span class="et">Onay bekliyor</span><b>K2 · Kare ve bütçe onayı</b><span class="dg">İncele ve onayla</span></div>
+          <div class="k"><span class="et">Şu an çalışan</span><div class="masa masa--simdi"><span class="sprite-yer"></span><b>Görüntü Operatörü</b><i>Klip 5/8</i></div></div>
+          <div class="k"><span class="no">6</span><span class="et">Ajanlar (14)</span>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:4px">
+              <div class="masa"><span class="sprite-yer"></span><b>Direktör</b><i>İzliyor</i></div>
+              <div class="masa"><span class="sprite-yer"></span><b>Stratejist</b><i>Tamam</i></div>
+              <div class="masa"><span class="sprite-yer"></span><b>Senarist</b><i>Tamam</i></div>
+              <div class="masa"><span class="sprite-yer"></span><b>Kurgucu</b><i>Sırada</i></div>
+            </div>
+            <span class="et">+10 ajan · departmana göre süz</span>
+          </div>
+        </div>
+        <div class="t-alt"><span class="sec">Stüdyo</span><span>Hat</span><span>Günlük</span><span>Ayar</span></div>
+      </div>
+
+      <div class="tel tel--mobil">
+        <div class="t-ust"><span>Üretim hattı</span><span class="cip">#012</span></div>
+        <div class="t-govde">
+          <div class="k"><span class="no">7</span>
+            <div class="sr sr--sabit"><span class="nk nk--dolu"></span><span style="flex:1">01 Fikir ve brif</span><span class="et">Tamam</span></div>
+            <div class="sr sr--sabit"><span class="nk nk--dolu"></span><span style="flex:1">02 Araştırma</span><span class="et">Tamam</span></div>
+            <div class="sr sr--sabit"><span class="nk nk--dolu"></span><span style="flex:1">03 Senaryo</span><span class="et">Tamam</span></div>
+            <div class="sr sr--sabit"><b>◆</b><span style="flex:1">K1 Senaryo onayı</span><span class="et">Verildi</span></div>
+            <div class="sr sr--sabit"><span class="nk nk--dolu"></span><span style="flex:1">04 Sahne planı</span><span class="et">Tamam</span></div>
+            <div class="k k--secili"><div class="sr sr--sabit"><span class="nk nk--simdi"></span><b style="flex:1">05 Üretim</b><span class="et">Sürüyor</span></div>
+              <div class="yg girinti"><span>Ses · tamam</span><span>Müzik · tamam</span><span>Görsel · klip 5/8</span></div>
+            </div>
+            <div class="sr sr--sabit"><b>◇</b><span style="flex:1">K2 Kare ve bütçe onayı</span><span class="et">Bekliyor</span></div>
+            <div class="sr sr--sabit"><span class="nk"></span><span style="flex:1">06 Kurgu</span></div>
+            <div class="sr sr--sabit"><span class="nk"></span><span style="flex:1">07 Son rötuş</span></div>
+            <div class="sr sr--sabit"><span class="nk"></span><span style="flex:1">08 Kalite kontrol</span></div>
+            <div class="sr sr--sabit"><b>◇</b><span style="flex:1">K3 Yayın onayı</span></div>
+            <div class="sr sr--sabit"><span class="nk"></span><span style="flex:1">09 Yayın</span></div>
+            <div class="sr sr--sabit"><span class="nk"></span><span style="flex:1">10 Analiz ve arşiv</span></div>
+          </div>
+        </div>
+        <div class="t-alt"><span>Stüdyo</span><span class="sec">Hat</span><span>Günlük</span><span>Ayar</span></div>
+      </div>
+    </div>
+    <ol class="aciklama">
+      <li>Bir ajana tıklayınca çekmece açılır. Masaüstünde sağdan, telefonda alttan gelir.</li>
+      <li>Şu anki iş, ajanın elindeki işi ve ilerlemesini gösterir.</li>
+      <li>Bu videoda sayaçları, ajanın harcadığı krediyi, süreyi ve tekrar sayısını verir.</li>
+      <li>Mobil durum şeridi video numarası ve aşama ilerlemesine iner, sayaçlar Ayar sekmesine taşınır.</li>
+      <li>Bekleyen onay mobilde ajanların üstünde durur, çünkü telefondan yapılacak asıl iş onay vermektir.</li>
+      <li>Ajanlar iki sütunlu kartlardır, çalışan ajan ayrıca en üstte gösterilir.</li>
+      <li>Hat sekmesi 10 aşamayı ve 3 kapıyı dikey listeler. Süren aşama alt işleriyle birlikte açık gelir.</li>
+    </ol>
+  </figure>
+
+  <h3>Görsel yön</h3>
+  <p class="metin">Yukarıdaki çizimler yerleşimi gösterir, görünümü göstermez. Panelin hedeflediği görünüm aşağıdaki örnek karedir: koyu lacivert zemin, sert kenarlı gölgeler, piksel yazı ve 12×14 piksellik karakterler. Düzen güncel bir arayüz gibi ferah kalır, piksel dili karakterlerde, rakamlarda ve durum etiketlerinde kullanılır.</p>
+  <div class="piksel" id="piksel-ornek">
+    <div class="p-hud"><b>AJAN PANELİ</b><span>VİDEO #012</span><span class="p-cubuk" role="img" aria-label="Aşama 5 / 10"><i></i></span><span>AŞAMA 05/10</span><span class="p-durum p-tamam">● CANLI</span></div>
+    <div class="p-oda"><span>ÜRETİM ODASI</span>
+      <div class="p-masalar">
+        <div class="p-masa"><canvas width="12" height="14" data-ajan="yonetmen" aria-hidden="true"></canvas><strong>Görsel Yönetmen</strong><span class="p-durum p-tamam">TAMAM</span></div>
+        <div class="p-masa p-masa--calis"><canvas width="12" height="14" data-ajan="operator" aria-hidden="true"></canvas><strong>Görüntü Operatörü</strong><span class="p-durum p-calis">ÇALIŞIYOR 5/8</span></div>
+        <div class="p-masa"><canvas width="12" height="14" data-ajan="ses" aria-hidden="true"></canvas><strong>Seslendirmen</strong><span class="p-durum p-onay">ONAY BEKLİYOR</span></div>
+        <div class="p-masa"><canvas width="12" height="14" data-ajan="muzik" aria-hidden="true"></canvas><strong>Müzisyen</strong><span class="p-durum p-bos">BOŞTA</span></div>
+      </div>
+    </div>
+    <div class="p-palet" aria-label="Renk paleti">
+      <span><i style="--b:var(--p-sari)"></i>Çalışıyor</span><span><i style="--b:var(--p-cam)"></i>Onay bekliyor</span><span><i style="--b:var(--p-yesil)"></i>Tamam</span><span><i style="--b:var(--p-kirmizi)"></i>Hata</span><span><i style="--b:var(--p-pembe)"></i>Devir</span><span><i style="--b:var(--p-soluk)"></i>Boşta</span>
+    </div>
+  </div>
+  <p class="metin kucuk" style="margin-top:14px">Örnek kare canlı veri okumaz, yalnızca görünümü tanıtır. Karakterler birkaç satırlık harf haritasından çizilir, bu yüzden her ajanın saçını, kıyafetini ve aksesuarını ayar dosyasından değiştirmek kolaydır.</p>
+</section>
+
+<!-- @@BOLUM:model -->
+<!-- @@BOLUM:araclar -->
+<!-- @@BOLUM:skiller -->
+<!-- @@BOLUM:sorular -->
+<!-- @@BOLUM:sonraki -->
+
+</main>
+</div>
+
+<script>
+/* Piksel karakterler: her satır 12 karakter. Nokta boş pikseldir, harfler palet anahtarıdır. */
+(function () {
+  var GOVDE = [
+    "....hhhh....",
+    "...hhhhhh...",
+    "...hssssh...",
+    "...sesses...",
+    "...ssssss...",
+    "....ssss....",
+    "..cccccccc..",
+    ".cccccccccc.",
+    ".sccccccccs.",
+    ".sccccccccs.",
+    "...dddddd...",
+    "...dd..dd...",
+    "...dd..dd...",
+    "..bbb..bbb.."
+  ];
+  var ORTAK = { s: "#F2C9A0", e: "#14162E", d: "#2B2F63", b: "#0B0C1C" };
+  var AJANLAR = {
+    yonetmen: { h: "#5B3A1E", c: "#FF6BA8", ust: ["...aaaaaa...", "..aaaaaaaa.."], a: "#FFD23F" },
+    operator: { h: "#1F1F2B", c: "#4DE2E8", ust: null, yan: true, a: "#FFD23F" },
+    ses:      { h: "#B5651D", c: "#63E38A", ust: null, a: "#FFD23F" },
+    muzik:    { h: "#EDEBFF", c: "#9D7BFF", ust: null, a: "#FFD23F" }
+  };
+  document.querySelectorAll("canvas[data-ajan]").forEach(function (tuval) {
+    var tanim = AJANLAR[tuval.dataset.ajan];
+    if (!tanim || !tuval.getContext) return;
+    var satirlar = GOVDE.slice();
+    if (tanim.ust) { satirlar[0] = tanim.ust[0]; satirlar[1] = tanim.ust[1]; }
+    if (tanim.yan) { satirlar[2] = "..ahssssha.."; satirlar[3] = "..asessesa.."; }
+    var renk = { h: tanim.h, c: tanim.c, a: tanim.a, s: ORTAK.s, e: ORTAK.e, d: ORTAK.d, b: ORTAK.b };
+    var cizim = tuval.getContext("2d");
+    satirlar.forEach(function (satir, y) {
+      for (var x = 0; x < satir.length; x++) {
+        var harf = satir.charAt(x);
+        if (harf === ".") continue;
+        cizim.fillStyle = renk[harf];
+        cizim.fillRect(x, y, 1, 1);
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
