@@ -1,0 +1,18 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "onizleme",
+      "runtimeExecutable": "powershell.exe",
+      "runtimeArgs": [
+        "-NoProfile",
+        "-NonInteractive",
+        "-File",
+        "betikler/onizleme-sunucu.ps1",
+        "-Port",
+        "4173"
+      ],
+      "port": 4173
+    }
+  ]
+}

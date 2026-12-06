@@ -45,7 +45,9 @@ yeniden yüklenir: burada yazanlar sohbet geçmişinden daha güvenilirdir.
 | `n8n/` | n8n workflow kaynak kodları ve kurulum notları |
 | `referanslar/` | İzlenen YouTube / Instagram / TikTok videolarının analiz notları |
 | `betikler/yedekle.ps1` | Anlık yedek betiği (ayarları dosyanın başında) |
+| `betikler/onizleme-sunucu.ps1` | Kurulumsuz yerel önizleme sunucusu: yalnızca `docs/`, `web/`, `referanslar/` klasörlerini `localhost:4173` üzerinden sunar |
 | `.claude/settings.json` | PreCompact kancası: her sıkıştırmadan önce yedek betiğini çağırır |
+| `.claude/launch.json` | Önizleme bölmesinin sunucu tanımı (`onizleme`) |
 
 ## Ortam (2026-12-06 itibarıyla doğrulandı)
 

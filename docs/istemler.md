@@ -69,3 +69,56 @@ Bağlayıcı noktalar
 
 Uygulaması: bu dosya (istemler), `betikler/yedekle.ps1` (anlık yedek), `.claude/settings.json` içindeki
 PreCompact kancası (her sıkıştırmadan önce otomatik yedek) ve git commit'leri.
+
+## İ-004 · 6 Aralık 2026 · Depo entegrasyonu
+
+Yedek düzeni kurulurken, tur ortasında gönderildi. Her adres kendi satırında yazılmıştı.
+
+> https://github.com/DmitriyGolub/threejs-devtools-mcp 
+> https://github.com/cloudai-x/threejs-skills
+> https://github.com/heygen-com/hyperframes
+> https://github.com/Asbeel24/cinematic3d
+> https://github.com/erickirmer17-lgtm/motion-director
+> https://github.com/majidmanzarpour/threejs-game-skills
+> https://github.com/ahujasid/mcp-for-blender
+> https://github.com/iart-ai/webgl-animation-skills
+> https://github.com/cumalibilgic/cinematic-3d-video
+> https://github.com/modelcontextprotocol/modelcontextprotocol
+>
+> bu repoları projeye ve claude hesabıma entegre edelim.
+
+Bağlayıcı noktalar
+
+1. Listedeki on GitHub deposu projeye entegre edilir.
+2. Aynı depolar kullanıcının Claude hesabına da entegre edilir.
+
+Uygulama notu (Claude'un çıkarımı): `CLAUDE.md` kural 6 gereği her indirme ve kurulum için dosya adı, kaynak
+ve boyut belirtilerek izin alınır; kural 8 gereği kurulum Faz 1 işidir. Bu yüzden önce depolar incelenir
+(içerik, lisans, boyut, gereksinim, güvenlik), sonuç plan paketine ve `docs/araclar.md` dosyasına yazılır.
+
+## İ-005 · 6 Aralık 2026 · Referans video analizi ve animasyon rehberi
+
+> https://www.youtube.com/watch?v=mu_8D93Dkik
+>
+> bu videoyu bana detaylı bir şekilde analiz et. buradaki verilen animasyon ve karakter tasarımıyla ilgili tüm konuları bir html dökümanı olarak sıfırdan ileri seviye olarak indirebileceğim dosya halinde bana gönder.
+
+Bağlayıcı noktalar
+
+1. Bağlantıdaki YouTube videosu ayrıntılı biçimde analiz edilir.
+2. Videodaki animasyon ve karakter tasarımı konularının tamamı, sıfırdan ileri seviyeye uzanan tek bir HTML dökümanına dönüştürülür.
+3. Döküman indirilebilir dosya olarak teslim edilir.
+
+## İ-006 · 6 Aralık 2026 · Önizleme sunucusu
+
+Depo incelemesi ve mimari panel arka planda çalışırken gönderildi. İngilizce yazılmıştı; uygulamanın önizleme
+düğmesinden gelmiş olabilir (Claude'un çıkarımı).
+
+> Detect this project's dev servers, write them to .claude/launch.json, then call preview_start.
+
+Bağlayıcı noktalar
+
+1. Projedeki geliştirme sunucuları tespit edilir ve `.claude/launch.json` dosyasına yazılır.
+2. Ardından önizleme başlatılır.
+
+Uygulaması: projede tanımlı sunucu yoktu (paket dosyası yok, Node ve Python kurulu değil). Kurulum gerektirmeyen
+`betikler/onizleme-sunucu.ps1` yazıldı ve `.claude/launch.json` içine `onizleme` adıyla tanımlandı.
