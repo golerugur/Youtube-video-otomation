@@ -699,3 +699,20 @@ Bağlayıcı noktalar
 
 Uygulama notu: fotoğrafsız, marka ve model adı geçmeyen tarifle tek kare istendi. Higgsfield bunu da "Rejected due
 to copyright restrictions" (`ip_detected`) ile reddetti. Üç denemede de kare çıkmadı.
+
+## İ-049 · 8 Aralık 2026 · Karakteri kodla kurma onayı
+
+İ-048 raporunun altındaki yanıt düğmesinden gönderildi. Soru: "Karakteri Higgsfield yerine kodla (Three.js 3B
+model, kredisiz) kurayım mı?"
+
+> Evet, kodla kur
+
+Bağlayıcı noktalar
+
+1. Araba karakteri Higgsfield yerine Three.js ile 3B model olarak kodla kurulur; kredi harcanmaz.
+
+Uygulama notu: `web/karakter/` altında "Biblo" taslağı kuruldu (`index.html`, `karakter.js`; Three.js r170, depodaki
+skill şablonundan kopyalandı, yeni indirme yok). Farlar göz, ön tampon gülümseme; port bagaj, beyaz güneşlik,
+beyaz jant korunur; arka plakada karakter adı yazar. Zıplama, göz kırpma, kendi dönme, gece kipi var. Yerel
+önizlemede masaüstü ve 375 px genişlikte açıldı, konsol hatası yok. "Biblo" adı arka camdaki yazıdan alındı
+(Claude'un seçimi). Görünüm taslaktır; kullanıcı onayı bekliyor.

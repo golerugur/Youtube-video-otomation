@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Biblo — karakter taslağı</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #bfe3f2; font-family: system-ui, "Segoe UI", sans-serif; }
+  canvas { display: block; width: 100vw; height: 100vh; height: 100dvh; touch-action: none; cursor: grab; }
+  canvas:active { cursor: grabbing; }
+  .baslik { position: fixed; top: 14px; left: 16px; color: #17303a; pointer-events: none; }
+  .baslik h1 { margin: 0; font-size: 20px; letter-spacing: .02em; }
+  .baslik p { margin: 2px 0 0; font-size: 12px; opacity: .75; }
+  .dugmeler { position: fixed; left: 0; right: 0; bottom: max(14px, env(safe-area-inset-bottom)); display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; padding: 0 10px; }
+  button { font: inherit; font-size: 14px; font-weight: 600; padding: 10px 14px; border: 0; border-radius: 999px; background: #fffdf3; color: #17303a; box-shadow: 0 2px 0 #17303a33, 0 6px 18px #17303a22; cursor: pointer; }
+  button:active { transform: translateY(1px); }
+  button[aria-pressed="true"] { background: #17303a; color: #ffd84a; }
+  body.gece .baslik { color: #f5ecc8; }
+</style>
+</head>
+<body>
+<canvas id="sahne"></canvas>
+<div class="baslik">
+  <h1>Biblo</h1>
+  <p>Karakter taslağı · sürükle: döndür · tekerlek/iki parmak: yakınlaş</p>
+</div>
+<div class="dugmeler">
+  <button id="zipla">Zıpla</button>
+  <button id="kirp">Göz kırp</button>
+  <button id="don" aria-pressed="true">Kendi dönsün</button>
+  <button id="gece" aria-pressed="false">Gece</button>
+</div>
+<script type="module" src="karakter.js"></script>
+</body>
+</html>

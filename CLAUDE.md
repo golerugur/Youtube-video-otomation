@@ -43,6 +43,7 @@ yeniden yüklenir: burada yazanlar sohbet geçmişinden daha güvenilirdir.
 | `web/ikinci-beyin/` | "İkinci beyin": sekiz bölüm, mobil uyumlu. Elle yazılan içerik `notlar.js` içinde; ajanlar ve kararlar `web/ortak/` üzerinden gelir |
 | `web/ajan-paneli/` | Pixel görünümlü ajan paneli. Kullanıcı ayarları `ayarlar.js`, demo senaryosu `veri/demo.js`; canlı veri Faz 3'te bağlanır |
 | `web/ortak/` | Sayfaların ortak verisi: `takim.js` ve `kararlar.js` türetilir (elle düzenlenmez), `hat.js` 10 aşama ve 3 kapıdır |
+| `web/karakter/` | "Biblo": sarı klasik arabanın Three.js ile kodla kurulmuş karakter taslağı. Ayarlar `karakter.js` başında; Three.js kopyası `vendor/` altında |
 | `betikler/web-verisi-turet.ps1` | `ajanlar/takim.json` + talimatlar + `docs/kararlar.md` → `web/ortak/`. Takım ya da karar değişince çalıştırılır |
 | `n8n/` | n8n workflow kaynak kodları ve kurulum notları |
 | `referanslar/` | İzlenen YouTube / Instagram / TikTok videolarının analiz notları |
@@ -91,7 +92,7 @@ Fazların kapsamı, teslimatı ve çıkış koşulu `docs/plan/index.html` için
   süre ve maliyet. **Faz 4'e devreden:** ajan çıktıları şimdilik Claude Code alt ajanlarıyla üretilip `outputs`
   tablosuna yazılır; Notion ve Drive kimlikleri yok (KR-021). Tablolar boş; örnek çıktı
   `referanslar/son-isik-kosu-3.md`. Faz 4'e geçiş onayı verilmedi.
-- **Faz 4 — Üretim hattı:** sürüyor (İ-044; KR-023). Kararlar: Higgsfield Ekonomik kademe (`seedance_2_0_mini` 720p video, `seedream_5_5` 1k kare), karşılaştırma turu yok, tavan video başına 80 ve ayda 600 kredi (KR-024, KR-025); görsel stil stilize 3B (KR-026). Son Işık'ın sekiz karesi üretildi (8 kredi, bakiye 699,85; iş kimlikleri `referanslar/son-isik-kosu-3.md`); Kullanıcı Son Işık'ı durdurdu (İ-046): K2 verilmedi, klip üretilmedi; yeni üretim kullanıcının sarı klasik arabasının animasyon karakteri (İ-047). Üç kare denemesini (ikisi fotoğraflı, biri yalnızca metin; İ-048) Higgsfield telif filtresi reddetti (`ip_detected`); yol kararı kullanıcıda. Ses seçimi (S11) ve müzik (S5) bekliyor. Kapsam: ses, müzik, görsel; K2 onayı.
+- **Faz 4 — Üretim hattı:** sürüyor (İ-044; KR-023). Kararlar: Higgsfield Ekonomik kademe (`seedance_2_0_mini` 720p video, `seedream_5_5` 1k kare), karşılaştırma turu yok, tavan video başına 80 ve ayda 600 kredi (KR-024, KR-025); görsel stil stilize 3B (KR-026). Son Işık'ın sekiz karesi üretildi (8 kredi, bakiye 699,85; iş kimlikleri `referanslar/son-isik-kosu-3.md`); Kullanıcı Son Işık'ı durdurdu (İ-046): K2 verilmedi, klip üretilmedi; yeni üretim kullanıcının sarı klasik arabasının animasyon karakteri (İ-047). Üç kare denemesini (ikisi fotoğraflı, biri yalnızca metin; İ-048) Higgsfield telif filtresi reddetti (`ip_detected`). Bunun üzerine karakter kodla kuruldu (İ-049): `web/karakter/` altında Three.js taslağı "Biblo"; kredi harcanmadı, görünüm onayı bekliyor. Ses seçimi (S11) ve müzik (S5) bekliyor. Kapsam: ses, müzik, görsel; K2 onayı.
 - Faz 5 — Kurgu, son rötuş, kalite kontrol: CapCut teslim paketi; K3 onayı.
 - Faz 6 — Yayın ve öğrenme: yayın paketi, analiz, arşiv.
 
