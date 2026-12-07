@@ -200,3 +200,17 @@ Bağlayıcı noktalar
 
 1. Depo herkese açık kalır.
 2. Proje bu depoya gönderilir.
+
+## İ-013 · 7 Aralık 2026 · n8n kimlikleri girildi, sınama
+
+GitHub gönderimi raporunun altındaki yanıt düğmesinden gönderildi.
+
+> Girdim, sına
+
+Bağlayıcı noktalar
+
+1. Kullanıcı n8n Credentials ekranına kimlikleri girdiğini bildirir.
+2. Her servis için kredi harcamayan bağlantı sınaması yapılır (Faz 1 çıkış koşulu).
+
+Uygulama notu: aynı turda n8n kimlik listesi okundu; yalnızca "Gmail account" ve "Google Sheets account"
+görünüyordu. Yeni kimlik bulunmadığı için sınama yapılamadı.
