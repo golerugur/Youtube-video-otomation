@@ -1,7 +1,7 @@
 # Kullanıcının animasyon karakteri
 
 Kullanıcının kendi fotoğraflarından üretilen stilize 3B animasyon karakteri (İ-056). Vosvos'la aynı görünüm ve
-aynı kare modeli (`nano_banana_2_1`, KR-028). **Durum:** üç kare üretildi; ilk ikisi benzemedi (İ-057, İ-059). Üçüncüsü yüz fotoğrafının hafif stilizasyonla animasyona çevrilmiş hâlidir (İ-060: az efekt, yüz aynı kalsın). Görünüm onayı bekliyor. Henüz adı,
+aynı kare modeli (`nano_banana_2_1`, KR-028). **Durum:** dört kare üretildi; dördüncüsü neredeyse fotoğrafın kendisi (İ-061: daha da az efekt), görünüm onayı bekliyor. İlk üçü: ilk ikisi benzemedi (İ-057, İ-059). Üçüncüsü yüz fotoğrafının hafif stilizasyonla animasyona çevrilmiş hâlidir (İ-060: az efekt, yüz aynı kalsın). Görünüm onayı bekliyor. Henüz adı,
 arka/yan görünüşü ve Higgsfield elementi yok.
 
 ## Görünüm
@@ -15,7 +15,8 @@ düz lacivert tişört, siyah pantolon. Giyside yazı ve logo yok.
 |---|---|---|---|---|
 | Boydan, üç çeyrek önden, güneşli sokak | `nano_banana_2_1` | 768×1376 | `f0f6a5b1-7c0a-4304-943a-5c62ea89e958` | 1,5 |
 | Belden yukarı, önden; yüz fotoğrafa yaklaştırıldı | `nano_banana_2_1` | 768×1376 | `1ba1cfcc-1d5e-4455-9643-a4429399c92a` | 1,5 |
-| Yakın çekim, önden; fotoğraftan stil dönüşümü, hafif stilizasyon (güncel aday) | `nano_banana_2_1` | 768×1376 | `4e08b41a-7233-44f5-a86a-69ef6cfb3ba4` | 1,5 |
+| Yakın çekim, önden; fotoğraftan stil dönüşümü, hafif stilizasyon | `nano_banana_2_1` | 768×1376 | `4e08b41a-7233-44f5-a86a-69ef6cfb3ba4` | 1,5 |
+| Yakın çekim, önden; fotoğrafa çok yakın, etki çok az (güncel aday) | `nano_banana_2_1` | 768×1376 | `7a15250f-9bfc-4033-9e29-f62303a59d2a` | 1,5 |
 
 ## Referanslar
 

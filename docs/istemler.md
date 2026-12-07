@@ -882,3 +882,20 @@ Bağlayıcı noktalar
 Uygulama notu (İ-059, İ-060): yalnızca yüz fotoğrafı referans verilerek, yüz ve kadraj korunup yalnızca görünüm
 3B animasyona çevrildi (`nano_banana_2_1`; iş `4e08b41a-7233-44f5-a86a-69ef6cfb3ba4`; 1,5 kredi, bakiye 690,85 →
 689,35). Yakın çekim, önden; yüz hatları fotoğraftaki oranlarda, stilizasyon hafif. Görünüm onayı bekliyor.
+
+## İ-061 · 8 Aralık 2026 · Daha da az efekt
+
+Üçüncü kare raporunun altındaki yanıt düğmesinden gönderildi. Soru: "Bu üçüncü kareyi (yüz aynı, hafif animasyon)
+onaylıyor musunuz?"
+
+> Daha da az efekt
+
+Bağlayıcı noktalar
+
+1. Üçüncü kare onaylanmadı; stilizasyon daha da azaltılır.
+2. Claude'un çıkarımı: kare `nano_banana_2_1` ile (1,5 kredi) fotoğrafa çok yakın, yalnızca hafif bir animasyon
+   dokunuşuyla yeniden üretilir; ışık ve renk doğal kalır.
+
+Uygulama notu: dördüncü kare üretildi (`nano_banana_2_1`; iş `7a15250f-9bfc-4033-9e29-f62303a59d2a`; 1,5 kredi,
+bakiye 689,35 → 687,85). Sonuç neredeyse fotoğrafın kendisi: yüz ve arka plan aynı, animasyon etkisi yok denecek
+kadar az (ten biraz yumuşamış). Üçüncü kare ile bu kare iki uç; hangisinin esas alınacağı kullanıcıya soruldu.
