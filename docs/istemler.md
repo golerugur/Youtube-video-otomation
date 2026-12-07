@@ -526,3 +526,19 @@ gönderilmeden) yeniden çalıştırıldı. Koşu #3 için satır sayıları de�
 6 → 6, `runs` 1 → 1; `outputs` içinde 01 ve 02 aşamaları birer satır. Yan bulgular: yeniden çalıştırma olay
 zamanlarını yeni zamanla değiştiriyor; `runs` tablosunda koşu numarası boş bir satır var (20:45–20:46 UTC
 arasında ajan adımı akışının n8n arayüzünden beş kez elle çalıştırılmasından).
+
+## İ-037 · 8 Aralık 2026 · Ajan adımına girdi denetimi
+
+İ-036 raporunun altındaki yanıt düğmesinden gönderildi. Soru: "Ajan adımına koşu numarası boşsa durduran bir
+denetim ekleyeyim mi?"
+
+> Evet, ekle
+
+Bağlayıcı noktalar
+
+1. Ajan adımı, koşu numarası boşken tabloya yazmadan durur.
+
+Uygulama notu: ajan adımına "Girdiyi denetle" düğümü eklendi ve yayınlandı. Boş girdiyle sınama: akış hata verdi,
+`runs` tablosundaki boş satır değişmedi ve yenisi oluşmadı. Geçerli girdiyle sınama (koşu #3, aşama 01) başarılı.
+Bu sınama koşu #3'ün satırını geçici olarak aşama 01'e çekti; orkestratör sınama kipinde yeniden çalıştırılarak
+aşama 04 durumuna geri getirildi. Eski boş satır tabloda duruyor.

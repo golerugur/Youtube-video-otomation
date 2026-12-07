@@ -21,6 +21,29 @@ const al = trigger({
   }
 });
 
+// Girdi denetimi (İ-037): koşu numarası ya da aşama bilgisi eksikse akış tabloya yazmadan durur.
+// Önceden koşu numarasız elle çalıştırma runs tablosuna boş satır yazıyordu.
+const girdiDenetimi = node({
+  type: 'n8n-nodes-base.code',
+  version: 2,
+  config: {
+    name: 'Girdiyi denetle',
+    parameters: {
+      mode: 'runOnceForAllItems',
+      language: 'javaScript',
+      jsCode: `
+const g = $('Adımı al').first().json || {};
+const no = Number(g.kosu_no);
+const eksik = [];
+if (!Number.isInteger(no) || no < 1) eksik.push('kosu_no');
+for (const a of ['asama', 'kod', 'alt_ajan']) if (!String(g[a] || '').trim()) eksik.push(a);
+if (eksik.length) throw new Error('Ajan adımı eksik girdiyle çağrıldı: ' + eksik.join(', ') + '. Bu akış yalnızca orkestratörden çağrılır.');
+return $input.all();
+`
+    }
+  }
+});
+
 const kosuyuGuncelle = node({
   type: 'n8n-nodes-base.dataTable',
   version: 1.1,
@@ -356,7 +379,7 @@ return [{ json: { kosu_no: s.kosu_no, asama: s.asama, kod: s.kod, durum: s.durum
 const sonZincir = ayristir.to(ciktiyiYaz).to(ajanBitti).to(olay).to(sonuc);
 
 export default workflow('wf-2x-ajan-adimi', 'WF-20…23 · Ajan adımı')
-  .add(al).to(kosuyuGuncelle).to(ajanCalisiyor).to(oncekiCiktilar)
+  .add(al).to(girdiDenetimi).to(kosuyuGuncelle).to(ajanCalisiyor).to(oncekiCiktilar)
   .to(hazirMi
     .onTrue(hazirCikti.to(sonZincir))
     .onFalse(ortakTalimat.to(ajanTalimati).to(cerceve).to(istemiKur).to(ajan).to(sonZincir)));
