@@ -618,3 +618,20 @@ Bağlayıcı noktalar
 2. Gerekçe (kullanıcının bildirdiği): n8n'in alt sürümü kullanılıyor; yalnızca MCP var, API olmuyor.
 3. Claude'un çıkarımı: n8n içindeki Claude çağrısı sınanmadan kapanır; bu bir sapmadır ve kayda geçer. Faz 4'e
    geçiş bu istemin kapsamında değildir, ayrıca onay ister.
+
+## İ-044 · 8 Aralık 2026 · Faz 4'e geçiş
+
+Faz 3 kapanış raporunun altındaki yanıt düğmesinden gönderildi. Soru: "Faz 4'e (üretim hattı) geçeyim mi?"
+
+> Evet, Faz 4'e geç
+
+Bağlayıcı noktalar
+
+1. Faz 4'e (üretim hattı) geçilir.
+2. Claude'un çıkarımı: bu onay Higgsfield modelini, harcama tavanını ve görsel stili kapsamaz (M1–M3, kural 3);
+   kredi harcayan üretim bu kararlar verilmeden başlamaz.
+
+Uygulama notu: Faz 4'ün ilk adımı olarak M1–M3 ve görsel stil soru formuyla soruldu. Yanıtlar: M1 kademe =
+"Ekonomik"; M2 karşılaştırma turu = "Hayır, atla"; M3 tavan = "80 / 600"; görsel stil = "Evet, stilize 3B
+(Recommended)". Fiyatlar 8 Aralık 2026'da ücretsiz tahminle doğrulandı: seedance_2_0_mini 720p 5 sn klip 5 kredi,
+seedream_5_5 1k kare 1 kredi. Bakiye 707,85 kredi. Kredi harcanmadı.

@@ -21,7 +21,7 @@ window.VO_NOTLAR = {
     { no: 1, ad: "Temel ve bağlantılar", durum: "kapandi" },
     { no: 2, ad: "Web sayfaları", durum: "kapandi" },
     { no: 3, ad: "n8n çekirdek hattı", durum: "kapandi" },
-    { no: 4, ad: "Üretim hattı", durum: "sirada" },
+    { no: 4, ad: "Üretim hattı", durum: "suruyor" },
     { no: 5, ad: "Kurgu, son rötuş, kalite kontrol", durum: "sirada" },
     { no: 6, ad: "Yayın ve öğrenme", durum: "sirada" }
   ],

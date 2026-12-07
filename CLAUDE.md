@@ -77,8 +77,8 @@ yeniden yüklenir: burada yazanlar sohbet geçmişinden daha güvenilirdir.
 Fazların kapsamı, teslimatı ve çıkış koşulu `docs/plan/index.html` içindeki "Faz planı" bölümündedir.
 
 - Faz 0 — Plan ve onay: **kapandı**. Kullanıcı 7 Aralık 2026'da onayladı (İ-008; KR-009…KR-012).
-  Onay kapsamı: P1, P2, P3 (altı program), P4 (D1–D5, caveman dahil), S3. Kapsam dışı ve hâlâ bekleyen:
-  M1–M3 (Higgsfield modeli ve tavan), S7 (herkese açık sayfa deposu), diğer S soruları.
+  Onay kapsamı: P1, P2, P3 (altı program), P4 (D1–D5, caveman dahil), S3. Kapsam dışıydı, sonradan karara bağlandı:
+  M1–M3 (KR-024, KR-025), S7 (KR-016). Diğer S soruları bekliyor.
 - Faz 1 — Temel ve bağlantılar: **kapandı**. Kullanıcı 7 Aralık 2026'da kapattı (İ-018; KR-014). Bağlantı sınamaları
   MCP üzerinden yapıldı. **Faz 3'e devreden iş:** n8n Credentials kayıtları (Anthropic, ElevenLabs, Notion,
   Google Drive, GitHub) Faz 3'ün ilk adımıdır; kullanıcı girer. GitHub deposu herkese açıktır (KR-013).
@@ -91,7 +91,7 @@ Fazların kapsamı, teslimatı ve çıkış koşulu `docs/plan/index.html` için
   süre ve maliyet. **Faz 4'e devreden:** ajan çıktıları şimdilik Claude Code alt ajanlarıyla üretilip `outputs`
   tablosuna yazılır; Notion ve Drive kimlikleri yok (KR-021). Tablolar boş; örnek çıktı
   `referanslar/son-isik-kosu-3.md`. Faz 4'e geçiş onayı verilmedi.
-- Faz 4 — Üretim hattı: ses, müzik, görsel; onaylı Higgsfield modeli; K2 onayı.
+- **Faz 4 — Üretim hattı:** sürüyor (İ-044; KR-023). Kararlar: Higgsfield Ekonomik kademe (`seedance_2_0_mini` 720p video, `seedream_5_5` 1k kare), karşılaştırma turu yok, tavan video başına 80 ve ayda 600 kredi (KR-024, KR-025); görsel stil stilize 3B (KR-026). Henüz kredi harcanmadı; ses seçimi (S11), müzik (S5) ve K2 bekliyor. Kapsam: ses, müzik, görsel; K2 onayı.
 - Faz 5 — Kurgu, son rötuş, kalite kontrol: CapCut teslim paketi; K3 onayı.
 - Faz 6 — Yayın ve öğrenme: yayın paketi, analiz, arşiv.
 

@@ -30,6 +30,10 @@ değişen karar yeni satırla yazılır ve eskisine atıf yapar. Kodlar `KR-` il
 | KR-020 | 7 Aralık 2026 | S10: K1, K2, K3 onay istekleri e-postayla gelir (n8n'deki Gmail kimliği); Telegram kurulmaz. | Yeni kimlik gerektirmez | Kullanıcı, soru formuyla |
 | KR-021 | 7 Aralık 2026 | Faz 3 Notion kimliği beklenmeden ilerler: çıktılar geçici olarak n8n `outputs` tablosuna yazılır. 01–04 aşamaları tek "ajan adımı" akışıyla çalışır; talimatlar akışa gömülmez, yayınlanan depodan okunur (tek kaynak). İçerik çerçevesi `ajanlar/cerceve.md` dosyasındadır. | Notion kimliği yok (İ-025); tek akış bakımı kolaylaştırır | Kullanıcı (İ-025); akış yapısı Claude (yöntem kararı) |
 | KR-022 | 8 Aralık 2026 | Faz 3 kapandı, bir sapmayla: n8n içindeki Claude çağrısı sınanmadı ve süre ile maliyet ölçülmedi. Hattın kalanı hazır çıktılarla sınandı: giriş formu, 01–03, K1 e-postası, onay ve ret dalları, 04, panel, hata yakalayıcı, çift kayıt. Ajan çıktıları bu arada Claude Code alt ajanlarıyla üretilip `outputs` tablosuna yazılır ("Çıktı hazır mı?" dalı). Faz 4'e geçiş ayrıca onay ister. | Kullanıcının bildirdiği: n8n'in alt sürümü kullanılıyor; yalnızca MCP var, API olmuyor (İ-043). n8n'deki Anthropic kimliği reddediliyor (İ-026) | Kullanıcı (İ-043) |
+| KR-023 | 8 Aralık 2026 | Faz 4 başladı. | Faz 3 kapandı (KR-022) | Kullanıcı (İ-044) |
+| KR-024 | 8 Aralık 2026 | M1: Higgsfield Ekonomik kademe. Video `seedance_2_0_mini` 720p (5 sn klip 5 kredi), kare `seedream_5_5` 1k (1 kredi); 8 klipli kısa video yüzde 25 payla yaklaşık 60 kredi. Model her çağrıda adıyla yazılır, `auto` kullanılmaz. M2: karşılaştırma turu yapılmaz. | Fiyatlar 8 Aralık 2026'da ücretsiz tahminle doğrulandı; bakiye 707,85 kredi. Claude'un önerisi Dengeli kademe ve karşılaştırma turuydu; kullanıcı Ekonomik'i seçti ve turu atladı | Kullanıcı, soru formuyla |
+| KR-025 | 8 Aralık 2026 | M3: Higgsfield harcama tavanı video başına 80, ayda 600 kredi. Tavan aşılacaksa üretim durur ve kullanıcıya sorulur. | Ekonomik kademenin 60 kredilik tahminine yenileme payı bırakır | Kullanıcı, soru formuyla |
+| KR-026 | 8 Aralık 2026 | Görsel stil: yumuşak boyalı dokulu, iri ve sade kütleli stilize 3B; kontur yok, ince ayrıntı az; palet gece laciverti, sıcak amber, pas turuncusu, sabah krem-şeftali (`referanslar/son-isik-kosu-3.md`, aşama 04). | İlk videonun sahne planındaki öneri | Kullanıcı, soru formuyla |
 
 ## Onay bekleyen kararlar
 
@@ -42,5 +46,5 @@ Bekleyen kararların tek kaynağı plan sayfasıdır: `docs/plan/index.html`, 01
 | P2 | Faz planı | Yedi faz, her biri kullanıcı onayıyla kapanır | Onaylandı (KR-009) |
 | P3 | Kurulum izinleri | Yedi programdan ilk altısı, 248,3 MB; yedisi 263,3 MB (`docs/araclar.md`) | Onaylandı: ilk altısı (KR-010) |
 | P4 | Üç skill ve on depo | Depolar: üçünü al, ikisini sonraya bırak, beşini kurma (D1–D4). Skiller: eklenti açılmaz, yalnızca seçili dosyalar kopyalanır (D5; `docs/araclar.md`) | Onaylandı (KR-011) |
-| M1–M3 | Higgsfield kademesi, karşılaştırma turu, harcama tavanı | Dengeli kademe; karşılaştırma turu 67,5 kredi; tavan video başına 150, ayda 1.000 kredi; plan sayfası 09 | Bekliyor |
+| M1–M3 | Higgsfield kademesi, karşılaştırma turu, harcama tavanı | Dengeli kademe; karşılaştırma turu 67,5 kredi; tavan video başına 150, ayda 1.000 kredi; plan sayfası 09 | Karara bağlandı: Ekonomik kademe, tur yok, tavan 80 / 600 (KR-024, KR-025) |
 | S1–S11 | Açık sorular | Plan sayfası 12. S8, 7 Aralık 2026'da "caveman nerede kullanılsın" sorusundan "altyazısız referans videolar" sorusuna çevrildi; caveman kararı D5'e taşındı | Bekliyor |
