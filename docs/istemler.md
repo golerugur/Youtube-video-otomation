@@ -429,3 +429,17 @@ Bağlayıcı noktalar
 
 Uygulama notu: WF-10'a "Direktör K1 verdi" ve "Direktör K1 geri gönderdi" düğümleri eklendi ve yayınlandı.
 Gerçek koşuyla sınanmadı; koşu #3'ün Direktör satırı eski hâliyle kaldı.
+
+## İ-030 · 7 Aralık 2026 · Koşu #4
+
+İ-029 raporunun altındaki yanıt düğmesinden gönderildi. Soru: "Düzeltmeyi ve ret dalını sınamak için koşu #4'ü
+hazır çıktılarla açayım mı?"
+
+> Evet, koşu #4'ü aç
+
+Bağlayıcı noktalar
+
+1. Koşu #4 hazır çıktılarla açılır; Direktör durumu düzeltmesi ve ret dalı bu koşuyla sınanır.
+
+Uygulama notu: koşu #3 çıktılarının kısaltılmış kopyaları `4:01`…`4:03` olarak tabloya yazıldı. Koşu #4 "Ret dalı
+sınaması" formdan açıldı ve K1 onay e-postasında bekliyor.

@@ -52,7 +52,7 @@ durum, ozet, icerik) yazılır.
 - Direktör satırı K1 yanıtından sonra güncelleniyor (İ-029: "Direktör K1 verdi" ve "Direktör K1 geri gönderdi" düğümleri yayınlandı; gerçek koşuyla sınanmadı). Koşu #3'ün Direktör satırı eski hâliyle "onay_bekliyor" kaldı.
 - n8n içindeki Claude çağrısı hâlâ sınanmadı; hazır çıktı dalı bunun yerine geçmez.
 - Çalıştırma süresi (5 dakika sınırı) ve Claude API maliyeti ölçülmedi.
-- Tablolarda sınamadan kalan kayıtlar: koşu #1 "Hat sınaması", koşu #2 "Fenerdeki robot (deneme)", koşu #3 "Son Işık (deneme)" ve
+- Tablolarda sınamadan kalan kayıtlar: koşu #1 "Hat sınaması", koşu #2 "Fenerdeki robot (deneme)", koşu #3 "Son Işık (deneme)", koşu #4 "Ret dalı sınaması" ve
   `agent_events` içinde `hata:deneme-1`.
 - WF-00 formunun adresi rastgele bir yoldur ve parola korumasızdır; adresi bilen koşu açabilir.
 - Notion kimliği girilince çıktılar Videolar veritabanına da yazılacak.
