@@ -911,3 +911,24 @@ Bağlayıcı noktalar
 1. Dördüncü kare de beğenilmedi; kullanıcının karakteri için onaylı kare yok.
 2. Claude'un çıkarımı: neyin beğenilmediği belli değil (benzerlik mi, görünüm mü). Dört deneme (6 kredi) sonuç
    vermediği için yeni kare üretmeden önce yön kullanıcıya sorulur.
+
+## İ-063 · 8 Aralık 2026 · Yüz aynı kalsın, yalnızca animasyon görüntüsü
+
+On üç fotoğrafla birlikte gönderildi (İ-056'daki kişisel fotoğraflarla aynı set: kafe özçekimi, iki banyo aynası
+özçekimi, arkadan, yandan, önden boy, iki profil, ense, yüz yakın çekim). Fotoğraflar depoya eklenmedi.
+
+> nano bananayı kullan yüzü çok değiştirme .yüz hatları aynı kalsın sadece animasyon görüntüsü oluştur. kişilik özellikleri değişmesin. görenler direkt aynı fotoğraf gibi görsün. promptu ayarla gerekirse kodlamayı metin ile yap.
+
+Bağlayıcı noktalar
+
+1. Model Nano Banana'dır (`nano_banana_2_1`).
+2. Yüz çok değiştirilmez; yüz hatları ve kişiye özgü özellikler aynı kalır. Yalnızca animasyon görüntüsü verilir.
+3. Gören kişi kareyi doğrudan aynı fotoğraf gibi tanımalıdır.
+4. Tarif (prompt) buna göre ayarlanır; gerekirse yüz özellikleri metinle tek tek tarif edilir.
+5. Claude'un çıkarımı: yüz yakın çekim fotoğrafı tek referans olarak verilir; kadraj, açı ve ifade korunur, yüz
+   özellikleri tarifte madde madde kilitlenir, yalnızca işleme 3B animasyona çevrilir. Üstsüz fotoğraflar yüklenmez.
+
+Uygulama notu: beşinci kare üretildi (`nano_banana_2_1`, 3:4, 1k, 896×1200; iş `5217a73c-45e7-48cb-98a8-7238bdd9d1ac`;
+1,5 kredi, bakiye 687,85 → 686,35). Tarifte yüz özellikleri madde madde kilitlendi (kafa biçimi, saç çizgisi, kaş,
+göz, burun, dudak, sakal, ten, yaş); değişen yalnızca işleme: 3B animasyon dokusu. Kadraj, açı, ifade ve balkon arka
+planı fotoğraftaki gibi. Görünüm onayı bekliyor.
