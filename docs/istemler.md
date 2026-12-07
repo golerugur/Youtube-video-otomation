@@ -443,3 +443,20 @@ Bağlayıcı noktalar
 
 Uygulama notu: koşu #3 çıktılarının kısaltılmış kopyaları `4:01`…`4:03` olarak tabloya yazıldı. Koşu #4 "Ret dalı
 sınaması" formdan açıldı ve K1 onay e-postasında bekliyor.
+
+## İ-031 · 7 Aralık 2026 · Koşu #4 geri gönderildi, sınama
+
+Koşu #4 raporunun altındaki yanıt düğmesinden gönderildi. Soru: "Koşu #4 e-postasında "Geri gönder" düğmesine
+bastınız mı?"
+
+> Geri gönderdim, sına
+
+Bağlayıcı noktalar
+
+1. Kullanıcı koşu #4'ün K1 e-postasında "Geri gönder" düğmesine bastığını bildirir.
+2. Ret dalı ve Direktör durumu düzeltmesi sınanır.
+
+Uygulama notu: n8n kaydında koşu #4'ün K1 yanıtı "approved: true" (yanıt zamanı 20:44:23 UTC, e-postadan 48
+saniye sonra). Akış onay dalına girdi: K1 "verildi", Direktör "K1 onaylandı" oldu; 04 adımı hazır çıktı
+olmadığı için Claude'u çağırdı ve Anthropic kimliği yine reddedildi. Ret dalı sınanamadı. Yanıtın neden onay
+olarak kaydedildiği bilinmiyor (yanlış düğme ya da bağlantıyı önceden açan bir tarayıcı/posta taraması olabilir).
