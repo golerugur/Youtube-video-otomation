@@ -91,7 +91,7 @@ Fazların kapsamı, teslimatı ve çıkış koşulu `docs/plan/index.html` için
   süre ve maliyet. **Faz 4'e devreden:** ajan çıktıları şimdilik Claude Code alt ajanlarıyla üretilip `outputs`
   tablosuna yazılır; Notion ve Drive kimlikleri yok (KR-021). Tablolar boş; örnek çıktı
   `referanslar/son-isik-kosu-3.md`. Faz 4'e geçiş onayı verilmedi.
-- **Faz 4 — Üretim hattı:** sürüyor (İ-044; KR-023). Kararlar: Higgsfield Ekonomik kademe (`seedance_2_0_mini` 720p video, `seedream_5_5` 1k kare), karşılaştırma turu yok, tavan video başına 80 ve ayda 600 kredi (KR-024, KR-025); görsel stil stilize 3B (KR-026). Son Işık'ın sekiz karesi üretildi (8 kredi, bakiye 699,85; iş kimlikleri `referanslar/son-isik-kosu-3.md`); K2 onayı bekliyor, klip üretilmedi. Ses seçimi (S11) ve müzik (S5) bekliyor. Kapsam: ses, müzik, görsel; K2 onayı.
+- **Faz 4 — Üretim hattı:** sürüyor (İ-044; KR-023). Kararlar: Higgsfield Ekonomik kademe (`seedance_2_0_mini` 720p video, `seedream_5_5` 1k kare), karşılaştırma turu yok, tavan video başına 80 ve ayda 600 kredi (KR-024, KR-025); görsel stil stilize 3B (KR-026). Son Işık'ın sekiz karesi üretildi (8 kredi, bakiye 699,85; iş kimlikleri `referanslar/son-isik-kosu-3.md`); Kullanıcı Son Işık'ı durdurdu (İ-046): K2 verilmedi, klip üretilmedi; yerine farklı bir üretim yapılacak, konusu bekleniyor. Ses seçimi (S11) ve müzik (S5) bekliyor. Kapsam: ses, müzik, görsel; K2 onayı.
 - Faz 5 — Kurgu, son rötuş, kalite kontrol: CapCut teslim paketi; K3 onayı.
 - Faz 6 — Yayın ve öğrenme: yayın paketi, analiz, arşiv.
 

@@ -651,3 +651,18 @@ Bağlayıcı noktalar
 Uygulama notu: sekiz kare `seedream_5_5` 1k ile üretildi; 8 kredi harcandı (bakiye 707,85 → 699,85). Önce 1b
 üretilip robotlu karelerde referans olarak kullanıldı. İş kimlikleri `referanslar/son-isik-kosu-3.md` içinde.
 Dosyalar indirilmedi; Higgsfield hesabında duruyor. K2 onayı bekliyor.
+
+## İ-046 · 8 Aralık 2026 · Son Işık durduruldu, farklı üretim
+
+K2 sorusuna (sekiz karenin onayı) yanıt olarak yazıldı.
+
+> bunu durdur farklı bir üretim yapacağız
+
+Bağlayıcı noktalar
+
+1. Son Işık üretimi durdurulur; K2 verilmez, klip üretilmez.
+2. Farklı bir üretim yapılacaktır. Claude'un çıkarımı: yeni üretimin konusu kullanıcıdan beklenir; Faz 4 kararları
+   (Ekonomik kademe, tavan 80/600, stilize 3B) aksi söylenene kadar geçerlidir.
+
+Uygulama notu: çalışan Higgsfield işi yoktu; durdurulacak çağrı çıkmadı. Sekiz kare (8 kredi) hesapta duruyor,
+silinmedi. Bakiye 699,85.
