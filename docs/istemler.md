@@ -151,3 +151,17 @@ Bağlayıcı noktalar
 Uygulama notu (Claude'un çıkarımı): plan sayfasının 13. bölümündeki kural gereği bu kısa onay P1 ve P2'yi kapsar.
 İndirme ve kurulum içeren P3 ile P4 (D1–D5) için `CLAUDE.md` kural 6 uyarınca ad, kaynak ve boyut belirtilerek
 ayrıca teyit istenir. M1–M3 ve S7 bu onayın kapsamında değildir.
+
+## İ-009 · 7 Aralık 2026 · GitHub deposunun kurulması
+
+Faz 1 ara durum raporunun altındaki yanıt düğmesinden gönderildi.
+
+> Açtım, depoyu kur
+
+Bağlayıcı noktalar
+
+1. Kullanıcı GitHub oturumunu açtığını bildirir.
+2. Özel GitHub deposu açılır ve ilk gönderim yapılır.
+
+Uygulama notu: aynı turda `gh auth status` çalıştırıldı ve "You are not logged into any GitHub hosts" yanıtı
+alındı; uzak depo tanımlı değildi. Oturum bu makinedeki GitHub CLI'da görünmediği için depo açılamadı.
