@@ -4,7 +4,7 @@
 // okunur. Bir talimatı değiştirip gönderdiğinde akış bir sonraki koşuda yenisini kullanır (tek kaynak).
 // Çıktı Notion yerine geçici olarak outputs tablosuna yazılır (İ-025).
 // Durum 'tamam' değilse son düğüm hata fırlatır; WF-90 yakalar ve koşu ilerlemez.
-import { workflow, node, trigger, expr, languageModel, newCredential } from '@n8n/workflow-sdk';
+import { workflow, node, trigger, expr, ifElse, languageModel, newCredential } from '@n8n/workflow-sdk';
 
 const al = trigger({
   type: 'n8n-nodes-base.executeWorkflowTrigger',
@@ -82,6 +82,48 @@ const oncekiCiktilar = node({
       matchType: 'allConditions',
       filters: { conditions: [{ keyName: 'kosu_no', condition: 'eq', keyValue: expr("{{ $('Adımı al').first().json.kosu_no }}") }] },
       returnAll: true
+    }
+  }
+});
+
+
+// Geçici yol (İ-027): aşamanın çıktısı outputs tablosunda zaten 'tamam' olarak duruyorsa Claude çağrılmaz,
+// hazır çıktı kullanılır. Çıktı yoksa akış olağan yoldan (talimat → Claude) ilerler.
+const hazirMi = ifElse({
+  version: 2.2,
+  config: {
+    name: 'Çıktı hazır mı?',
+    executeOnce: true,
+    parameters: {
+      conditions: {
+        options: { caseSensitive: true, leftValue: '', typeValidation: 'loose' },
+        conditions: [{
+          leftValue: expr("{{ $('Önceki çıktılar').all().some(i => i.json.durum === 'tamam' && String(i.json.asama) === String($('Adımı al').first().json.asama)) }}"),
+          operator: { type: 'boolean', operation: 'true', singleValue: true }
+        }],
+        combinator: 'and'
+      }
+    }
+  }
+});
+
+const hazirCikti = node({
+  type: 'n8n-nodes-base.code',
+  version: 2,
+  config: {
+    name: 'Hazır çıktıyı kullan',
+    parameters: {
+      mode: 'runOnceForAllItems',
+      language: 'javaScript',
+      jsCode: `
+const g = $('Adımı al').first().json;
+const o = $('Önceki çıktılar').all().map((i) => i.json)
+  .find((x) => x.durum === 'tamam' && String(x.asama) === String(g.asama));
+let ic = {};
+try { ic = JSON.parse(String(o.icerik || '{}')); } catch (e) { ic = {}; }
+const zarf = { ajan: g.kod, kosu_id: g.kosu_no, durum: 'tamam', ozet: o.ozet || '', cikti: ic.cikti || {}, uyarilar: ic.uyarilar || [] };
+return [{ json: { text: JSON.stringify(zarf), hazir: true } }];
+`
     }
   }
 });
@@ -311,7 +353,10 @@ return [{ json: { kosu_no: s.kosu_no, asama: s.asama, kod: s.kod, durum: s.durum
 });
 
 // Ayar: errorWorkflow = WF-90 (PLf3bickmmCBkQrp), n8n'de workflow ayarından verildi.
+const sonZincir = ayristir.to(ciktiyiYaz).to(ajanBitti).to(olay).to(sonuc);
+
 export default workflow('wf-2x-ajan-adimi', 'WF-20…23 · Ajan adımı')
   .add(al).to(kosuyuGuncelle).to(ajanCalisiyor).to(oncekiCiktilar)
-  .to(ortakTalimat).to(ajanTalimati).to(cerceve).to(istemiKur)
-  .to(ajan).to(ayristir).to(ciktiyiYaz).to(ajanBitti).to(olay).to(sonuc);
+  .to(hazirMi
+    .onTrue(hazirCikti.to(sonZincir))
+    .onFalse(ortakTalimat.to(ajanTalimati).to(cerceve).to(istemiKur).to(ajan).to(sonZincir)));

@@ -27,8 +27,8 @@ Kaynaklardaki `DURUM_YOLU` gibi büyük harfli adlar yer tutucudur; gerçek değ
 | WF-80 Durum akışı | `wf-80-durum-akisi.js` | `qOYReLyRCIWthpy1` | Yayında (7 Aralık 2026). Boş tablolarla ve örnek veriyle sınandı |
 | WF-90 Hata yakalayıcı | `wf-90-hata-yakalayici.js` | `PLf3bickmmCBkQrp` | Yayında. Örnek hatayla sınandı: olay günlüğe yazıldı; e-posta adımı sınamada gerçek gönderim yapmadı |
 | WF-00 Giriş | `wf-00-giris.js` | `ICsMydME2XITenTr` | Yayında. Örnek fikirle sınandı: koşu #1 "Hat sınaması" açıldı |
-| WF-10 Orkestratör | `wf-10-orkestrator.js` | `CXJnbVd11pzZZq7X` | Yayında: 01 → 02 → 03 → K1 e-posta onayı → 04. Koşu #2 ile denendi; 01 adımında Anthropic kimliği reddedildiği için durdu. İlk iskelet `UT2myp1ksAChv5wZ` kullanım dışı |
-| WF-20…23 Ajan adımı | `wf-2x-ajan-adimi.js` | `XgvoMEv8aU8OBWV8` | Yayında. Tablo yazmaları ve talimat okuma çalıştı; Claude çağrısı "Authorization failed" verdi (n8n'deki Anthropic kimliği) |
+| WF-10 Orkestratör | `wf-10-orkestrator.js` | `CXJnbVd11pzZZq7X` | Yayında: 01 → 02 → 03 → K1 e-posta onayı → 04. Koşu #2 01 adımında Anthropic kimliği reddedildiği için durdu. Koşu #3 hazır çıktılarla 01–03'ü geçti ve K1 onay e-postasında bekliyor (İ-027). İlk iskelet `UT2myp1ksAChv5wZ` kullanım dışı |
+| WF-20…23 Ajan adımı | `wf-2x-ajan-adimi.js` | `XgvoMEv8aU8OBWV8` | Yayında. Tablo yazmaları ve talimat okuma çalıştı; Claude çağrısı "Authorization failed" verdi (n8n'deki Anthropic kimliği). Geçici "Çıktı hazır mı?" dalı: aşamanın çıktısı `outputs` tablosunda varsa Claude çağrılmaz (İ-027); koşu #3 ile çalıştı |
 
 ### WF-80 notları
 
@@ -48,9 +48,10 @@ durum, ozet, icerik) yazılır.
   Kullanıcı düzeltemedi ve adımın atlanmasını istedi (İ-026). Gerçek koşu sınaması kimlik çalışana kadar ertelendi.
 - Claude düğümü hata verince ajan durumu artık "hata" olur ve özet panele yazılır (düzeltme yayınlandı; gerçek koşuyla sınanmadı).
 - Alt akış hatası hem alt akış hem orkestratör için ayrı e-posta üretiyor (hata başına iki e-posta).
-- K1 e-postası, onay ve ret dalları, 04 adımı ve çift kayıt sınaması gerçek koşuyla henüz denenmedi.
+- Koşu #3 (hazır çıktılarla, İ-027): 01–03 ve K1 "bekliyor" durumu çalıştı. Onay dalı ve 04 adımı kullanıcının e-postadaki yanıtını bekliyor; ret dalı ve çift kayıt sınaması henüz denenmedi.
+- n8n içindeki Claude çağrısı hâlâ sınanmadı; hazır çıktı dalı bunun yerine geçmez.
 - Çalıştırma süresi (5 dakika sınırı) ve Claude API maliyeti ölçülmedi.
-- Tablolarda sınamadan kalan kayıtlar: koşu #1 "Hat sınaması", koşu #2 "Fenerdeki robot (deneme)" ve
+- Tablolarda sınamadan kalan kayıtlar: koşu #1 "Hat sınaması", koşu #2 "Fenerdeki robot (deneme)", koşu #3 "Son Işık (deneme)" ve
   `agent_events` içinde `hata:deneme-1`.
 - WF-00 formunun adresi rastgele bir yoldur ve parola korumasızdır; adresi bilen koşu açabilir.
 - Notion kimliği girilince çıktılar Videolar veritabanına da yazılacak.

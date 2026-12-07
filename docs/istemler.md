@@ -381,3 +381,22 @@ Bağlayıcı noktalar
 1. n8n'deki Anthropic kimliği düzeltilememiştir.
 2. Bu adım atlanır. Claude'un çıkarımı: Claude çağrısına bağlı gerçek koşu sınaması ertelenir, kimliğe bağlı
    olmayan işlerle devam edilir; Faz 3 çıkış koşulu bu sınama yapılmadan karşılanmış sayılmaz.
+
+## İ-027 · 7 Aralık 2026 · Ajan adımlarını oturumda çalıştırma
+
+"Kimlik çalışana kadar ajan adımlarını bu oturumda çalıştırıp hattın kalanını öyle sınayayım mı?" sorusuna,
+yanıt düğmesinden gönderildi.
+
+> Evet, burada çalıştır
+
+Bağlayıcı noktalar
+
+1. Brif, araştırma, senaryo ve sahne planı adımları Claude Code alt ajanlarıyla bu oturumda üretilir ve
+   n8n `outputs` tablosuna yazılır.
+2. Hattın kalanı (K1 e-postası, onay dalı, panel) bu çıktılarla sınanır. n8n içindeki Claude çağrısı sınanmış
+   sayılmaz.
+
+Uygulama notu: ajan adımına "Çıktı hazır mı?" dalı eklendi; aşamanın çıktısı `outputs` tablosunda varsa Claude
+çağrılmaz. Stratejist, Araştırmacı, Senarist ve Görsel Yönetmen alt ajanları bu oturumda çalıştırıldı, çıktıları
+`3:01`…`3:04` anahtarlarıyla tabloya yazıldı. Koşu #3 "Son Işık (deneme)" formdan başlatıldı; 01–03 dört saniyede
+hazır çıktıyla geçti, K1 "bekliyor" oldu ve onay e-postası adımında durdu (bekleme süresi 7 gün).
