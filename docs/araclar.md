@@ -16,6 +16,7 @@ Gizli bilgi içermez; anahtar, token ve şifre yalnızca n8n Credentials ekranı
 | Notion veritabanları | Tamam: Videolar, Müzik Kütüphanesi, Referanslar | Aşağıdaki tablo |
 | `.env.example` | Tamam | Yalnızca anahtar adları |
 | GitHub deposu | Tamam: `golerugur/Youtube-video-otomation`, herkese açık (KR-013); `main` 7 Aralık 2026'da gönderildi | `origin` |
+| GitHub Pages | Tamam: 7 Aralık 2026'da açıldı (`main`, kök). Giriş, panel, İkinci Beyin, plan ve js/css dosyaları 200 döndü; 375 px genişlikte konsol hatası ve taşma yok (İ-022) | `https://golerugur.github.io/Youtube-video-otomation/` |
 | n8n kimlikleri | Bekliyor: Anthropic, ElevenLabs, Higgsfield, Notion, Drive kimliklerini kullanıcı girer | - |
 | Bağlantı sınamaları | MCP tarafı tamam (aşağıdaki tablo); n8n tarafı bekliyor: n8n Credentials kayıtları yok | Faz 1 çıkış koşulu |
 

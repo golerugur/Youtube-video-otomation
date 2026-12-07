@@ -313,3 +313,17 @@ Bağlayıcı noktalar
 Uygulama notu: aynı turda `https://golerugur.github.io/Youtube-video-otomation/` altındaki on iki adres denendi;
 hepsi 404 döndü. GitHub'ın herkese açık depo kaydında `has_pages: false` görünüyordu ve dağıtım kaydı yoktu;
 yani Pages ayarı kaydedilmemişti. Sınama yapılamadı, Faz 2 açık kaldı.
+
+## İ-022 · 7 Aralık 2026 · Pages ayarı kaydedildi, yeniden sınama
+
+İ-021 raporunun altındaki yanıt düğmesinden gönderildi.
+
+> Kaydettim, sına
+
+Bağlayıcı noktalar
+
+1. Kullanıcı Pages ayarını kaydettiğini bildirir.
+2. Pages adresleri yeniden sınanır (Faz 2 çıkış koşulu).
+
+Uygulama notu: `has_pages: true` göründü, ilk dağıtım birkaç dakika içinde bitti. On yedi adres 200 döndü;
+panel ve İkinci Beyin telefon genişliğinde (375 px) açıldı, konsol hatası ve yatay taşma yok.
