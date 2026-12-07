@@ -298,3 +298,18 @@ Bağlayıcı noktalar
 
 1. Web sayfaları telefondan GitHub Pages üzerinden açılır (plan sorusu S7 karara bağlandı).
 2. Claude'un çıkarımı: Pages ayarını GitHub'da kullanıcı açar; depo bunun için hazırlanır.
+
+## İ-021 · 7 Aralık 2026 · Pages açıldı, sınama
+
+S7 raporunun altındaki yanıt düğmesinden gönderildi.
+
+> Açtım, sına
+
+Bağlayıcı noktalar
+
+1. Kullanıcı GitHub Pages ayarını açtığını bildirir.
+2. Pages adresleri sınanır (Faz 2 çıkış koşulu).
+
+Uygulama notu: aynı turda `https://golerugur.github.io/Youtube-video-otomation/` altındaki on iki adres denendi;
+hepsi 404 döndü. GitHub'ın herkese açık depo kaydında `has_pages: false` görünüyordu ve dağıtım kaydı yoktu;
+yani Pages ayarı kaydedilmemişti. Sınama yapılamadı, Faz 2 açık kaldı.
