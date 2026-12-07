@@ -251,3 +251,15 @@ Bağlayıcı noktalar
 
 1. Kullanıcının n8n ekranında da yalnızca iki kimlik (Gmail, Google Sheets) görünüyor; yeni kimlikler
    kaydedilmemiş. Claude'un çıkarımı: doğru örneğe bakılıyor, eksik olan kayıt adımı.
+
+## İ-017 · 7 Aralık 2026 · MCP bağlantısından devam
+
+Google Drive kimliği için adım adım tarif verildikten sonra gönderildi.
+
+> mcp olarak bağlısın ordan devam et
+
+Bağlayıcı noktalar
+
+1. Claude, servislere MCP bağlayıcılarıyla zaten bağlıdır; iş bu bağlantılar üzerinden sürdürülür.
+2. Claude'un çıkarımı: bağlantı sınamaları n8n kimlikleri beklenmeden, oturuma bağlı MCP bağlayıcılarıyla
+   yapılır. n8n bağlayıcısında kimlik oluşturma aracı olmadığı için n8n Credentials kayıtları bu yolla açılamaz.

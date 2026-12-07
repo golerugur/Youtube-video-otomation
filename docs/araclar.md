@@ -17,10 +17,28 @@ Gizli bilgi içermez; anahtar, token ve şifre yalnızca n8n Credentials ekranı
 | `.env.example` | Tamam | Yalnızca anahtar adları |
 | GitHub deposu | Tamam: `golerugur/Youtube-video-otomation`, herkese açık (KR-013); `main` 7 Aralık 2026'da gönderildi | `origin` |
 | n8n kimlikleri | Bekliyor: Anthropic, ElevenLabs, Higgsfield, Notion, Drive kimliklerini kullanıcı girer | - |
-| Bağlantı sınamaları | Bekliyor: kimliklerden sonra, kredi harcamayan birer okuma çağrısı | Faz 1 çıkış koşulu |
+| Bağlantı sınamaları | MCP tarafı tamam (aşağıdaki tablo); n8n tarafı bekliyor: n8n Credentials kayıtları yok | Faz 1 çıkış koşulu |
 
 Çalıştırılmadan önce okunması gerekenler: `cinematic-3d-video/scripts/render.mjs` ve watch skill'inin dört
 betiği (`frames.py`, `whisper.py`, `transcribe.py`, `gemini.py`). Okunana kadar bu iki skill çalıştırılmaz.
+
+### Bağlantı sınamaları (MCP üzerinden, 7 Aralık 2026)
+
+Kullanıcının isteğiyle (İ-017) oturuma bağlı MCP bağlayıcılarıyla yapıldı. Her biri tek okuma çağrısıdır;
+kredi harcanmadı, hiçbir kayıt değişmedi.
+
+| Servis | Çağrı | Sonuç |
+|---|---|---|
+| Higgsfield | Bakiye okuma | Başarılı: Plus, 707,85 kredi |
+| ElevenLabs | Hesap kullanımı ve Türkçe ses listesi | Başarılı: Creator, 131.000 karakterin 601'i kullanılmış; Türkçe sesler listelendi |
+| Notion | "Video Otomasyon" sayfasını okuma | Başarılı: sayfa ve üç veritabanı görünüyor |
+| Google Drive | Son dosya listesi (1 kayıt) | Başarılı |
+| n8n | Kimlik ve proje listesi | Başarılı: tek proje, iki kimlik (Gmail, Google Sheets), workflow yok |
+| GitHub | `git push` | Başarılı: `origin/main` yerelle aynı |
+
+Eksik kalan: n8n Credentials içinde Anthropic, ElevenLabs, Notion, Google Drive ve GitHub kayıtları yok.
+Bunlar yalnızca n8n arayüzünden açılır (n8n bağlayıcısında kimlik oluşturma aracı yoktur) ve n8n workflow'ları
+çalışmaya başladığında, yani Faz 3'te gerekir.
 
 ### Notion
 
