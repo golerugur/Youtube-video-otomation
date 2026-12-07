@@ -49,18 +49,24 @@ yeniden yüklenir: burada yazanlar sohbet geçmişinden daha güvenilirdir.
 | `.claude/settings.json` | PreCompact kancası: her sıkıştırmadan önce yedek betiğini çağırır |
 | `.claude/launch.json` | Önizleme bölmesinin sunucu tanımı (`onizleme`) |
 
-## Ortam (2026-12-06 itibarıyla doğrulandı)
+## Ortam (2026-12-07 itibarıyla doğrulandı)
 
-- Kurulu: git, VS Code, winget, CapCut masaüstü, Blender, Chrome, Edge. **Kurulu değil:** Node/npm, Python, uv,
-  GitHub CLI, ffmpeg, yt-dlp, Deno, Docker. Sürümler ve kurulum izinleri `docs/araclar.md` içinde.
+- Kurulu: git, VS Code, winget, CapCut masaüstü, Blender, Chrome, Edge; 7 Aralık 2026'dan beri Node.js 26.14.0
+  (npm 11.21.3), GitHub CLI 2.106.1, Python 3.12.10, FFmpeg 9.0.2, yt-dlp 2026.12.06, Deno 2.9.8.
+  **Kurulu değil:** uv, Docker. Sürümler ve kurulum izinleri `docs/araclar.md` içinde. Yeni programlar,
+  kurulumdan önce açılmış kabuklarda PATH'e görünmeyebilir.
 - Bu oturuma bağlı servisler: n8n, Higgsfield, ElevenLabs, Notion (+ Google Drive/Sheets/Docs, Canva).
-- Bağlayıcısı olmayanlar: CapCut, GitHub. Suno'nun resmî MCP sunucusu var (`https://api.suno.com/mcp`,
-  7 Aralık 2026'da suno.com/mcp sayfasından okundu) ama bu oturuma bağlı değil; özel bağlayıcı olarak eklemek
-  ve Suno hesabıyla oturum açmak kullanıcının kendi işlemidir (plan sorusu S5).
-- Üç skill deposu (caveman, taste-skill, claude-video) `%USERPROFILE%\.claude\plugins\marketplaces` altında
-  yerel kopya olarak duruyor; hiçbiri eklenti olarak etkin değil. İnceleme sonucu ve alınacak dosyalar
-  `docs/araclar.md` içinde, karar D5 ile kullanıcıda.
-- n8n örneği boş başladı; kimlik bilgisi olarak yalnızca Gmail ve Google Sheets tanımlı, LLM kimliği yok.
+- Bağlayıcısı olmayanlar: CapCut, GitHub (CLI kurulu, oturum açılmadı, uzak depo yok). Suno'nun resmî MCP
+  sunucusu var (`https://api.suno.com/mcp`, 7 Aralık 2026'da suno.com/mcp sayfasından okundu) ama bu oturuma
+  bağlı değil; özel bağlayıcı olarak eklemek ve Suno hesabıyla oturum açmak kullanıcının kendi işlemidir (S5).
+- Skiller eklenti olarak değil, sabit commit'ten dosya kopyası olarak `.claude/skills/` altında durur (caveman,
+  watch, cinematic-3d-video, beş threejs-*, particle-system, shader-glsl, webgl-threejs-animation). Kaynak,
+  commit, lisans ve çalıştırma koşulları `.claude/skills/KAYNAKLAR.md` ve klasörlerdeki `BILGI.md` içinde.
+  taste-skill yalnızca tasarım notudur: `docs/tasarim-notlari/taste-skill/`. Hiçbir eklenti etkin değil.
+- Notion: "Video Otomasyon" sayfası altında Videolar, Müzik Kütüphanesi, Referanslar veritabanları kurulu;
+  kimlikleri `docs/araclar.md` içinde.
+- n8n örneği boş; kimlik bilgisi olarak yalnızca Gmail ve Google Sheets tanımlı, LLM kimliği yok. Diğer
+  kimlikleri kullanıcı girer.
 
 ## Durum
 

@@ -32,3 +32,6 @@ desktop.ini
 .DS_Store
 *.tmp
 ~$*
+
+# Claude hesabına elle yüklenecek skill ZIP dosyaları (kaynakları .claude/skills/ altında)
+teslim/

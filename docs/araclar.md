@@ -1,8 +1,38 @@
 # Araç durumu
 
-Son güncelleme: 7 Aralık 2026 (Faz 0). Bu dosya araç bağlantılarının, gereken kimlik bilgilerinin, kurulum
+Son güncelleme: 7 Aralık 2026 (Faz 1 sürüyor). Bu dosya araç bağlantılarının, gereken kimlik bilgilerinin, kurulum
 izinlerinin ve depo incelemesinin kaydıdır. Plan sayfasındaki 10 ve 11 numaralı bölümlerin kaynağıdır.
 Gizli bilgi içermez; anahtar, token ve şifre yalnızca n8n Credentials ekranına girilir.
+
+## Faz 1 durumu (7 Aralık 2026)
+
+| İş | Durum | Kayıt |
+|---|---|---|
+| Kurulumlar (P3) | Tamam: altı program kuruldu, sürümler planla aynı | Aşağıda "Kurulum izinleri" |
+| Ajan takımı | Tamam: `ajanlar/takim.json`, 14 talimat, `_ortak.md`; `.claude/agents/` türetildi | `betikler/ajanlari-turet.ps1` |
+| Üç skill (D5) | Tamam: caveman ve watch `.claude/skills/` altında, taste-skill notları `docs/tasarim-notlari/taste-skill/` altında | Her klasörde `BILGI.md` |
+| Üç depo (D2) | Tamam: dokuz skill klasörü, sabit commit'ten | `.claude/skills/KAYNAKLAR.md` |
+| Hesap için ZIP (D3) | Tamam: sekiz metin skill'i `teslim/claude-hesabi-skilleri/` altında (depoya girmez) | Yüklemeyi kullanıcı yapar |
+| Notion veritabanları | Tamam: Videolar, Müzik Kütüphanesi, Referanslar | Aşağıdaki tablo |
+| `.env.example` | Tamam | Yalnızca anahtar adları |
+| GitHub deposu | Bekliyor: kullanıcı oturumu (`gh auth login`) | - |
+| n8n kimlikleri | Bekliyor: Anthropic, ElevenLabs, Higgsfield, Notion, Drive kimliklerini kullanıcı girer | - |
+| Bağlantı sınamaları | Bekliyor: kimliklerden sonra, kredi harcamayan birer okuma çağrısı | Faz 1 çıkış koşulu |
+
+Çalıştırılmadan önce okunması gerekenler: `cinematic-3d-video/scripts/render.mjs` ve watch skill'inin dört
+betiği (`frames.py`, `whisper.py`, `transcribe.py`, `gemini.py`). Okunana kadar bu iki skill çalıştırılmaz.
+
+### Notion
+
+| Ad | Tür | Kimlik |
+|---|---|---|
+| Video Otomasyon | Ana sayfa (özel) | `42f1e93af496810fbb6cccdb9332b9f5` |
+| Videolar | Veritabanı | `42f1e93af496813da153d3d1bd0293ed` · veri kaynağı `42f1e93a-f496-81e3-a1b2-000bb16bc173` |
+| Müzik Kütüphanesi | Veritabanı | `42f1e93af4968196ba8be9462d9cc4a2` · veri kaynağı `42f1e93a-f496-81aa-ba58-000ba2a8c55c` |
+| Referanslar | Veritabanı | `42f1e93af49681b599c6d45138dfc8d0` · veri kaynağı `42f1e93a-f496-8146-91bb-000bd378c633` |
+
+Videolar, diğer iki veritabanına çift yönlü ilişkiyle bağlıdır. Referanslar'da ilk kayıt açıldı (İ-005 analizi).
+n8n'in bu sayfaya erişebilmesi için Notion yetkilendirmesi sırasında "Video Otomasyon" sayfası seçilmelidir.
 
 ## Bağlantı durumu
 
@@ -13,33 +43,33 @@ Gizli bilgi içermez; anahtar, token ve şifre yalnızca n8n Credentials ekranı
 | Higgsfield | Bağlı (MCP) | MCP Client + oturum (kullanıcı açar) | Plus, 707,85 kredi; model onayı bekliyor |
 | ElevenLabs | Bağlı (MCP) | HTTP isteği + API anahtarı (kullanıcı girer) | Creator, yaklaşık 130 bin kredi. n8n'de yerleşik işlem düğümü yok; doğrulanmış topluluk düğümü `@elevenlabs/n8n-nodes-elevenlabs` kurulu değil, kurulumu izne tabi |
 | Suno AI | Bağlı değil; resmî bağlayıcı var | Sınanmadı | Resmî sayfa suno.com/mcp (7 Aralık 2026'da okundu): adres `https://api.suno.com/mcp`, API anahtarı yok, Suno hesabıyla oturum açılır, üretimler Suno planındaki krediden düşer. Claude'a özel bağlayıcı olarak yalnızca kullanıcı ekler (S5) |
-| Notion | Bağlı (MCP) | Notion yetkilendirmesi (kullanıcı) | Üç veritabanı Faz 1'de |
+| Notion | Bağlı (MCP) | Notion yetkilendirmesi (kullanıcı) | Üç veritabanı kuruldu (aşağıda "Faz 1 durumu") |
 | CapCut | Yok | Yok | API yok; masaüstü 9.9.7 kurulu, elle rötuş |
 | VS Code | Kurulu | - | |
-| git | Kurulu (2.56) | - | Yerel depo, uzak depo yok |
-| GitHub | Bağlayıcı yok, CLI kurulu değil | Kimlik yok | Faz 1: CLI kurulumu ve kullanıcı oturumu |
+| git | Kurulu (2.56) | - | Yerel depo, uzak depo henüz yok |
+| GitHub | Bağlayıcı yok; CLI 2.106.1 kurulu, oturum açılmadı | Kimlik yok | Kullanıcı `gh auth login` ile oturum açar; ardından özel depo ve ilk gönderim |
 | Google Drive | Bağlı | Kimlik yok | Faz 1'de eklenir |
 | Gmail, Google Sheets | Bağlı | Kimlik var | Onay e-postaları |
 | YouTube, Instagram, TikTok | - | - | Faz 6 |
 
-## Yerel ortam (6 Aralık 2026'da doğrulandı)
+## Yerel ortam (7 Aralık 2026'da doğrulandı)
 
-Kurulu: git 2.56, VS Code, winget, CapCut 9.9.7, Blender 5.3, Chrome 158, Edge 158.
-Kurulu değil: Node.js/npm, Python, uv, FFmpeg, yt-dlp, Deno, GitHub CLI, Docker.
+Kurulu: git 2.56, VS Code, winget, CapCut 9.9.7, Blender 5.3, Chrome 158, Edge 158; 7 Aralık 2026'dan beri Node.js 26.14.0 (npm 11.21.3), GitHub CLI 2.106.1, Python 3.12.10, FFmpeg ve ffprobe 9.0.2, yt-dlp 2026.12.06, Deno 2.9.8.
+Kurulu değil: uv, Docker.
 
-## Kurulum izinleri (onay bekliyor)
+## Kurulum izinleri (P3: ilk altısı onaylandı ve kuruldu, KR-010)
 
 Boyutlar winget kayıtlarından okundu; hiçbir şey indirilmedi.
 
 | Program | winget kimliği | Kaynak | Boyut | Ne için | İzin |
 |---|---|---|---|---|---|
-| Node.js LTS 26.14.0 | `OpenJS.NodeJS.LTS` | nodejs.org | 34,8 MB | Kodla üretilen görseller (D1); D1 reddedilirse kurulmaz | bekliyor |
-| GitHub CLI 2.106.1 | `GitHub.cli` | github.com/cli/cli | 14,9 MB | Depo ve oturum | bekliyor |
-| FFmpeg Essentials 9.0.2 | `Gyan.FFmpeg.Essentials` | github.com/GyanD/codexffmpeg | 109,5 MB | Video analizi ve çevirme | bekliyor |
-| Python 3.12.10 | `Python.Python.3.12` | python.org | 25,7 MB | claude-video | bekliyor |
-| yt-dlp 2026.12.06 | `yt-dlp.yt-dlp` | github.com/yt-dlp/yt-dlp | 22,5 MB | Referans video indirme | bekliyor |
-| Deno 2.9.8 | `DenoLand.Deno` | github.com/denoland/deno | 40,9 MB | claude-video yerel motoru | bekliyor |
-| uv 0.13.13 | `astral-sh.uv` | github.com/astral-sh/uv | 15,0 MB | Yalnızca Blender bağlantısı kurulursa | bekliyor |
+| Node.js LTS 26.14.0 | `OpenJS.NodeJS.LTS` | nodejs.org | 34,8 MB | Kodla üretilen görseller (D1); D1 reddedilirse kurulmaz | kuruldu, sürüm doğrulandı |
+| GitHub CLI 2.106.1 | `GitHub.cli` | github.com/cli/cli | 14,9 MB | Depo ve oturum | kuruldu, sürüm doğrulandı |
+| FFmpeg Essentials 9.0.2 | `Gyan.FFmpeg.Essentials` | github.com/GyanD/codexffmpeg | 109,5 MB | Video analizi ve çevirme | kuruldu, sürüm doğrulandı |
+| Python 3.12.10 | `Python.Python.3.12` | python.org | 25,7 MB | claude-video | kuruldu, sürüm doğrulandı |
+| yt-dlp 2026.12.06 | `yt-dlp.yt-dlp` | github.com/yt-dlp/yt-dlp | 22,5 MB | Referans video indirme | kuruldu, sürüm doğrulandı |
+| Deno 2.9.8 | `DenoLand.Deno` | github.com/denoland/deno | 40,9 MB | claude-video yerel motoru | kuruldu, sürüm doğrulandı |
+| uv 0.13.13 | `astral-sh.uv` | github.com/astral-sh/uv | 15,0 MB | Yalnızca Blender bağlantısı kurulursa | kurulmadı (Blender kararına bağlı) |
 
 Toplam 263,3 MB. Öneri: ilk altısı (248,3 MB); uv, Blender bağlantısı kararına bırakılır. Boyutlar indirme
 boyutudur; diskte kapladıkları yer daha büyüktür. Kurulumdan sonra indirilen ek paketler için ayrıca izin istenir.
