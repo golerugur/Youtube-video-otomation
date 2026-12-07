@@ -51,7 +51,8 @@ yeniden yüklenir: burada yazanlar sohbet geçmişinden daha güvenilirdir.
 
 ## Ortam (2026-12-06 itibarıyla doğrulandı)
 
-- Kurulu: git, VS Code, winget, CapCut masaüstü. **Kurulu değil:** Node/npm, Python, GitHub CLI, ffmpeg, yt-dlp, Docker.
+- Kurulu: git, VS Code, winget, CapCut masaüstü, Blender, Chrome, Edge. **Kurulu değil:** Node/npm, Python, uv,
+  GitHub CLI, ffmpeg, yt-dlp, Deno, Docker. Sürümler ve kurulum izinleri `docs/araclar.md` içinde.
 - Bu oturuma bağlı servisler: n8n, Higgsfield, ElevenLabs, Notion (+ Google Drive/Sheets/Docs, Canva).
 - Bağlayıcısı olmayanlar: Suno, CapCut, GitHub.
 - n8n örneği boş başladı; kimlik bilgisi olarak yalnızca Gmail ve Google Sheets tanımlı, LLM kimliği yok.
