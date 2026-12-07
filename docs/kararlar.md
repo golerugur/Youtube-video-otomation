@@ -15,6 +15,7 @@ değişen karar yeni satırla yazılır ve eskisine atıf yapar. Kodlar `KR-` il
 | KR-005 | 6 Aralık 2026 | Proje dosyaları proje klasörünün ve OneDrive'ın dışında ayrıca yedeklenir; istemler kelimesi kelimesine `docs/istemler.md` dosyasında tutulur; her sıkıştırmadan önce otomatik yedek alınır. | İ-003 | Kullanıcı, istemle |
 | KR-006 | 6 Aralık 2026 | Yerel önizleme, kurulum gerektirmeyen PowerShell sunucusuyla yapılır (`betikler/onizleme-sunucu.ps1`, `localhost:4173`). | İ-006; Node.js ve Python kurulu değil | Kullanıcı, istemle |
 | KR-007 | 7 Aralık 2026 | On depo, entegrasyondan önce salt okunur incelendi; hiçbiri klonlanmadı, kurulmadı, çalıştırılmadı. | İ-004 ve `CLAUDE.md` kural 6 ile 8 | Claude (yöntem kararı); entegrasyon kararı bekliyor |
+| KR-008 | 7 Aralık 2026 | Üç skill deposunun (caveman, taste-skill, claude-video) bilgisayardaki pazaryeri kopyası salt okunur incelendi; hiçbir eklenti etkinleştirilmedi, hiçbir betik çalıştırılmadı. | İ-001 ve `CLAUDE.md` kural 6 ile 8 | Claude (yöntem kararı); alınma biçimi D5 ile kullanıcıda |
 
 ## Onay bekleyen kararlar
 
@@ -26,6 +27,6 @@ Bekleyen kararların tek kaynağı plan sayfasıdır: `docs/plan/index.html`, 01
 | P1 | İş akışı ve wireframe'ler | 10 aşama, 3 onay kapısı, 14 ajan, iki sayfa | Bekliyor |
 | P2 | Faz planı | Yedi faz, her biri kullanıcı onayıyla kapanır | Bekliyor |
 | P3 | Kurulum izinleri | Yedi programdan ilk altısı, 248,3 MB; yedisi 263,3 MB (`docs/araclar.md`) | Bekliyor |
-| P4 | On deponun entegrasyonu | Üçünü al, ikisini sonraya bırak, beşini kurma (D1–D4) | Bekliyor |
-| M1–M3 | Higgsfield kademesi, karşılaştırma turu, harcama tavanı | Dengeli kademe; plan sayfası 09 | Bekliyor |
-| S1–S11 | Açık sorular | Plan sayfası 12 | Bekliyor |
+| P4 | Üç skill ve on depo | Depolar: üçünü al, ikisini sonraya bırak, beşini kurma (D1–D4). Skiller: eklenti açılmaz, yalnızca seçili dosyalar kopyalanır (D5; `docs/araclar.md`) | Bekliyor |
+| M1–M3 | Higgsfield kademesi, karşılaştırma turu, harcama tavanı | Dengeli kademe; karşılaştırma turu 67,5 kredi; tavan video başına 150, ayda 1.000 kredi; plan sayfası 09 | Bekliyor |
+| S1–S11 | Açık sorular | Plan sayfası 12. S8, 7 Aralık 2026'da "caveman nerede kullanılsın" sorusundan "altyazısız referans videolar" sorusuna çevrildi; caveman kararı D5'e taşındı | Bekliyor |

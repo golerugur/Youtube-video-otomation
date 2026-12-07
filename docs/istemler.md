@@ -122,3 +122,19 @@ Bağlayıcı noktalar
 
 Uygulaması: projede tanımlı sunucu yoktu (paket dosyası yok, Node ve Python kurulu değil). Kurulum gerektirmeyen
 `betikler/onizleme-sunucu.ps1` yazıldı ve `.claude/launch.json` içine `onizleme` adıyla tanımlandı.
+
+## İ-007 · 7 Aralık 2026 · Çalışma ağacını commit'leme
+
+Üç skill incelemesi plana işlenirken, ikinci inceleme turundan önce gönderildi. İngilizce yazılmıştı; uygulamanın
+commit düğmesinden gelmiş olabilir (Claude'un çıkarımı).
+
+> Commit the working tree changes with a sensible message.
+
+Bağlayıcı noktalar
+
+1. Çalışma ağacındaki değişiklikler anlamlı bir mesajla commit'lenir.
+
+Uygulaması: iki commit atıldı. Birincisi bu oturumun Faz 0 işidir (`CLAUDE.md`, `docs/araclar.md`,
+`docs/kararlar.md`, `docs/plan/index.html` ve bu günlük). İkincisi İ-005'in başka bir oturumda üretilen
+teslimatıdır (`referanslar/below-the-surface-animasyon-rehberi.html`); dosya 6 Aralık 2026'dan beri değişmemişti
+ve içeriğine dokunulmadı. Commit'ten önce altı dosya gizli bilgi desenleri için tarandı, eşleşme çıkmadı.

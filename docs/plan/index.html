@@ -212,6 +212,8 @@ pre code{background:none;padding:0;font:inherit;overflow-wrap:normal}
 .araclar li{display:grid;grid-template-columns:minmax(0,1fr);gap:6px 18px;padding:13px 0;border-bottom:1px solid var(--cizgi)}
 .araclar h4{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}
 .araclar p{font-size:14.5px;max-width:74ch}
+.araclar li>div{display:grid;gap:8px;min-width:0}
+.araclar p.kucuk{font-size:13px}
 @media (min-width:860px){ .araclar li{grid-template-columns:230px minmax(0,1fr)} }
 
 /* ——— wireframe (tel kafes) ——— */
@@ -321,7 +323,7 @@ pre code{background:none;padding:0;font:inherit;overflow-wrap:normal}
   <p class="giris">Fikirden yayına uzanan üretim hattının iş akışı, iki web sayfasının wireframe'leri ve kuruluma geçmeden önce vermen gereken kararlar.</p>
   <dl class="kunye-tablo">
     <div><dt>Tarih</dt><dd>7 Aralık 2026</dd></div>
-    <div><dt>Sürüm</dt><dd>0.2 (onaya sunulan)</dd></div>
+    <div><dt>Sürüm</dt><dd>0.3 (onaya sunulan)</dd></div>
     <div><dt>Durum</dt><dd><span class="hap hap--uyari">Onay bekliyor</span></dd></div>
     <div><dt>Kapsam</dt><dd>7 faz · 10 aşama · 3 onay kapısı · 14 ajan · 2 sayfa</dd></div>
   </dl>
@@ -340,22 +342,23 @@ pre code{background:none;padding:0;font:inherit;overflow-wrap:normal}
   <p class="metin">Önerilen düzen şöyle: bir video fikirden yayına 10 aşamada ilerler. Aşamaları n8n'deki bir orkestratör sırayla çalıştırır, işi 14 kişilik ajan takımı yapar, sen üç noktada onay verirsin: senaryo, kare ve bütçe, yayın. Ajanların o an ne yaptığını piksel görünümlü Ajan Paneli'nden izlersin. Her şeyin nasıl çalıştığı İkinci Beyin sayfasında yazılı durur.</p>
 
   <h3>Senden beklenen kararlar</h3>
-  <p class="metin">İlk dört karar Faz 1'e geçmek için gerekli. Diğerleri ilgili faz başlamadan önce yeniden sorulacak; şimdi yanıtlarsan o fazlar beklemeden başlar. Yanıt için hazır bir şablon sayfanın sonunda duruyor.</p>
+  <p class="metin">İlk dört karar Faz 1'e geçmek için gerekli. Faz 1 sırasında ayrıca S3 (Claude API hesabı) yanıtını isterim. Diğerleri ilgili faz başlamadan önce yeniden sorulacak; şimdi yanıtlarsan o fazlar beklemeden başlar. Yanıt için hazır bir şablon sayfanın sonunda duruyor.</p>
   <ul class="kararlar">
     <li><span class="karar-kod">P1</span><div class="karar-govde"><h4>İş akışı ve wireframe'ler</h4><p>10 aşama, 3 onay kapısı, 14 ajan ve iki sayfanın yerleşimi. Ayrıntı: <a href="#akis">04</a>, <a href="#ajanlar">06</a>, <a href="#wireframe-beyin">07</a>, <a href="#wireframe-panel">08</a>.</p><span class="hap hap--uyari">Faz 1 için gerekli</span></div></li>
     <li><span class="karar-kod">P2</span><div class="karar-govde"><h4>Faz planı</h4><p>Yedi faz, her birinin teslimatı ve çıkış koşulu. Bir faz sen onaylamadan kapanmaz. Ayrıntı: <a href="#fazlar">02</a>.</p><span class="hap hap--uyari">Faz 1 için gerekli</span></div></li>
     <li><span class="karar-kod">P3</span><div class="karar-govde"><h4>Kurulum izinleri</h4><p>Yedi program, toplam 263,3 MB indirme; önerdiğim altısı 248,3 MB. Her biri için ad, kaynak ve boyut <a href="#araclar">10</a> numaralı bölümde. İstediklerini seçebilirsin.</p><span class="hap hap--uyari">Faz 1 için gerekli</span></div></li>
-    <li><span class="karar-kod">P4</span><div class="karar-govde"><h4>On deponun entegrasyonu</h4><p>Önerim üçünü almak, ikisini sonraya bırakmak, beşini kurmamak. Gerekçeler ve güvenlik bulguları <a href="#skiller">11</a> numaralı bölümde.</p><span class="hap hap--uyari">Faz 1 için gerekli</span></div></li>
+    <li><span class="karar-kod">P4</span><div class="karar-govde"><h4>Üç skill ve on depo</h4><p>Üç skill için önerim eklenti olarak açmamak, yalnızca gereken dosyaları almak. On depo için önerim üçünü almak, ikisini sonraya bırakmak, beşini kurmamak. Gerekçeler, güvenlik bulguları ve D1–D5 izinleri <a href="#skiller">11</a> numaralı bölümde.</p><span class="hap hap--uyari">Faz 1 için gerekli</span></div></li>
     <li><span class="karar-kod">M1–3</span><div class="karar-govde"><h4>Higgsfield modeli, karşılaştırma turu, kredi tavanı</h4><p>Önerim Dengeli kademe, 67,5 kredilik tek seferlik karşılaştırma ve video başına 150 kredi tavanı. Ayrıntı: <a href="#model">09</a>.</p><span class="hap hap--vurgu">Faz 4'ten önce</span></div></li>
     <li><span class="karar-kod">S1–11</span><div class="karar-govde"><h4>Açık sorular</h4><p>İçerik çerçevesi, n8n planın, Claude API hesabı, kaba kurgu motoru, Suno, yayın basamağı ve diğerleri. Her sorunun hangi fazdan önce yanıtlanması gerektiği <a href="#sorular">12</a> numaralı bölümde yazıyor.</p><span class="hap hap--vurgu">İlgili fazdan önce</span></div></li>
   </ul>
 
   <h3>İsteğinle plan arasındaki farklar</h3>
   <div class="not not--uyari">
-    <p><b>Dört noktada istediğini birebir yapamıyorum; nedenleri şunlar.</b></p>
+    <p><b>Beş noktada isteğinden ayrılıyorum; nedenleri şunlar.</b></p>
     <ul class="liste liste--dar">
-      <li><b>caveman başka skill bulmaz.</b> Bu skill yalnızca yanıtları kısaltan bir yazım tarzıdır. Skill arama ve uyarlama işini kendim yaptım; sonuç <a href="#skiller">11</a> numaralı bölümde.</li>
-      <li><b>Suno ve CapCut plug-in olarak bağlanamıyor.</b> Suno'nun herkese açık bir API'si, CapCut'ın hiç API'si yok. Plan ikisini de senin elinden geçen istasyonlar olarak kurar: Suno onaylı bir müzik kütüphanesi, CapCut son rötuş masası olur.</li>
+      <li><b>caveman başka skill bulmaz.</b> Bu skill yanıtları kısaltan bir yazım tarzıdır. Skill arama ve uyarlama işini kendim yaptım; sonuç <a href="#skiller">11</a> numaralı bölümde.</li>
+      <li><b>Üç skill'i eklenti olarak açmayı önermiyorum.</b> Üçü de eklenti olarak açıldığında oturumlara kendiliğinden çalışan kancalar ekliyor. Önerim, yalnızca gereken dosyaları incelediğim sürümden projeye kopyalamak (karar D5).</li>
+      <li><b>Suno'yu ben bağlayamıyorum, CapCut hiç bağlanamıyor.</b> Suno'nun resmî bir bağlayıcısı var; ama Claude'a yalnızca sen ekleyebilirsin ve kendi Suno hesabınla oturum açman gerekir (soru S5). CapCut'ın API'si yok. Plan ikisini de senin elinden geçen istasyonlar olarak kurar: Suno onayladığın parçalardan oluşan bir müzik kütüphanesi, CapCut son rötuş masası olur.</li>
       <li><b>On deponun hepsi kurulmaya değmez.</b> İkisinin lisansı yok, birkaçı bilgisayarında kimlik doğrulaması olmayan bir bağlantı noktası açıyor ya da varsayılan olarak kullanım verisi gönderiyor.</li>
       <li><b>taste-skill pazarlama siteleri içindir.</b> Piksel panel için hazır kuralı yok; panelde ilkelerinden yararlanırım, görsel yönü <a href="#wireframe-panel">08</a> numaralı bölümdeki örnek kare belirler.</li>
     </ul>
@@ -371,7 +374,7 @@ pre code{background:none;padding:0;font:inherit;overflow-wrap:normal}
     <li class="faz faz--simdi">
       <header><span class="faz-no">FAZ 0</span><h3>Plan ve onay</h3><span class="hap hap--uyari">Onayını bekliyor</span></header>
       <dl>
-        <div><dt>Kapsam</dt><dd>İş akışı, wireframe'ler, ajan takımı taslağı, Higgsfield model önerisi, araç denetimi, on deponun incelemesi, yedek düzeni.</dd></div>
+        <div><dt>Kapsam</dt><dd>İş akışı, wireframe'ler, ajan takımı taslağı, Higgsfield model önerisi, araç denetimi, üç skill'in ve on deponun incelemesi, yedek düzeni.</dd></div>
         <div><dt>Teslimat</dt><dd>Bu sayfa, <code>docs/araclar.md</code>, <code>docs/istemler.md</code>, yedek betiği ve sıkıştırma öncesi otomatik yedek, yerel önizleme sunucusu.</dd></div>
         <div><dt>Çıkış koşulu</dt><dd>P1–P4 kararlarını verirsin.</dd></div>
         <div><dt>Kredi</dt><dd>0</dd></div>
@@ -410,7 +413,7 @@ pre code{background:none;padding:0;font:inherit;overflow-wrap:normal}
     <li class="faz">
       <header><span class="faz-no">FAZ 4</span><h3>Üretim hattı</h3><span class="hap">Sırada</span></header>
       <dl>
-        <div><dt>Kapsam</dt><dd>Higgsfield oturum sınaması, onaylarsan karşılaştırma turu, seslendirme ve altyazı zamanlaması, müzik kütüphanesi, kare üretimi, K2 onayı, video üretimi, maliyet bekçisi, varlık dökümü.</dd></div>
+        <div><dt>Kapsam</dt><dd>Higgsfield oturum sınaması, onaylarsan karşılaştırma turu, seslendirme ve altyazı zamanlaması, müzik kütüphanesi, kare üretimi, K2 onayı, video üretimi, maliyet bekçisi, varlık dökümü. D1'i onaylarsan kodla üretilen tek bir başlık kartı da burada denenir; deneme bilgisayarında çalışır ve kredi harcamaz. İstersen n8n'in Suno'nun bağlayıcısına ulaşıp ulaşamadığı da burada sınanır; bağlantı sınaması kredi harcamaz.</dd></div>
         <div><dt>Teslimat</dt><dd>05 aşamasının akışları; ilk videonun sesi, müziği, kareleri ve klipleri Drive'da; tahmin ile gerçek harcamayı karşılaştıran maliyet raporu.</dd></div>
         <div><dt>Çıkış koşulu</dt><dd>Bir kısa videonun bütün üretim varlıkları onaylı modelle ve tavanın altında üretilmiş olur.</dd></div>
         <div><dt>Senden gereken</dt><dd>M1–M3 onayı, Türkçe ses seçimi, Suno parçalarının onayı, K2 onayı.</dd></div>
@@ -441,7 +444,7 @@ pre code{background:none;padding:0;font:inherit;overflow-wrap:normal}
 </section>
 <section id="sistem">
   <h2><span class="no-b">03</span>Sistem haritası</h2>
-  <p class="metin">Sistemin dört parçası var: sen, n8n Cloud, dış servisler ve kendi bilgisayarın. n8n hattı yürütür ve servisleri çağırır. Bilgisayarın iki iş için devrededir: CapCut'taki son rötuş ve bu projenin Claude Code ile geliştirilmesi.</p>
+  <p class="metin">Sistemin beş parçası var: sen, n8n Cloud, dış servisler, GitHub ve kendi bilgisayarın. n8n hattı yürütür ve servisleri çağırır. Bilgisayarın iki iş için devrededir: CapCut'taki son rötuş ve bu projenin Claude Code ile geliştirilmesi.</p>
 
   <figure class="sekil" style="--en:900px">
     <div class="sekil-kutu">
@@ -552,7 +555,7 @@ pre code{background:none;padding:0;font:inherit;overflow-wrap:normal}
       </svg>
     </div>
     <ol class="aciklama">
-      <li>Fikri n8n formuna yazarsın, onayları e-postadaki düğmelerle verirsin.</li>
+      <li>Fikri n8n formuna yazarsın, onayları e-postadan açılan kısa formla verirsin.</li>
       <li>n8n sana onay isteği ve hata bildirimi gönderir. Panel durum verisini okur.</li>
       <li>Aşama akışları servisleri çağırır: Claude ajan adımlarını yürütür, Higgsfield kare ve video üretir, ElevenLabs seslendirir. Kayıtlar Notion'a, dosyalar Drive'a yazılır.</li>
       <li>Kurgu aşaması teslim paketini depoya yazar: dosya listesi, zaman çizelgesi, altyazı ve senaryo.</li>
@@ -583,7 +586,7 @@ pre code{background:none;padding:0;font:inherit;overflow-wrap:normal}
         <dl class="asama-kunye"><div><dt>Ajan</dt><dd>Araştırmacı</dd></div><div><dt>Araç</dt><dd>Claude web araması, Notion Referanslar</dd></div><div><dt>Çıktı</dt><dd>Kaynaklı bilgi notu</dd></div></dl></div></li>
     <li><span class="asama-no" style="--r:var(--d-gel)">03</span>
       <div class="asama-govde" style="--r:var(--d-gel)"><h4>Senaryo</h4>
-        <p>Senaryo 10 saniyelik bloklarla yazılır: her blokta bir anlatım cümlesi ve yaklaşık ikişer saniyelik beş çekim. Senarist metni 10 ölçütlü rubrikle kendisi puanlar; 80'in altındaki metin en çok iki kez yeniden yazılır.</p>
+        <p>Senaryo 10 saniyelik bloklarla yazılır: her blokta bir ya da iki anlatım cümlesi ve beşer saniyelik iki çekim. 40 saniyelik video dört blok ve sekiz çekim eder; her çekim bir kare ve bir kliptir. Görüntünün iki üç saniyede bir değişmesi kurguda sağlanır: klip içinde kesme, yakınlaştırma ya da yazı. Senarist metni 10 ölçütlü rubrikle kendisi puanlar; 80'in altındaki metin en çok iki kez yeniden yazılır.</p>
         <dl class="asama-kunye"><div><dt>Ajan</dt><dd>Senarist</dd></div><div><dt>Araç</dt><dd>Claude</dd></div><div><dt>Çıktı</dt><dd>Senaryo ve rubrik puanı</dd></div></dl></div></li>
     <li class="kapi"><span class="asama-no">K1</span>
       <div class="kapi-govde"><b>K1 · Senaryo onayı</b><span>E-postada senaryo özeti, rubrik puanı ve Notion bağlantısı gelir. Onayla ya da notunla geri gönder.</span><span class="donus">Geri dönüş: 03 Senaryo</span></div></li>
@@ -611,8 +614,8 @@ pre code{background:none;padding:0;font:inherit;overflow-wrap:normal}
         <dl class="asama-kunye"><div><dt>Ajan</dt><dd>Editör ve sen</dd></div><div><dt>Araç</dt><dd>CapCut masaüstü</dd></div><div><dt>Çıktı</dt><dd>Bitmiş video dosyası</dd></div></dl></div></li>
     <li><span class="asama-no" style="--r:var(--d-pos)">08</span>
       <div class="asama-govde" style="--r:var(--d-pos)"><h4>Kalite kontrol</h4>
-        <p>Bitmiş video 10 ölçütlü rubrikten geçer: çözünürlük, süre, ses seviyesi, kanca, tempo, bilgi doğruluğu, özgünlük, etiketler. 80'in altında kalan video düzeltme listesiyle geri döner.</p>
-        <dl class="asama-kunye"><div><dt>Ajan</dt><dd>Kalite Kontrol</dd></div><div><dt>Araç</dt><dd>Claude; izleme aracı Faz 5'te seçilecek</dd></div><div><dt>Çıktı</dt><dd>Kalite raporu</dd></div></dl></div></li>
+        <p>Bitmiş video 10 ölçütlü rubrikten geçer; her ölçüt 10 puandır: çözünürlük ve biçim, süre, ses seviyesi, kanca, tempo, bilgi doğruluğu, özgünlük, altyazı doğruluğu, görsel tutarlılık, etiket ve lisans kayıtları. 80'in altında kalan video düzeltme listesiyle geri döner.</p>
+        <dl class="asama-kunye"><div><dt>Ajan</dt><dd>Kalite Kontrol</dd></div><div><dt>Araç</dt><dd>Claude; ölçüm ve izleme aracı Faz 5'in başında seçilir (adaylar: bilgisayarındaki FFmpeg, Higgsfield video analizi, claude-video)</dd></div><div><dt>Çıktı</dt><dd>Kalite raporu</dd></div></dl></div></li>
     <li class="kapi"><span class="asama-no">K3</span>
       <div class="kapi-govde"><b>K3 · Yayın onayı</b><span>Bitmiş videoyu ve kalite raporunu görürsün. Senin onayın olmadan hiçbir video yayınlanmaz.</span><span class="donus">Geri dönüş: 06 Kurgu ya da 07 Son rötuş</span></div></li>
     <li><span class="asama-no" style="--r:var(--d-dag)">09</span>
@@ -675,23 +678,24 @@ pre code{background:none;padding:0;font:inherit;overflow-wrap:normal}
   <p class="metin">Her ajan bir Claude adımıdır. Sistem talimatı <code>ajanlar/promptlar/</code> altındaki dosyadan gelir, çıktı sabit bir şemaya uymak zorundadır. Akış kodu bu depodaki kaynaktan üretilir; bir talimatı değiştirdiğinde akışı Claude Code yeniden yayınlar. Varsayılan model <code>claude-opus-5-5</code> olur. Rutin adımlar için daha ucuz bir model Faz 3'te ölçümle seçilir.</p>
 
   <h3>Onay kapıları</h3>
-  <p class="metin">n8n'de Gmail kimliği hazır olduğu için onaylar e-postayla gelir. E-postada özet, incelenecek malzemenin Notion bağlantısı ve iki düğme bulunur. Sen yanıt verene kadar orkestratör bekler. Paneldeki onay düğmesi seni aynı Notion kaydına götürür.</p>
+  <p class="metin">n8n'de Gmail kimliği hazır olduğu için onaylar e-postayla gelir. E-postada özet, incelenecek malzemenin Notion bağlantısı ve yanıt formunu açan bir düğme bulunur. Formda kararını seçersin: onayla, notunla geri gönder ya da durdur; K2'de yenilenecek kareleri de işaretlersin. Sen yanıt verene kadar orkestratör bekler. Bekleme süresi 7 gün olarak ayarlanır; süre dolarsa koşu ilerlemez, hatırlatma e-postası gider ve yeniden beklenir. Paneldeki düğme yalnızca incelemek için aynı Notion kaydını açar; karar e-postadaki formdan verilir.</p>
 
   <h3>Durum akışı ve kota</h3>
   <p class="metin">n8n Cloud'da panelin her okuması bir çalıştırma sayılır ve Starter planı ayda 2.500 çalıştırma verir. Panel 30 saniyede bir okursa bir saatlik izleme 120 çalıştırma eder. Yenileme bu yüzden kısıtlı tasarlandı.</p>
   <ul class="liste">
-    <li>Panel yalnızca sekme görünürken ve bir koşu sürerken okur. Onay beklenirken 5 dakikada bire iner, koşu yokken hiç okumaz.</li>
-    <li>Beklenen tüketim video başına 60–100 çalıştırmadır. Ayda 20 videoda bu 2.000'e yaklaşır: Starter için sınırda, Pro planındaki 10.000 için rahat.</li>
-    <li>Starter planındaysan panel durumu n8n yerine bir aynadan okur: n8n her durum değişikliğini bir Google Sheets tablosuna da yazar, panel orayı okur ve çalıştırma harcamaz. Bu yol Faz 3'te sınanacak. Çalışmazsa durum dosyası GitHub'a yazılır ve yaklaşık bir dakika gecikmeyle okunur.</li>
-    <li>Durum verisinde gizli bilgi, e-posta adresi ya da onay bağlantısı bulunmaz. Akışın adresi depoya yazılmaz; panelin Ayar sekmesine bir kez girersin ve tarayıcında saklanır.</li>
+    <li>Panel yalnızca sekme görünürken ve bir koşu sürerken kendiliğinden okur: üretim sürerken 30 saniyede bir, onay beklenirken 5 dakikada bir. Koşu yokken kendiliğinden okumaz; sayfa açıldığında ve sekmeye dönüldüğünde bir kez okur, ayrıca Yenile düğmesi vardır.</li>
+    <li>Tahmini tüketim: panel hiç açılmazsa bir video 10–20 çalıştırma harcar. Panel açıkken buna izleme eklenir: yaklaşık 40 dakikalık üretim boyunca 80, onay beklerken açık kalan her saat için 12. Tipik bir video 100–150 çalıştırma eder; panel bütün gün açık bırakılırsa 250'yi geçebilir. Ayda 8 videoda bu 800–1.200 çalıştırmadır: Starter'ın 2.500'üne sığar, Pro'nun 10.000'i için rahattır. Rakamlar tahmindir; Faz 3'teki ilk koşuda sayaçtan ölçülür.</li>
+    <li>Kota daralırsa panel durumu n8n yerine bir aynadan okur: n8n her durum değişikliğini bir Google Sheets tablosuna da yazar, panel orayı okur ve çalıştırma harcamaz. Bu yol Faz 3'te sınanacak. Çalışmazsa durum dosyası herkese açık sayfa deposuna yazılır ve yaklaşık bir dakika gecikmeyle okunur.</li>
+    <li>Üç yolda da durum verisini adresi bilen herkes okuyabilir. Bu yüzden veriye yalnızca video başlığı, aşama, ajan durumu ve sayaçlar yazılır; senaryo metni, e-posta adresi, onay bağlantısı ve gizli bilgi yazılmaz. Akışın adresi depoya yazılmaz; panelin Ayar sekmesine bir kez girersin ve tarayıcında saklanır.</li>
   </ul>
 
   <h3>Sınırlar ve önlemler</h3>
   <ul class="liste">
-    <li>Starter'da tek bir çalıştırma en çok 5 dakika sürer, Pro'da 40 dakika. Video üretimi gibi uzun işler "gönder, bekle, sor" düzeniyle yürür. Bekleme süresinin bu sınıra sayılmadığını Faz 3'ün ilk sınaması doğrulayacak.</li>
+    <li>Starter'da tek bir çalıştırma en çok 5 dakika sürer, Pro'da 40 dakika. Video üretimi gibi uzun işler "gönder, bekle, sor" düzeniyle yürür. Bekleme süresinin bu sınıra sayılmadığını ve alt akış çağrılarının aylık kotadan ayrıca düşmediğini varsaydım; ikisini de Faz 3'ün ilk sınaması doğrulayacak.</li>
     <li>n8n Cloud'daki kod adımı internete çıkamaz. Akışlar arasında dosyanın kendisi değil adresi dolaşır.</li>
     <li>Üretim gönderen adımlarda otomatik yeniden deneme kapalıdır. Zaman aşımında önce işin gerçekten başlayıp başlamadığı sorulur.</li>
     <li>Higgsfield, Suno, CapCut, TikTok ve Instagram için n8n'de hazır düğüm yok. Higgsfield MCP istemcisiyle, diğerleri bu planda anlatılan dolaylı yollarla bağlanır.</li>
+    <li>ElevenLabs için yerleşik işlem düğümü de yok; n8n'in doğruladığı bir topluluk düğümü var ama kurulu değil. Plan kurulum gerektirmeyen yolu kullanır: HTTP isteği ve senin gireceğin API anahtarı. Topluluk düğümü gerekirse adı, kaynağı ve boyutuyla ayrıca izin isterim.</li>
   </ul>
 </section>
 
@@ -712,10 +716,10 @@ pre code{background:none;padding:0;font:inherit;overflow-wrap:normal}
     </div>
     <div class="bolum-d" style="--r:var(--d-urt)">
       <header><h3>Üretim</h3><span>Aşama 04–05</span></header>
-      <div class="ajan"><div class="ajan-ad"><h4>Görsel Yönetmen</h4><span class="ajan-kod">GYO</span></div><p>Senaryoyu çekim listesine çevirir, stil kılavuzunu ve her çekimin kare ile hareket tarifini yazar.</p><p class="kucuk">Girdi: onaylı senaryo. Çıktı: çekim listesi, stil kılavuzu.</p></div>
+      <div class="ajan"><div class="ajan-ad"><h4>Görsel Yönetmen</h4><span class="ajan-kod">GYO</span></div><p>Senaryoyu çekim listesine çevirir, stil kılavuzunu ve her çekimin kare ile hareket tarifini yazar.</p><p class="kucuk">Girdi: onaylı senaryo. Çıktı: çekim listesi, stil kılavuzu, ses ve müzik brifi.</p></div>
       <div class="ajan"><div class="ajan-ad"><h4>Görüntü Operatörü</h4><span class="ajan-kod">GOP</span></div><p>Higgsfield işlerini yürütür: tahmin alır, kareleri üretir, K2'den sonra klipleri üretir ve izler.</p><p class="kucuk">Girdi: çekim listesi, onaylı model ve tavan. Çıktı: kareler, klipler, maliyet kaydı.</p></div>
       <div class="ajan"><div class="ajan-ad"><h4>Seslendirmen</h4><span class="ajan-kod">SES</span></div><p>Anlatımı ElevenLabs ile seslendirir, kelime zamanlarından altyazı dosyasını çıkarır.</p><p class="kucuk">Girdi: senaryo, seçili ses. Çıktı: ses dosyası, altyazı.</p></div>
-      <div class="ajan"><div class="ajan-ad"><h4>Müzisyen</h4><span class="ajan-kod">MUZ</span></div><p>Müzik brifini yazar, kütüphaneden parça seçer, lisans kaydını tutar.</p><p class="kucuk">Girdi: ses ve müzik brifi. Çıktı: parça seçimi, lisans kaydı.</p></div>
+      <div class="ajan"><div class="ajan-ad"><h4>Müzisyen</h4><span class="ajan-kod">MUZ</span></div><p>Müzik brifine göre kütüphaneden parça seçer, lisans kaydını tutar.</p><p class="kucuk">Girdi: ses ve müzik brifi. Çıktı: parça seçimi, lisans kaydı.</p></div>
     </div>
     <div class="bolum-d" style="--r:var(--d-pos)">
       <header><h3>Post-prodüksiyon</h3><span>Aşama 06–08</span></header>
@@ -788,7 +792,7 @@ pre code{background:none;padding:0;font:inherit;overflow-wrap:normal}
           <div class="yg" style="gap:6px">
             <div class="k k--bos"><span class="et">Süreçler › 03 Senaryo</span><span class="cz cz--kalin" style="--w:46%"></span></div>
             <div class="k"><span class="no">3</span>
-              <div class="sr"><span class="cip">Sorumlu: Senarist</span><span class="cip">Araç: Claude</span><span class="cip">n8n: WF-03</span><span class="cip cip--dolu">Kapı: K1</span><span class="cip">Güncellendi: 2 gün önce</span></div>
+              <div class="sr"><span class="cip">Sorumlu: Senarist</span><span class="cip">Araç: Claude</span><span class="cip">n8n: WF-22</span><span class="cip cip--dolu">Kapı: K1</span><span class="cip">Güncellendi: 2 gün önce</span></div>
             </div>
             <div class="k"><span class="no">4</span>
               <div class="sr sr--sabit" style="align-items:stretch">
@@ -872,7 +876,7 @@ pre code{background:none;padding:0;font:inherit;overflow-wrap:normal}
               <div class="yg" style="gap:6px">
                 <div class="k"><span class="no">3</span>
                   <span class="et">Hızlı işlemler</span>
-                  <span class="dg">Yeni video başlat</span><span class="dg">Onay bekleyenler</span><span class="dg">Sorun giderme</span>
+                  <span class="dg">Yeni video başlat</span><span class="dg">Onay bekleyenleri incele</span><span class="dg">Sorun giderme</span>
                 </div>
                 <div class="k"><span class="no">4</span>
                   <span class="et">Son güncellenen notlar</span>
@@ -895,7 +899,7 @@ pre code{background:none;padding:0;font:inherit;overflow-wrap:normal}
     <ol class="aciklama">
       <li>Şu an şeridi, n8n durum akışından aktif videoyu, aşamayı ve bekleyen onayı okur. Akış kapalıysa şerit son bilinen durumu saatiyle gösterir.</li>
       <li>Sistem haritası tıklanabilir. Her düğüm ilgili araç notunu, her çizgi ilgili süreç notunu açar.</li>
-      <li>Hızlı işlemler n8n formuna, Notion'daki onay listesine ve sorun giderme notlarına götürür.</li>
+      <li>Hızlı işlemler n8n formuna, onay bekleyen kayıtların Notion'daki listesine ve sorun giderme notlarına götürür. Liste yalnızca incelemek içindir; kararı e-postadaki formdan verirsin.</li>
       <li>Son güncellenen notlar, depoda en son değişen dosyaları sıralar.</li>
       <li>Teknik kartları, izlettiğin YouTube, Instagram ve TikTok videolarından çıkarılan senaryo tekniklerini taşır.</li>
     </ol>
@@ -928,7 +932,7 @@ pre code{background:none;padding:0;font:inherit;overflow-wrap:normal}
       <div class="tel tel--mobil">
         <div class="t-ust"><span>←</span><span>03 Senaryo</span><span>⋯</span></div>
         <div class="t-govde">
-          <div class="sr sr--sabit" style="overflow:hidden"><span class="cip">Sorumlu: Senarist</span><span class="cip cip--dolu">Kapı: K1</span><span class="cip">n8n: WF-03</span></div>
+          <div class="sr sr--sabit" style="overflow:hidden"><span class="cip">Sorumlu: Senarist</span><span class="cip cip--dolu">Kapı: K1</span><span class="cip">n8n: WF-22</span></div>
           <div class="k k--kesik"><span class="no">4</span><div class="sr sr--sabit" style="justify-content:space-between"><span class="et">Bu notta</span><span>▾</span></div></div>
           <div class="k k--koyu"><span class="et">Girdi</span><span>Brif, teknik kartları</span></div>
           <b style="text-align:center">↓</b>
@@ -990,7 +994,7 @@ pre code{background:none;padding:0;font:inherit;overflow-wrap:normal}
               <b>AJAN PANELİ</b>
               <span class="cip cip--dolu">Video #012</span>
               <span style="flex:1 1 140px;display:grid;gap:2px"><span class="et">Aşama 05 / 10 · Üretim</span><span class="cz cz--kalin" style="--w:50%"></span></span>
-              <span class="cip">Higgsfield 707 kr</span><span class="cip">ElevenLabs 130 B karakter</span><span class="cip">Süre 00:14:32</span>
+              <span class="cip">Higgsfield 693 kr</span><span class="cip">ElevenLabs 130 B karakter</span><span class="cip">Süre 00:14:32</span>
               <span class="cip cip--dolu">● CANLI</span><span class="cip">Ayar</span>
             </div>
           </div>
@@ -1000,8 +1004,8 @@ pre code{background:none;padding:0;font:inherit;overflow-wrap:normal}
               <div style="display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px">
                 <div class="k k--kesik" style="grid-column:span 12"><span class="et">Yönetim</span>
                   <div class="sr sr--sabit" style="align-items:stretch">
-                    <div class="masa" style="flex:0 0 150px"><span class="sprite-yer"></span><b>Direktör</b><i>Hattı izliyor</i></div>
-                    <div class="k k--koyu" style="flex:1"><span class="no">3</span><span class="et">İş emri panosu</span><span>Görüntü Operatörü: klip 5/8 · Seslendirmen: teslim etti · Müzisyen: teslim etti</span></div>
+                    <div class="masa" style="flex:0 0 150px"><span class="sprite-yer"></span><b>Direktör</b><i>Onay bekliyor · K2</i></div>
+                    <div class="k k--koyu" style="flex:1"><span class="no">3</span><span class="et">İş emri panosu</span><span>Görüntü Operatörü: 8 kare hazır, K2 yanıtı bekleniyor · Seslendirmen: teslim etti · Müzisyen: teslim etti</span></div>
                   </div>
                 </div>
                 <div class="k k--kesik" style="grid-column:span 5"><span class="et">Geliştirme</span>
@@ -1012,7 +1016,7 @@ pre code{background:none;padding:0;font:inherit;overflow-wrap:normal}
                 <div class="k k--kesik" style="grid-column:span 7"><span class="no">4</span><span class="et">Üretim</span>
                   <div style="display:grid;grid-template-columns:1fr 1fr;gap:4px">
                     <div class="masa"><span class="sprite-yer"></span><b>Görsel Yönetmen</b><i>Tamam</i></div>
-                    <div class="masa masa--simdi"><span class="sprite-yer"></span><b>Görüntü Operatörü</b><i>Çalışıyor 5/8</i></div>
+                    <div class="masa masa--simdi"><span class="sprite-yer"></span><b>Görüntü Operatörü</b><i>Onay bekliyor · kare 8/8</i></div>
                     <div class="masa"><span class="sprite-yer"></span><b>Seslendirmen</b><i>Tamam</i></div>
                     <div class="masa"><span class="sprite-yer"></span><b>Müzisyen</b><i>Tamam</i></div>
                   </div>
@@ -1025,7 +1029,7 @@ pre code{background:none;padding:0;font:inherit;overflow-wrap:normal}
                 <div class="k k--kesik" style="grid-column:span 6"><span class="et">Dağıtım ve öğrenme</span>
                   <div class="masa"><span class="sprite-yer"></span><b>Yayıncı</b><i>Boşta</i></div>
                   <div class="masa"><span class="sprite-yer"></span><b>Analist</b><i>Boşta</i></div>
-                  <div class="masa"><span class="sprite-yer"></span><b>Arşivci</b><i>Not yazıyor</i></div>
+                  <div class="masa"><span class="sprite-yer"></span><b>Arşivci</b><i>Boşta</i></div>
                 </div>
               </div>
             </div>
@@ -1033,8 +1037,9 @@ pre code{background:none;padding:0;font:inherit;overflow-wrap:normal}
               <div class="k k--secili"><span class="no">5</span>
                 <span class="et">Onay bekleyenler</span>
                 <b>K2 · Kare ve bütçe onayı</b>
-                <span>8 kare hazır, tahmini 150 kr</span>
-                <span class="dg">İncele ve onayla</span>
+                <span>8 kare hazır · klipler için tahmin 80 kr</span>
+                <span class="dg">Notion'da incele</span>
+                <span class="et">Karar e-postadaki formdan verilir</span>
               </div>
               <div class="k"><span class="no">6</span>
                 <span class="et">Olay günlüğü</span>
@@ -1073,8 +1078,8 @@ pre code{background:none;padding:0;font:inherit;overflow-wrap:normal}
       <li>Durum şeridi aktif videoyu, aşamayı, kalan Higgsfield kredisini, ElevenLabs karakterini ve geçen süreyi gösterir. Bağlantı göstergesi CANLI ya da DEMO yazar.</li>
       <li>Stüdyo katı beş odadan oluşur, her oda bir departmandır. Her ajan masasında piksel bir karakter olarak durur.</li>
       <li>İş emri panosu, Direktör'ün o an kime ne iş verdiğini yazar. İş bir ajandan diğerine geçerken panoda ve masalar arasında kısa bir devir animasyonu oynar.</li>
-      <li>Çalışan ajanın masası vurgulanır, karakteri hareket eder ve ilerlemesi (5/8) masada yazar. Durumlar: Boşta, Sırada, Çalışıyor, Onay bekliyor, Tamam, Hata.</li>
-      <li>Onay bekleyenler, senden karar isteyen kapıları en üstte tutar. Düğme seni Notion'daki onay kaydına götürür.</li>
+      <li>Çalışan ya da senden yanıt bekleyen ajanın masası vurgulanır. Çalışan ajanın karakteri hareket eder ve ilerlemesi masada yazar (örneğin kare 5/8). Örnek, K2 anını gösterir: sekiz kare bitmiş, klip üretimi senin yanıtını bekliyor. Durumlar: Boşta, Sırada, Çalışıyor, Onay bekliyor, Tamam, Hata.</li>
+      <li>Onay bekleyenler, senden karar isteyen kapıları en üstte tutar. Düğme, incelemen için Notion'daki kaydı açar; kararı e-postadaki formdan verirsin.</li>
       <li>Olay günlüğü her ajan adımını saatiyle listeler, hata ve onay olaylarına süzülebilir.</li>
       <li>Üretim hattı 10 aşamayı ve 3 kapıyı tek satırda gösterir. Bir aşamaya tıklayınca o aşamanın olayları ve çıktıları açılır.</li>
     </ol>
@@ -1087,13 +1092,13 @@ pre code{background:none;padding:0;font:inherit;overflow-wrap:normal}
         <div class="t-ust"><span>Ajan çekmecesi</span><span>✕</span></div>
         <div class="t-govde">
           <div class="k"><span class="no">1</span>
-            <div class="sr sr--sabit"><span class="sprite-yer" style="width:34px;height:38px"></span><div class="yg"><b>Görüntü Operatörü</b><span class="et">Üretim · OPR</span><span class="cip cip--dolu" style="justify-self:start">Çalışıyor</span></div></div>
+            <div class="sr sr--sabit"><span class="sprite-yer" style="width:34px;height:38px"></span><div class="yg"><b>Görüntü Operatörü</b><span class="et">Üretim · GOP</span><span class="cip cip--dolu" style="justify-self:start">Onay bekliyor</span></div></div>
           </div>
-          <div class="k"><span class="no">2</span><span class="et">Şu anki iş</span><span>Sahne 5 klibi üretiliyor</span><span class="cz cz--kalin" style="--w:62%"></span><span class="et">5 / 8 klip · 3 dk 10 sn</span></div>
+          <div class="k"><span class="no">2</span><span class="et">Şu anki iş</span><span>Kareler hazır, K2 yanıtı bekleniyor</span><span class="cz cz--kalin" style="--w:100%"></span><span class="et">8 / 8 kare · klipler onaydan sonra</span></div>
           <div class="k"><span class="no">3</span><span class="et">Bu videoda</span>
-            <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:5px;text-align:center"><div class="k k--koyu"><b>94 kr</b><span class="et">Kredi</span></div><div class="k k--koyu"><b>11 dk</b><span class="et">Süre</span></div><div class="k k--koyu"><b>1</b><span class="et">Tekrar</span></div></div>
+            <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:5px;text-align:center"><div class="k k--koyu"><b>14 kr</b><span class="et">Kredi</span></div><div class="k k--koyu"><b>6 dk</b><span class="et">Süre</span></div><div class="k k--koyu"><b>0</b><span class="et">Tekrar</span></div></div>
           </div>
-          <div class="k"><span class="et">Girdi ve çıktı</span><span>← Sahne planı (Görsel Yönetmen)</span><span>→ Klipler (Kurgucu)</span></div>
+          <div class="k"><span class="et">Girdi ve çıktı</span><span>← Sahne planı (Görsel Yönetmen)</span><span>→ Kareler (K2), sonra klipler (Kurgucu)</span></div>
           <div class="k"><span class="et">Son olaylar</span><span class="cz"></span><span class="cz" style="--w:72%"></span><span class="cz" style="--w:84%"></span></div>
           <div class="sr"><span class="dg" style="flex:1">Talimatını gör</span><span class="dg" style="flex:1">n8n'de aç</span></div>
         </div>
@@ -1103,11 +1108,11 @@ pre code{background:none;padding:0;font:inherit;overflow-wrap:normal}
         <div class="t-ust"><span>AJAN PANELİ</span><span class="cip cip--dolu">● CANLI</span></div>
         <div class="t-govde">
           <div class="k"><span class="no">4</span><div class="sr sr--sabit"><span class="cip cip--dolu">#012</span><span style="flex:1;display:grid;gap:2px"><span class="et">05 / 10 · Üretim</span><span class="cz cz--kalin" style="--w:50%"></span></span></div></div>
-          <div class="k k--secili"><span class="no">5</span><span class="et">Onay bekliyor</span><b>K2 · Kare ve bütçe onayı</b><span class="dg">İncele ve onayla</span></div>
-          <div class="k"><span class="et">Şu an çalışan</span><div class="masa masa--simdi"><span class="sprite-yer"></span><b>Görüntü Operatörü</b><i>Klip 5/8</i></div></div>
+          <div class="k k--secili"><span class="no">5</span><span class="et">Onay bekliyor</span><b>K2 · Kare ve bütçe onayı</b><span class="dg">Notion'da incele</span><span class="et">Karar e-postadaki formdan</span></div>
+          <div class="k"><span class="et">Öne çıkan ajan</span><div class="masa masa--simdi"><span class="sprite-yer"></span><b>Görüntü Operatörü</b><i>Onay bekliyor · kare 8/8</i></div></div>
           <div class="k"><span class="no">6</span><span class="et">Ajanlar (14)</span>
             <div style="display:grid;grid-template-columns:1fr 1fr;gap:4px">
-              <div class="masa"><span class="sprite-yer"></span><b>Direktör</b><i>İzliyor</i></div>
+              <div class="masa"><span class="sprite-yer"></span><b>Direktör</b><i>Onay bekliyor</i></div>
               <div class="masa"><span class="sprite-yer"></span><b>Stratejist</b><i>Tamam</i></div>
               <div class="masa"><span class="sprite-yer"></span><b>Senarist</b><i>Tamam</i></div>
               <div class="masa"><span class="sprite-yer"></span><b>Kurgucu</b><i>Sırada</i></div>
@@ -1127,8 +1132,8 @@ pre code{background:none;padding:0;font:inherit;overflow-wrap:normal}
             <div class="sr sr--sabit"><span class="nk nk--dolu"></span><span style="flex:1">03 Senaryo</span><span class="et">Tamam</span></div>
             <div class="sr sr--sabit"><b>◆</b><span style="flex:1">K1 Senaryo onayı</span><span class="et">Verildi</span></div>
             <div class="sr sr--sabit"><span class="nk nk--dolu"></span><span style="flex:1">04 Sahne planı</span><span class="et">Tamam</span></div>
-            <div class="k k--secili"><div class="sr sr--sabit"><span class="nk nk--simdi"></span><b style="flex:1">05 Üretim</b><span class="et">Sürüyor</span></div>
-              <div class="yg girinti"><span>Ses · tamam</span><span>Müzik · tamam</span><span>Görsel · klip 5/8</span></div>
+            <div class="k k--secili"><div class="sr sr--sabit"><span class="nk nk--simdi"></span><b style="flex:1">05 Üretim</b><span class="et">K2'yi bekliyor</span></div>
+              <div class="yg girinti"><span>Ses · tamam</span><span>Müzik · tamam</span><span>Görsel · kare 8/8 · klipler K2'den sonra</span></div>
             </div>
             <div class="sr sr--sabit"><b>◇</b><span style="flex:1">K2 Kare ve bütçe onayı</span><span class="et">Bekliyor</span></div>
             <div class="sr sr--sabit"><span class="nk"></span><span style="flex:1">06 Kurgu</span></div>
@@ -1147,8 +1152,8 @@ pre code{background:none;padding:0;font:inherit;overflow-wrap:normal}
       <li>Şu anki iş, ajanın elindeki işi ve ilerlemesini gösterir.</li>
       <li>Bu videoda sayaçları, ajanın harcadığı krediyi, süreyi ve tekrar sayısını verir.</li>
       <li>Mobil durum şeridi video numarası ve aşama ilerlemesine iner, sayaçlar Ayar sekmesine taşınır.</li>
-      <li>Bekleyen onay mobilde ajanların üstünde durur, çünkü telefondan yapılacak asıl iş onay vermektir.</li>
-      <li>Ajanlar iki sütunlu kartlardır, çalışan ajan ayrıca en üstte gösterilir.</li>
+      <li>Bekleyen onay mobilde ajanların üstünde durur, çünkü telefonda önce onu görmen gerekir. Düğme incelemen için Notion kaydını açar; kararı e-postadaki formdan verirsin.</li>
+      <li>Ajanlar iki sütunlu kartlardır; çalışan ya da yanıtını bekleyen ajan ayrıca en üstte gösterilir.</li>
       <li>Hat sekmesi 10 aşamayı ve 3 kapıyı dikey listeler. Süren aşama alt işleriyle birlikte açık gelir.</li>
     </ol>
   </figure>
@@ -1169,7 +1174,7 @@ pre code{background:none;padding:0;font:inherit;overflow-wrap:normal}
       <span><i style="--b:var(--p-sari)"></i>Çalışıyor</span><span><i style="--b:var(--p-cam)"></i>Onay bekliyor</span><span><i style="--b:var(--p-yesil)"></i>Tamam</span><span><i style="--b:var(--p-kirmizi)"></i>Hata</span><span><i style="--b:var(--p-pembe)"></i>Devir</span><span><i style="--b:var(--p-soluk)"></i>Boşta</span>
     </div>
   </div>
-  <p class="metin kucuk" style="margin-top:14px">Örnek kare canlı veri okumaz, yalnızca görünümü tanıtır. Karakterler birkaç satırlık harf haritasından çizilir, bu yüzden her ajanın saçını, kıyafetini ve aksesuarını ayar dosyasından değiştirmek kolaydır.</p>
+  <p class="metin kucuk" style="margin-top:14px">Örnek kare canlı veri okumaz, yalnızca görünümü tanıtır; dört masadaki durumlar dört rengi yan yana göstermek için seçildi, hattın gerçek bir anını yansıtmaz. Karakterler birkaç satırlık harf haritasından çizilir, bu yüzden her ajanın saçını, kıyafetini ve aksesuarını ayar dosyasından değiştirmek kolaydır.</p>
 </section>
 
 <section id="model">
@@ -1178,11 +1183,11 @@ pre code{background:none;padding:0;font:inherit;overflow-wrap:normal}
   <p class="metin">n8n Higgsfield'e MCP bağlantısıyla ulaşır ve aboneliğindeki kredileri harcar. Hesabında bugün 707,85 kredi var. Plus planı ayda 1.200 kredi verir, kullanılmayan kredi sonraki aya devretmez.</p>
 
   <h3>Kademeler ve gerçek maliyet</h3>
-  <p class="metin">Fiyatlar 6 Aralık 2026'da Higgsfield'in ücretsiz tahmin araçlarından alındı; hiç kredi harcanmadı. Kısa video 8 klip, 3 dakikalık video 36 klip sayıldı. Son iki sütuna yüzde 25 yeniden deneme payı eklendi.</p>
+  <p class="metin">Fiyatlar 6 Aralık 2026'da Higgsfield'in ücretsiz tahmin araçlarından alındı; hiç kredi harcanmadı. Kısa video 8 klip sayıldı. Son sütun yalnızca karşılaştırma içindir: 36 klipli 3 dakikalık video bu planın biçimi değildir. Son iki sütuna yüzde 25 yeniden deneme payı eklendi.</p>
   <div class="tablo-kaydir">
     <table>
       <thead>
-        <tr><th>Kademe</th><th>Video modeli</th><th>Kare modeli</th><th class="sayi">5 sn klip</th><th class="sayi">Kare</th><th class="sayi">Kısa video</th><th class="sayi">3 dk video</th></tr>
+        <tr><th>Kademe</th><th>Video modeli</th><th>Kare modeli</th><th class="sayi">5 sn klip</th><th class="sayi">Kare</th><th class="sayi">Kısa video</th><th class="sayi">3 dk video (plan dışı)</th></tr>
       </thead>
       <tbody>
         <tr><td><b>Kalite</b></td><td><code>kling4_0</code> 1080p</td><td><code>nano_banana_pro</code> 2k</td><td class="sayi">18,75</td><td class="sayi">2</td><td class="sayi">207,5</td><td class="sayi">933,75</td></tr>
@@ -1199,7 +1204,7 @@ pre code{background:none;padding:0;font:inherit;overflow-wrap:normal}
   <h3>Önerim</h3>
   <p class="metin">Dengeli kademeyle başla. <code>minimax_h3</code> saniyesi 2 krediyle 1080p üstü çıktı veren en ucuz model ve bağımsız sıralamada ilk grupta yer alıyor (Arena, 1 Aralık 2026: Gemini Omni 1.2 Flash 1510, Kling 4.0 1498, MiniMax H3 1495). Bu kademede bugünkü bakiye karşılaştırma turu yapılırsa 5, yapılmazsa 6 kısa videoya yeter.</p>
   <div class="not">
-    <p><b>Aylık kota tempoyu sınırlar.</b> 1.200 kredi Dengeli kademede ayda yaklaşık 10 kısa video eder, yani haftada iki ya da üç. Haftada 3–5 video hedeflersen üç yol var: Ekonomik kademe (ayda 20 video), her videoda birkaç çekimi hareketsiz kare ya da kodla üretilen görselle karşılamak (0 kredi), ya da plan yükseltmek. Önerim ilk ay Dengeli kademeyle haftada iki video; tempoyu ilk ölçümlerden sonra birlikte artırırız.</p>
+    <p><b>Aylık kota tempoyu sınırlar.</b> 1.200 kredilik kotanın tamamı Dengeli kademede yaklaşık 10 kısa video eder. Önerdiğim 1.000 kredilik aylık tavanla bu 8 videodur (940 kredi), yani haftada iki; kalan krediler denemeler ve beklenmeyen yenilemeler için yedekte durur. Haftada 3–5 video hedeflersen üç yol var: Ekonomik kademe (tavanın içinde ayda 16, kotanın tamamıyla 20 video), her videoda birkaç çekimi hareketsiz kare ya da kodla üretilen görselle karşılamak (0 kredi), ya da plan yükseltmek. Önerim ilk ay Dengeli kademeyle haftada iki video; tempoyu ilk ölçümlerden sonra birlikte artırırız.</p>
   </div>
   <div class="not not--uyari">
     <p><b>Bu öneriye güvenim orta düzeyde.</b> <code>minimax_h3</code> için bağımsız yorumlar karışık ve Higgsfield'in kendi iş akışı metni bu modelde sık görülen yanlış "uygunsuz içerik" reddinden söz ediyor. Aynı fiyattaki <code>kling3_0_turbo</code> bu yüzden yedek olarak duruyor.</p>
@@ -1226,7 +1231,7 @@ pre code{background:none;padding:0;font:inherit;overflow-wrap:normal}
   <ul class="kararlar">
     <li><span class="karar-kod">M1</span><div class="karar-govde"><h4>Kademe</h4><p>Önerim Dengeli kademe: <code>minimax_h3</code> 2K video, <code>gpt_image_2_6</code> kare, kısa video başına yaklaşık 117,5 kredi.</p><span class="hap hap--uyari">Onayın gerekli</span></div></li>
     <li><span class="karar-kod">M2</span><div class="karar-govde"><h4>Karşılaştırma turu</h4><p>Tek seferlik 67,5 kredi. Önerim yapmak; sonuçları Faz 4'ün başında birlikte izleriz ve modeli o zaman kilitleriz.</p><span class="hap hap--uyari">Onayın gerekli</span></div></li>
-    <li><span class="karar-kod">M3</span><div class="karar-govde"><h4>Kredi tavanı</h4><p>Önerim video başına 150 kredi, ayda 1.000 kredi. Tavan aşılacaksa otomasyon durur ve sorar.</p><span class="hap hap--uyari">Onayın gerekli</span></div></li>
+    <li><span class="karar-kod">M3</span><div class="karar-govde"><h4>Kredi tavanı</h4><p>Önerim video başına 150 kredi, ayda 1.000 kredi. Video tavanı, 117,5 kredilik tahminin üstünde bir yenileme payı bırakır; aylık tavan 1.200 kredilik kotanın 200'ünü yedekte tutar. Tavan aşılacaksa otomasyon durur ve sorar.</p><span class="hap hap--uyari">Onayın gerekli</span></div></li>
   </ul>
   <p class="metin kucuk" style="margin-top:12px">Onay verene kadar kredi harcayan hiçbir çağrı yapılmaz. Faz 1, 2 ve 3 hiç kredi harcamaz.</p>
 </section>
@@ -1239,7 +1244,7 @@ pre code{background:none;padding:0;font:inherit;overflow-wrap:normal}
     <li><h4>Claude API <span class="hap hap--uyari">Senin işlemin gerekli</span></h4><p>n8n'deki ajan adımları için Anthropic API anahtarı gerekir. Bu, Claude aboneliğinden ayrı, kullandıkça ödenen bir Console hesabıdır. Hesabı sen açar, anahtarı n8n Credentials ekranına sen girersin. Soru S3.</p></li>
     <li><h4>Higgsfield <span class="hap hap--iyi">Bağlı</span></h4><p>Plus planı, 707,85 kredi. n8n tarafı MCP istemcisiyle bağlanır; oturumu n8n ekranında sen açarsın. Model seçimi <a href="#model">09</a> numaralı bölümde onayını bekliyor.</p></li>
     <li><h4>ElevenLabs <span class="hap hap--iyi">Bağlı</span></h4><p>Creator planı, yaklaşık 130 bin kredi, 21 Aralık civarında yenilenir. n8n için bir API anahtarı oluşturup Credentials ekranına girersin.</p></li>
-    <li><h4>Suno AI <span class="hap hap--kritik">Bağlayıcı yok</span></h4><p>Herkese açık API yok. Resmî MCP adresini (<code>https://api.suno.com/mcp</code>) Claude'a özel bağlayıcı olarak sen ekleyebilirsin. Plan, Suno'yu senin onayladığın parçalardan oluşan bir müzik kütüphanesi olarak kullanır. Soru S5.</p></li>
+    <li><h4>Suno AI <span class="hap hap--uyari">Senin işlemin gerekli</span></h4><p>Suno'nun resmî bir bağlayıcısı var; sayfasını (suno.com/mcp) 7 Aralık 2026'da okudum. Adresi <code>https://api.suno.com/mcp</code>. API anahtarı istemez: Suno hesabınla oturum açıp onay verirsin, üretilen her şarkı Suno planındaki kredilerden düşer. Bağlayıcıyı Claude'a yalnızca sen ekleyebilirsin (Customize, Connectors, Add custom connector). Eklersen kütüphaneye parça üretimini sohbetten yaparız; her üretimden önce onayını isterim. n8n'in bu bağlayıcıya ulaşıp ulaşamadığı sınanmadı. Plan buna bağlı değildir: müzik kolu, senin onayladığın parçalardan oluşan kütüphaneden seçer. Soru S5.</p></li>
     <li><h4>Notion <span class="hap hap--iyi">Bağlı</span></h4><p>Üç veritabanı Faz 1'de kurulur: Videolar, Müzik Kütüphanesi, Referanslar. n8n için Notion bağlantısını sen yetkilendirirsin.</p></li>
     <li><h4>CapCut <span class="hap hap--kritik">API yok</span></h4><p>Masaüstü sürüm 9.9.7 kurulu. Taslak dosyasını dışarıdan üretmek kullanım koşullarına aykırı; bu yüzden CapCut elle çalışılan son rötuş masasıdır.</p></li>
     <li><h4>VS Code, git <span class="hap hap--iyi">Kurulu</span></h4><p>git 2.56 kullanımda; proje git geçmişi ve proje dışındaki ayrı yedeklerle korunuyor. Panelin ayar dosyasını VS Code'da açıp düzenlersin.</p></li>
@@ -1271,7 +1276,7 @@ pre code{background:none;padding:0;font:inherit;overflow-wrap:normal}
     <table>
       <thead><tr><th>Program</th><th>winget kimliği</th><th>Kaynak</th><th class="sayi">Boyut</th><th>Ne için</th></tr></thead>
       <tbody>
-        <tr><td><b>Node.js LTS</b> 26.14.0</td><td><code>OpenJS.NodeJS.LTS</code></td><td>nodejs.org</td><td class="sayi">34,8 MB</td><td>taste-skill, kodla üretilen görseller, yerel araçlar</td></tr>
+        <tr><td><b>Node.js LTS</b> 26.14.0</td><td><code>OpenJS.NodeJS.LTS</code></td><td>nodejs.org</td><td class="sayi">34,8 MB</td><td>Kodla üretilen görseller (D1)</td></tr>
         <tr><td><b>GitHub CLI</b> 2.106.1</td><td><code>GitHub.cli</code></td><td>github.com/cli/cli</td><td class="sayi">14,9 MB</td><td>Depo açma ve oturum</td></tr>
         <tr><td><b>FFmpeg Essentials</b> 9.0.2</td><td><code>Gyan.FFmpeg.Essentials</code></td><td>github.com/GyanD/codexffmpeg</td><td class="sayi">109,5 MB</td><td>Referans video analizi, kodla üretilen görseller, video ölçümü</td></tr>
         <tr><td><b>Python</b> 3.12.10</td><td><code>Python.Python.3.12</code></td><td>python.org</td><td class="sayi">25,7 MB</td><td>claude-video ile referans video analizi</td></tr>
@@ -1281,22 +1286,53 @@ pre code{background:none;padding:0;font:inherit;overflow-wrap:normal}
       </tbody>
     </table>
   </div>
-  <p class="metin kucuk" style="margin-top:10px">Toplam 263,3 MB. Önerim ilk altısına izin vermen, uv'yi Blender kararına bırakman. Boyutlar indirme boyutudur; diskte kapladıkları yer daha büyüktür. Bu programların kurulumdan sonra indirdiği ek paketler için ayrıca izin isterim.</p>
+  <p class="metin kucuk" style="margin-top:10px">Toplam 263,3 MB. Önerim ilk altısına izin vermen, uv'yi Blender kararına bırakman. Node.js yalnızca kodla üretilen görseller için gerekir; D1'e hayır dersen kurulmaz. Python, yt-dlp ve Deno yalnızca claude-video için gerekir. Boyutlar indirme boyutudur; diskte kapladıkları yer daha büyüktür. Bu programların kurulumdan sonra indirdiği ek paketler için ayrıca izin isterim.</p>
   <div class="not">
     <p><b>Referans video analizi.</b> yt-dlp ile indirilen video yalnızca analiz için kullanılır, saklanmaz ve paylaşılmaz; çıkarılan şey yapıdır, içerik değil. Instagram ve TikTok bağlantılarında indirme her zaman çalışmayabilir; çalışmadığında videoyu ekran kaydıyla ya da dosya olarak sen verirsin.</p>
   </div>
 </section>
 <section id="skiller">
   <h2><span class="no-b">11</span>Skill ve depo planı</h2>
-  <p class="metin">Burada iki konu var: baştan istediğin üç skill ve sonradan gönderdiğin on GitHub deposu. Depoların hepsi 7 Aralık 2026'da salt okunur incelendi. Hiçbiri bilgisayarına indirilmedi, kurulmadı ya da çalıştırılmadı. İnceleme dosya ağacını, kurulum betiklerini, manifestleri ve skill metinlerini kapsadı; alınması önerilen depolar ikinci bir gözden geçirmeden geçti.</p>
+  <p class="metin">Burada üç konu var: baştan istediğin üç skill, katalogda bulduğum diğer adaylar ve sonradan gönderdiğin on GitHub deposu. On depo 7 Aralık 2026'da GitHub üzerinden salt okunur incelendi; hiçbiri bilgisayarına indirilmedi, kurulmadı ya da çalıştırılmadı. İnceleme dosya ağacını, kurulum betiklerini, manifestleri ve skill metinlerini kapsadı; alınması önerilen depolar ikinci bir gözden geçirmeden geçti.</p>
 
   <h3>İstediğin üç skill</h3>
+  <p class="metin">Üçünün deposu pazaryeri kaydı olarak bilgisayarında zaten duruyor; hiçbiri etkin değil. Bu yerel kopyaları 7 Aralık 2026'da salt okunur inceledim: hiçbir dosya çalıştırılmadı, hiçbir şey indirilmedi. Her rapor ikinci bir gözle yeniden sınandı; kararı belirleyen satırları dosyalardan kendim de okudum. Bu tam bir kod denetimi değildir; okunmayan kısımlar <code>docs/araclar.md</code> dosyasında yazılı.</p>
   <ul class="araclar">
-    <li><h4>caveman</h4><p>Yanıtları kısaltan bir yazım tarzıdır; skill aramaz ve kurmaz. Projede ne işe yarayacağına sen karar ver. Önerim yalnızca ajanların ara çıktılarını kısa tutmak için kullanmak. Soru S8.</p></li>
-    <li><h4>taste-skill</h4><p>Arayüz kalitesi için kurallar verir ve Node.js ister. Pazarlama sitelerine göre yazılmış; panelde boşluk, tipografi ve hareket ilkelerinden yararlanırım. Node kurulunca Faz 2'den önce eklenir.</p></li>
-    <li><h4>claude-video</h4><p>Videoyu karelere ve konuşma dökümüne ayırıp analiz eder. Python, FFmpeg, yt-dlp ve Deno ister. YouTube'da çalışır; Instagram ve TikTok'ta sınanmadı. Kurulumlara izin verirsen Faz 1'de eklenir.</p></li>
+    <li><h4>caveman <span class="hap hap--kritik">Eklentiyi açma</span></h4>
+      <div>
+        <p>Yanıtları kısaltan bir yazım tarzıdır; skill aramaz ve kurmaz. Deposu, aynı adı taşıyan ücretli bir bulut ürününün parçalarını da barındırır. Eklenti olarak açılırsa 22 skill, 3 alt ajan ve 4 kanca gelir. Kancalar Node.js ister: bugün Node olmadığı için çalışmazlar, Node kurulduğu gün kendiliğinden devreye girerler. O zaman her oturuma ve her alt ajana kısa yazım kuralını eklerler, kip açıkken her isteminde hatırlatma basarlar, kullanıcı klasörüne kayıt yazarlar ve Claude'dan sana ayar dosyanı değiştirmeyi önermesini isterler. Kancalarda ağ çağrısı bulunmadı. Birlikte gelen skillerden biri, kurulum istemi verildiğinde ücretli bir isteği sormadan göndermeyi söyler.</p>
+        <p>Skill'in kendi belgesi, kazancın düz bir "kısa yaz" talimatına göre ortancada yüzde 3 olduğunu ve bunun ölçüm gürültüsü içinde kaldığını yazar. <b>Önerim:</b> eklentiyi açma. İstersen yalnızca yazım tarzı dosyasını ve lisansı projeye kopyalarım; yalnızca sen <code>/caveman</code> yazdığında çalışacak biçimde düzenlerim. Kazancı küçük olduğu için hiç almamak da makul.</p>
+        <p class="kucuk">Sürüm 5.1.0 · Apache-2.0 · 27,8 MB, 1.948 dosya · <code>juliusbrussee/caveman</code></p>
+      </div></li>
+    <li><h4>taste-skill <span class="hap hap--kritik">Eklentiyi açma</span></h4>
+      <div>
+        <p>Pazarlama sitesi kuran tek bir skill'dir; piksel panel için yazılmamıştır. Node.js 22 ve Chrome ister. Skill'in kendi tanımında bir Stop kancası var: Claude yanıtını bitirirken denetim betiğini çalıştırır ve sayfa denetimden geçmezse yanıtın bitmesini engelleyebilir. Betikleri fotoğraf ve ikon indirmek için Wikimedia, picsum ve jsDelivr adreslerine bağlanır, ürettiği sayfalara Google Fonts ekler. Kullanım verisi gönderimi, hesap ya da ücret yönlendirmesi bulunmadı. 1 MB'lık denetim betiği baştan sona okunamadı, desen taramasından geçti.</p>
+        <p><b>Önerim:</b> eklentiyi açma, betiklerini çalıştırma. Dört tasarım notunu, iki veri dosyasını ve lisansı salt okunur başvuru olarak <code>docs/tasarim-notlari/</code> altına kopyalarım; skill olarak yüklenmezler. Kopyalamadan önce dört notu baştan sona okurum. Pazarlama sitesi kuralları panel için bağlayıcı sayılmaz.</p>
+        <p class="kucuk">Sürüm 2.5.1 · MIT · 36,6 MB, 1.665 dosya · <code>leonxlnx/taste-skill</code></p>
+      </div></li>
+    <li><h4>claude-video <span class="hap hap--kritik">Eklentiyi açma</span></h4>
+      <div>
+        <p><code>/watch</code> komutuyla bir videoyu karelere ve konuşma dökümüne ayırır. Python 3.10 ya da üstünü, FFmpeg'i ve yt-dlp'yi ister; YouTube için Deno önerir. İki motoru var: yerel motor videoyu bilgisayarında işler, Gemini motoru videoyu Google'a gönderir. Eklenti olarak açılırsa tek kancası her oturum başında kurulum durumunu yoklar; ağa çıkmaz ve bir şey yazmaz. Betiklerde kullanım verisi gönderimi ya da gizli indirme bulunmadı; dört betiğin gövdesi baştan sona okunmadı, desen taramasından geçti.</p>
+        <p>Sorun skill'in metninde: Claude'u kurulum komutlarına, internetten betik indirip çalıştıran yaklaşık 1,5 GB'lık yerel konuşma tanıma kurulumuna ve API anahtarını sohbete yapıştırmaya yönlendiriyor; ilk önerdiği seçenek de Gemini motoru. Çalışma klasöründe Gemini anahtarı taşıyan bir <code>.env</code> dosyası bulursa sormadan Gemini motoruna geçer. Bunlar proje kurallarımızın 5. ve 6. maddesiyle çelişir. <b>Önerim:</b> eklentiyi açma. <code>skills/watch</code> klasörünü proje skill'i olarak kopyalarım ve metni kurallarımıza göre budarım: yerel motor sabit, API anahtarı ve tarayıcı çerezi yok, kurulum yönlendirmeleri çıkarılmış. YouTube'da çalışır; Instagram ve TikTok'ta sınanmadı. Altyazısı olmayan videolar için soru S8.</p>
+        <p class="kucuk">Eklenti adı <code>watch</code>, sürüm 0.3.2 · MIT · 448 KB, 51 dosya · <code>bradautomates/claude-video</code></p>
+      </div></li>
   </ul>
-  <p class="metin kucuk" style="margin-top:10px">Üçünün pazaryeri kaydı hesabında duruyor, hiçbiri henüz kurulu değil.</p>
+
+  <h3>Bulduğum diğer adaylar</h3>
+  <p class="metin">caveman skill aramadığı için aramayı Claude'un eklenti kataloğunda kendim yaptım. Aşağıdakiler yalnızca katalog açıklamalarına göre listelendi; hiçbiri incelenmedi, kurulmadı ya da etkinleştirilmedi. Bir aday işe yarayacaksa ilgili fazdan önce yukarıdaki incelemeden geçer ve kurulumu için adı, kaynağı ve boyutuyla iznini isterim.</p>
+  <div class="tablo-kaydir">
+    <table>
+      <thead><tr><th>Aday</th><th>Katalog açıklamasına göre</th><th>Ne zaman bakılır</th></tr></thead>
+      <tbody>
+        <tr><td><b>Social Media Skills</b></td><td>Kısa video senaryosu, kanca yazımı ve platform ölçüleri gibi konularda 100'den fazla metin skill'i. Topluluk eklentisi.</td><td>Faz 3'ten önce, Senarist ve Yayıncı talimatları yazılırken</td></tr>
+        <tr><td><b>YouTube Transcriber, TubeAlfred YouTube, watch-video</b></td><td>YouTube altyazısını ve kanal verisini okuyan üç ayrı topluluk eklentisi.</td><td>Faz 3'ten önce, claude-video yetmezse</td></tr>
+        <tr><td><b>Notion</b></td><td>Notion'ın kendi eklentisi; veritabanı tasarımı yardımcıları. Notion bağlayıcısı zaten bağlı.</td><td>Faz 1'de, gerekirse</td></tr>
+        <tr><td><b>VideoDB</b></td><td>Bulutta kurgu. Ücretli kredi ister.</td><td>S4'te B seçeneğini seçersen</td></tr>
+        <tr><td><b>Posty, Social media studio</b></td><td>Paylaşım zamanlama araçları. Topluluk eklentileri.</td><td>S6'da üçüncü basamağı seçersen</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="metin kucuk" style="margin-top:10px">Kurulum gerektirmeden yararlandıklarım: n8n bağlayıcısının iş akışı rehberleri ile Higgsfield ve ElevenLabs bağlayıcılarının model rehberleri bu oturumda zaten açık; bu plan onlar okunarak yazıldı.</p>
 
   <h3>On depo: karar önerim</h3>
   <p class="metin">Depoların işe yarayan kısmı tek bir fikirde toplanıyor: <b>kodla üretilen görseller</b>. Başlık kartı, hareketli yazı, şema ya da altyazı bindirmesi gibi çekimler three.js ve HTML ile yazılır, bilgisayarındaki Chrome ve FFmpeg ile videoya çevrilir. Bu yol kredi harcamaz ve Türkçe yazıyı hatasız basar. Karşılığında bilgisayarında çalışır; n8n onu kendiliğinden başlatamaz.</p>
@@ -1325,21 +1361,22 @@ pre code{background:none;padding:0;font:inherit;overflow-wrap:normal}
     <li><b>threejs-devtools-mcp.</b> Açtığı bağlantı noktası yerel ağdaki her cihaza açıktır ve kimlik doğrulaması yoktur. Sayfada istenen kodu çalıştıran bir aracı var.</li>
     <li><b>threejs-game-skills.</b> Kurulum betiği kullanıcı klasörüne yazar ve klasör siler. Bir yardımcı betik kabuk profilini çalıştırır. Ücretli üç servis için yeni anahtar ister.</li>
     <li><b>cinematic3d ve motion-director.</b> Lisans dosyaları yok; dosyalarını GitHub'a gönderilecek bir depoya kopyalamak izinsiz dağıtım olur. İlki ayrıca 374 npm paketi (yaklaşık 150 MB) ve ayrı bir tarayıcı indirir. İkincisi ücretli servislere yönlendirir ve harcama kurallarımızla çelişir.</li>
-    <li><b>Alınması önerilen üç depo.</b> Gizli talimat, veri gönderimi ya da kurulum betiği bulunmadı. <code>cinematic-3d-video</code> için iki koşul var: içindeki hazır three.js dosyası resmî paketle karşılaştırılacak ve çevirme betiği ilk çalıştırmadan önce baştan sona okunacak. İncelemede betiğin beşte biri tam okundu, kalanı desen taramasından geçti.</li>
+    <li><b>Alınması önerilen üç depo.</b> Okunan ve taranan kısımlarda gizli talimat, veri gönderimi ya da kurulum betiği bulunmadı. <code>cinematic-3d-video</code> için iki koşul var: içindeki hazır three.js dosyası resmî paketle karşılaştırılacak ve çevirme betiği ilk çalıştırmadan önce baştan sona okunacak. İncelemede betiğin beşte biri tam okundu, kalanı yalnızca desen taramasından geçti; bu yüzden betik tam okunmadan çalıştırılmaz.</li>
   </ul>
 
   <h3>Nasıl entegre edilir</h3>
   <ul class="liste">
-    <li><b>Projeye.</b> Seçilen dosyalar <code>.claude/skills/</code> altına kopyalanır; eklenti olarak kurulmaz, çünkü eklenti kendiliğinden güncellenir ve incelenmemiş sürüm çalıştırabilir. Kopyalanan sürümün commit kimliği ve lisans metni dosyaların yanında durur. Kopyadan hemen önce depo yeniden karşılaştırılır; yalnızca incelenen dosyalar alınır.</li>
+    <li><b>Projeye.</b> Seçilen dosyalar <code>.claude/skills/</code> altına kopyalanır; eklenti olarak kurulmaz, çünkü eklenti kendiliğinden güncellenir ve incelenmemiş sürüm çalıştırabilir. Kopyalanan sürümün commit kimliği ve lisans metni dosyaların yanında durur. Kopyadan hemen önce depo yeniden karşılaştırılır; yalnızca incelenen dosyalar alınır. taste-skill'in notları skill olarak yüklenmesin diye <code>docs/tasarim-notlari/</code> altında durur.</li>
     <li><b>Claude hesabına.</b> Hesap düzeyindeki skiller claude.ai'de Customize, Skills ekranından ZIP olarak yüklenir ve bunu yalnızca sen yapabilirsin. Faz 1'de iki metin skill'i için ZIP dosyalarını hazırlarım, sen yüklersin. Hesaba yüklenen skill bütün sohbetlerinde geçerli olur; bu yüzden betik çalıştıran skill'i yalnızca projede tutmanı öneririm.</li>
   </ul>
 
   <h3>Senden istenen izin</h3>
   <ul class="kararlar">
     <li><span class="karar-kod">D1</span><div class="karar-govde"><h4>Kodla üretilen görseller yolu</h4><p>Önerim küçük bir denemeyle evet. Faz 1'de dosyalar alınır, Faz 4'te tek bir başlık kartı denenir; işe yararsa ajan takımındaki boş koltuk Hareket Tasarımcısı olur.</p><span class="hap hap--uyari">Onayın gerekli</span></div></li>
-    <li><span class="karar-kod">D2</span><div class="karar-govde"><h4>Üç depodan seçili dosyaların indirilmesi</h4><p><code>cinematic-3d-video</code>: skill metni, başvuru notları, çevirme betiği ve başlangıç şablonu, yaklaşık 1,0 MB. <code>threejs-skills</code>: beş skill ve lisans, yaklaşık 122 KB. <code>webgl-animation-skills</code>: üç skill, başvuru notları ve lisans, yaklaşık 78 KB. Kaynak: her deponun GitHub sayfası.</p><span class="hap hap--uyari">Onayın gerekli</span></div></li>
+    <li><span class="karar-kod">D2</span><div class="karar-govde"><h4>Üç depodan seçili dosyaların indirilmesi</h4><p><code>cinematic-3d-video</code>: skill metni, başvuru notları, çevirme betiği ve başlangıç şablonu, yaklaşık 1,0 MB. <code>threejs-skills</code>: beş skill ve lisans, yaklaşık 122 KB. <code>webgl-animation-skills</code>: üç skill, başvuru notları ve lisans, yaklaşık 78 KB. Kaynak: her deponun GitHub sayfası. Dosya listesi <code>docs/araclar.md</code> dosyasında. İndirmeden hemen önce commit kimliğini ve kesin boyutu yeniden okurum; burada yazandan farklı çıkarsa indirmeden önce sana sorarım.</p><span class="hap hap--uyari">Onayın gerekli</span></div></li>
     <li><span class="karar-kod">D3</span><div class="karar-govde"><h4>Claude hesabı için ZIP</h4><p>İki metin skill'ini hesabına yükleyebilmen için ZIP olarak hazırlayayım mı? Yüklemeyi sen yaparsın.</p><span class="hap hap--uyari">Onayın gerekli</span></div></li>
     <li><span class="karar-kod">D4</span><div class="karar-govde"><h4>Sonraya bırakılanlar ve kurulmayanlar</h4><p>HyperFrames ve Blender bağlantısı şimdilik kurulmaz, beş depo hiç kurulmaz. Farklı düşünüyorsan hangisini istediğini yaz; koşullarını ve indireceklerini ayrıca önüne getiririm.</p><span class="hap hap--vurgu">Kabul ya da değiştir</span></div></li>
+    <li><span class="karar-kod">D5</span><div class="karar-govde"><h4>Üç skill'in alınma biçimi</h4><p>Önerim üçünü de eklenti olarak açmamak ve yalnızca şu dosyaları incelediğim sürümden projeye kopyalamak. caveman: 2 dosya, 15,7 KB; istersen hiç almayalım. taste-skill: 7 dosya, 133 KB. claude-video: 12 dosya, 139 KB. Kaynak: bilgisayarındaki pazaryeri klasörü (<code>.claude\plugins\marketplaces</code>); yeni indirme yapılmaz. Dosya listesi ve SHA-256 değerleri <code>docs/araclar.md</code> dosyasında. Eklentileri yine de açmak istersen bunu Claude ayarlarından yalnızca sen yapabilirsin; koşullarını önce önüne getiririm.</p><span class="hap hap--uyari">Onayın gerekli</span></div></li>
   </ul>
 </section>
 
@@ -1362,10 +1399,10 @@ pre code{background:none;padding:0;font:inherit;overflow-wrap:normal}
     <li><span class="karar-kod">S2</span><div class="karar-govde"><h4>n8n planın</h4><p>Starter mı, Pro mu? Çalıştırma kotası ve süre sınırı buna bağlı.</p><span class="hap hap--vurgu">Faz 3'ten önce</span></div></li>
     <li><span class="karar-kod">S3</span><div class="karar-govde"><h4>Claude API hesabı</h4><p>Anthropic Console hesabın var mı? Yoksa açmayı kabul ediyor musun? Harcama sınırını Console'da kendin koyarsın.</p><span class="hap hap--uyari">Faz 1'de</span></div></li>
     <li><span class="karar-kod">S4</span><div class="karar-govde"><h4>Kaba kurgu motoru</h4><p>A: Higgsfield'in ücretsiz birleştirmesi; kurulum istemez, yalnızca sert kesme yapar. B: bulut kurgu servisi; yeni ve ücretli bir hizmet. C: bilgisayarında FFmpeg ya da HyperFrames; kurulum ister ve n8n başlatamaz. Önerim A ile başlamak.</p><span class="hap hap--vurgu">Faz 5'ten önce</span></div></li>
-    <li><span class="karar-kod">S5</span><div class="karar-govde"><h4>Suno</h4><p>Hangi plandasın? Ticari kullanım için parçanın ücretli planda üretilmiş olması gerekiyor. Resmî bağlayıcıyı Claude'a eklemek ister misin?</p><span class="hap hap--vurgu">Faz 4'ten önce</span></div></li>
+    <li><span class="karar-kod">S5</span><div class="karar-govde"><h4>Suno</h4><p>Hangi plandasın? Ticari kullanım için parçanın ücretli planda üretilmiş olması gerekiyor. Suno'nun resmî bağlayıcısını Claude'a eklemek ister misin? Eklemeyi sen yaparsın; üretimler Suno kredinden düşer.</p><span class="hap hap--vurgu">Faz 4'ten önce</span></div></li>
     <li><span class="karar-kod">S6</span><div class="karar-govde"><h4>Yayın basamağı</h4><p>1: paketi ben hazırlarım, sen yüklersin. 2: YouTube'a n8n özel ve zamanlı yükler. 3: Instagram ve TikTok için aracı bir servis; yeni ve ücretli. Önerim 1 ile başlayıp 2'ye geçmek.</p><span class="hap hap--vurgu">Faz 6'dan önce</span></div></li>
     <li><span class="karar-kod">S7</span><div class="karar-govde"><h4>Sayfaların telefondan açılması</h4><p>GitHub'ın ücretsiz planında Pages yalnızca herkese açık depolarda çalışır. Önerim iki sayfa için ayrı, herkese açık küçük bir depo; gizli bilgi içermez. İstemezsen sayfalar yalnızca bilgisayarında açılır.</p><span class="hap hap--vurgu">Faz 2'den önce</span></div></li>
-    <li><span class="karar-kod">S8</span><div class="karar-govde"><h4>caveman</h4><p>Bu skill'i nerede kullanmak istiyorsun? Önerim yalnızca ajanların ara çıktılarında.</p><span class="hap hap--vurgu">Faz 1'de</span></div></li>
+    <li><span class="karar-kod">S8</span><div class="karar-govde"><h4>Altyazısız referans videolar</h4><p>claude-video'nun yerel motoru konuşma dökümünü videonun altyazısından alır. Altyazı yoksa üç yol var. A: yalnızca kareleri, başlığı ve açıklamayı analiz etmek. B: videoyu Google Gemini'ye izletmek; anahtarı sen alırsın ve video Google'a gider. C: konuşmayı bulutta yazıya dökmek; yeni bir API anahtarı ister. Önerim A ile başlamak; bir videoda döküm şart olursa o video için sana sorarım. Yaklaşık 1,5 GB indiren yerel konuşma tanımayı önermiyorum; Windows'ta denenmemiş.</p><span class="hap hap--vurgu">Faz 3'ten önce</span></div></li>
     <li><span class="karar-kod">S9</span><div class="karar-govde"><h4>Referans kanallar</h4><p>Senaryo tekniklerini çıkarmam için üç ile beş kanal ya da video adresi.</p><span class="hap hap--vurgu">Faz 3'ten önce</span></div></li>
     <li><span class="karar-kod">S10</span><div class="karar-govde"><h4>Onay kanalı</h4><p>E-posta yeterli mi, yoksa Telegram da ister misin?</p><span class="hap hap--vurgu">Faz 3'ten önce</span></div></li>
     <li><span class="karar-kod">S11</span><div class="karar-govde"><h4>Anlatım sesi</h4><p>ElevenLabs'te kullandığın bir ses var mı? Yoksa üç sesle kısa bir deneme yaparız; 200 kredinin altında tutar.</p><span class="hap hap--vurgu">Faz 4'ten önce</span></div></li>
@@ -1394,12 +1431,14 @@ pre code{background:none;padding:0;font:inherit;overflow-wrap:normal}
   </ol>
 
   <h3>Yanıt şablonu</h3>
-  <p class="metin">Aşağıdaki metni kopyalayıp değiştirerek yanıtlayabilirsin. Yalnızca "öneriyi kabul" yazman da yeterli; o durumda bu sayfadaki öneriler geçerli olur.</p>
+  <p class="metin">Aşağıdaki metni kopyalayıp değiştirerek yanıtlayabilirsin. Yalnızca "öneriyi kabul" yazarsan bunu P1–P4 için bu sayfadaki önerilerin onayı sayarım ve Faz 1'e başlarım; kurulacak ya da indirilecek bir şeyin sürümü ya da boyutu burada yazandan farklı çıkarsa yeniden sorarım. Kredi harcatan M1–M3 ve herkese açık depo sorusu S7 bu kısa yanıtın kapsamında değildir: onları açıkça yanıtlayana kadar kredi harcanmaz ve herkese açık depo açılmaz.</p>
   <pre><code>Faz 0: onay
 P3 kurulum: Node, GitHub CLI, FFmpeg, Python, yt-dlp, Deno
-P4 depolar: öneriyi kabul (D1 evet, D2 evet, D3 evet, D4 kabul)
+P4 depolar: D1 evet, D2 evet, D3 evet, D4 kabul
+P4 skiller: D5 öneriyi kabul · caveman: al / alma
 M1 kademe: Dengeli · M2 karşılaştırma: evet · M3 tavan: 150 / 1.000
 S3 Claude API hesabı: var / açacağım
+S7 herkese açık sayfa deposu: evet / hayır
 Diğer sorular: sonra yanıtlayacağım</code></pre>
 </section>
 

@@ -54,7 +54,12 @@ yeniden yüklenir: burada yazanlar sohbet geçmişinden daha güvenilirdir.
 - Kurulu: git, VS Code, winget, CapCut masaüstü, Blender, Chrome, Edge. **Kurulu değil:** Node/npm, Python, uv,
   GitHub CLI, ffmpeg, yt-dlp, Deno, Docker. Sürümler ve kurulum izinleri `docs/araclar.md` içinde.
 - Bu oturuma bağlı servisler: n8n, Higgsfield, ElevenLabs, Notion (+ Google Drive/Sheets/Docs, Canva).
-- Bağlayıcısı olmayanlar: Suno, CapCut, GitHub.
+- Bağlayıcısı olmayanlar: CapCut, GitHub. Suno'nun resmî MCP sunucusu var (`https://api.suno.com/mcp`,
+  7 Aralık 2026'da suno.com/mcp sayfasından okundu) ama bu oturuma bağlı değil; özel bağlayıcı olarak eklemek
+  ve Suno hesabıyla oturum açmak kullanıcının kendi işlemidir (plan sorusu S5).
+- Üç skill deposu (caveman, taste-skill, claude-video) `%USERPROFILE%\.claude\plugins\marketplaces` altında
+  yerel kopya olarak duruyor; hiçbiri eklenti olarak etkin değil. İnceleme sonucu ve alınacak dosyalar
+  `docs/araclar.md` içinde, karar D5 ile kullanıcıda.
 - n8n örneği boş başladı; kimlik bilgisi olarak yalnızca Gmail ve Google Sheets tanımlı, LLM kimliği yok.
 
 ## Durum
