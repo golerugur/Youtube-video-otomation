@@ -333,9 +333,35 @@ const k1Reddedildi = node({
   }
 });
 
+// K1 yanıtından sonra Direktör'ün panel satırı güncellenir (İ-029); yoksa "onay_bekliyor" kalır.
+const direktorDurumu = (ad, metin) => node({
+  type: 'n8n-nodes-base.dataTable',
+  version: 1.1,
+  config: {
+    name: ad,
+    parameters: {
+      resource: 'row', operation: 'upsert',
+      dataTableId: { __rl: true, mode: 'id', value: '75M2smY6z53YPM3z', cachedResultName: 'agent_state' },
+      matchType: 'allConditions',
+      filters: { conditions: [{ keyName: 'anahtar', condition: 'eq', keyValue: expr("{{ $('Koşuyu al').first().json.kosu_no + ':DIR' }}") }] },
+      columns: {
+        mappingMode: 'defineBelow',
+        value: { anahtar: expr("{{ $('Koşuyu al').first().json.kosu_no + ':DIR' }}"), durum: 'tamam', is_metni: metin },
+        schema: [
+          { id: 'anahtar', displayName: 'anahtar', required: false, defaultMatch: false, display: true, type: 'string', canBeUsedToMatch: true },
+          { id: 'durum', displayName: 'durum', required: false, defaultMatch: false, display: true, type: 'string', canBeUsedToMatch: true },
+          { id: 'is_metni', displayName: 'is_metni', required: false, defaultMatch: false, display: true, type: 'string', canBeUsedToMatch: true },
+        ]
+      }
+    }
+  }
+});
+const direktorVerdi = direktorDurumu('Direktör K1 verdi', 'K1 onaylandı');
+const direktorGeriGonderdi = direktorDurumu('Direktör K1 geri gönderdi', 'K1 geri gönderildi, koşu durdu');
+
 export default workflow('wf-10-orkestrator', 'WF-10 · Orkestratör')
   .add(basla).to(baslangicOlayi).to(adim01).to(adim02).to(adim03)
   .to(k1Bekliyor).to(direktorBekliyor).to(ciktilar).to(epostaKur).to(k1Onayi)
   .to(onayMi
-    .onTrue(k1Verildi.to(adim04.to(faz4Bekliyor)))
-    .onFalse(k1Reddedildi));
+    .onTrue(k1Verildi.to(direktorVerdi.to(adim04.to(faz4Bekliyor))))
+    .onFalse(k1Reddedildi.to(direktorGeriGonderdi)));

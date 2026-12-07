@@ -415,3 +415,17 @@ Bağlayıcı noktalar
 Uygulama notu: durum akışı K1 "verildi", aşama 04 ve Görsel Yönetmen "tamam" gösterdi; orkestratör çalıştırması
 başarıyla bitti (onaydan 04 adımının sonuna yaklaşık 3 saniye). Açık: Direktör satırı onaydan sonra da
 "onay_bekliyor" kaldı.
+
+## İ-029 · 7 Aralık 2026 · Direktör durumunu düzeltme
+
+K1 sınama raporunun altındaki yanıt düğmesinden gönderildi. Soru: "Direktör satırının onaydan sonra "onay
+bekliyor" kalmasını şimdi düzelteyim mi?"
+
+> Evet, düzelt
+
+Bağlayıcı noktalar
+
+1. K1 yanıtından sonra Direktör'ün panel durumu güncellenir.
+
+Uygulama notu: WF-10'a "Direktör K1 verdi" ve "Direktör K1 geri gönderdi" düğümleri eklendi ve yayınlandı.
+Gerçek koşuyla sınanmadı; koşu #3'ün Direktör satırı eski hâliyle kaldı.

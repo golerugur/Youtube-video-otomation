@@ -49,7 +49,7 @@ durum, ozet, icerik) yazılır.
 - Claude düğümü hata verince ajan durumu artık "hata" olur ve özet panele yazılır (düzeltme yayınlandı; gerçek koşuyla sınanmadı).
 - Alt akış hatası hem alt akış hem orkestratör için ayrı e-posta üretiyor (hata başına iki e-posta).
 - Koşu #3 (hazır çıktılarla, İ-027, İ-028): 01–03, K1 e-postası, onay dalı ve 04 adımı çalıştı; koşu "üretim hattı kurulmadı" emriyle 04 aşamasında duruyor. Ret dalı ve çift kayıt sınaması henüz denenmedi.
-- Direktör satırı K1 onayından sonra da "onay_bekliyor" kalıyor; "K1 verildi" adımı Direktör durumunu güncellemiyor.
+- Direktör satırı K1 yanıtından sonra güncelleniyor (İ-029: "Direktör K1 verdi" ve "Direktör K1 geri gönderdi" düğümleri yayınlandı; gerçek koşuyla sınanmadı). Koşu #3'ün Direktör satırı eski hâliyle "onay_bekliyor" kaldı.
 - n8n içindeki Claude çağrısı hâlâ sınanmadı; hazır çıktı dalı bunun yerine geçmez.
 - Çalıştırma süresi (5 dakika sınırı) ve Claude API maliyeti ölçülmedi.
 - Tablolarda sınamadan kalan kayıtlar: koşu #1 "Hat sınaması", koşu #2 "Fenerdeki robot (deneme)", koşu #3 "Son Işık (deneme)" ve
