@@ -732,3 +732,18 @@ Bağlayıcı noktalar
 Uygulama notu: Higgsfield'daki diğer görsel modelleri incelendi. Ücretsiz tahmin (9:16, 1k, üç referans fotoğrafla):
 `nano_banana_2_1` 1,5 kredi, `gpt_image_2_6` orta kalite 1 kredi. Üretim yapılmadı; model onayı kullanıcıya soruldu
 (kural 3). Biblo taslağı `web/karakter/` altında duruyor, silinmedi.
+
+## İ-051 · 8 Aralık 2026 · nano_banana_2_1 denemesi onayı
+
+İ-050 raporunun altındaki yanıt düğmesinden gönderildi. Soru: "Karakteri fotoğraflarınızla nano_banana_2_1
+üzerinde deneyeyim mi? (1 kare, 1,5 kredi)"
+
+> Evet, dene
+
+Bağlayıcı noktalar
+
+1. Araba karakteri üç referans fotoğrafla `nano_banana_2_1` üzerinde bir kare olarak denenir (1,5 kredi).
+
+Uygulama notu: kare üretildi (`nano_banana_2_1`, 9:16, 1k, 768×1376; iş kimliği
+`5139880a-1957-4e40-ae88-07d301aa4945`). 1,5 kredi harcandı; bakiye 699,85 → 698,35. Telif reddi gelmedi. Araba
+fotoğraftaki hâliyle tanınıyor: farlar göz, plaka boş. Dosya Higgsfield hesabında; indirilmedi.
