@@ -40,8 +40,10 @@ yeniden yüklenir: burada yazanlar sohbet geçmişinden daha güvenilirdir.
 | `ajanlar/takim.json` | Ajan takımı (kimlik, rol, sorumluluk, araç, girdi/çıktı, durum anahtarları) |
 | `ajanlar/promptlar/*.md` | Her ajanın sistem talimatı (n8n LLM adımlarında ve Claude Code alt ajanlarında kullanılır) |
 | `.claude/agents/*.md` | Claude Code alt ajan tanımları (`ajanlar/` kaynağından türetilir) |
-| `web/ikinci-beyin/` | "İkinci beyin": otomasyonun tüm süreçlerini anlatan, mobil uyumlu sayfa |
-| `web/ajan-paneli/` | Pixel görünümlü canlı ajan paneli (n8n durum akışını okur) |
+| `web/ikinci-beyin/` | "İkinci beyin": sekiz bölüm, mobil uyumlu. Elle yazılan içerik `notlar.js` içinde; ajanlar ve kararlar `web/ortak/` üzerinden gelir |
+| `web/ajan-paneli/` | Pixel görünümlü ajan paneli. Kullanıcı ayarları `ayarlar.js`, demo senaryosu `veri/demo.js`; canlı veri Faz 3'te bağlanır |
+| `web/ortak/` | Sayfaların ortak verisi: `takim.js` ve `kararlar.js` türetilir (elle düzenlenmez), `hat.js` 10 aşama ve 3 kapıdır |
+| `betikler/web-verisi-turet.ps1` | `ajanlar/takim.json` + talimatlar + `docs/kararlar.md` → `web/ortak/`. Takım ya da karar değişince çalıştırılır |
 | `n8n/` | n8n workflow kaynak kodları ve kurulum notları |
 | `referanslar/` | İzlenen YouTube / Instagram / TikTok videolarının analiz notları |
 | `betikler/yedekle.ps1` | Anlık yedek betiği (ayarları dosyanın başında) |
@@ -77,9 +79,11 @@ Fazların kapsamı, teslimatı ve çıkış koşulu `docs/plan/index.html` için
 - Faz 0 — Plan ve onay: **kapandı**. Kullanıcı 7 Aralık 2026'da onayladı (İ-008; KR-009…KR-012).
   Onay kapsamı: P1, P2, P3 (altı program), P4 (D1–D5, caveman dahil), S3. Kapsam dışı ve hâlâ bekleyen:
   M1–M3 (Higgsfield modeli ve tavan), S7 (herkese açık sayfa deposu), diğer S soruları.
-- **Faz 1 — Temel ve bağlantılar:** sürüyor. GitHub deposu, araç bağlantıları ve kimlik bilgileri, izinli
-  kurulumlar, skiller, ajan takımı dosyaları, Notion veritabanları. İlerleme `docs/araclar.md` içindedir.
-- Faz 2 — Web sayfaları: ajan paneli (demo veriyle) ve ikinci beyin.
+- Faz 1 — Temel ve bağlantılar: **kapandı**. Kullanıcı 7 Aralık 2026'da kapattı (İ-018; KR-014). Bağlantı sınamaları
+  MCP üzerinden yapıldı. **Faz 3'e devreden iş:** n8n Credentials kayıtları (Anthropic, ElevenLabs, Notion,
+  Google Drive, GitHub) Faz 3'ün ilk adımıdır; kullanıcı girer. GitHub deposu herkese açıktır (KR-013).
+- **Faz 2 — Web sayfaları:** sürüyor. Ajan paneli (demo kipi) ve ikinci beyin yazıldı; kullanıcının görünüm
+  onayı ve S7 (sayfaların telefondan nasıl açılacağı) bekleniyor.
 - Faz 3 — n8n çekirdek hattı: durum tabloları, durum akışı, orkestratör, fikirden senaryoya ve K1 onayı.
   Kredi harcanmaz.
 - Faz 4 — Üretim hattı: ses, müzik, görsel; onaylı Higgsfield modeli; K2 onayı.

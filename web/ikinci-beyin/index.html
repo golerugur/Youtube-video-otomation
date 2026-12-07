@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex">
+<title>İkinci Beyin · Video Otomasyon</title>
+<script>
+/* Tema, sayfa çizilmeden önce uygulanır (ilk açılışta renk sıçraması olmasın). */
+try { var t = localStorage.getItem("vo.beyin.tema"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+<link rel="stylesheet" href="beyin.css">
+</head>
+<body>
+<!--
+  İKİNCİ BEYİN
+  Dosyalar:
+    notlar.js            Elle yazılan notlar: süreç anlatımı, araçlar, teknikler, sorun giderme, sözlük.
+    ../ortak/takim.js    Ajan takımı (ajanlar/takim.json dosyasından türetilir; elle düzenlenmez).
+    ../ortak/kararlar.js Kararlar (docs/kararlar.md dosyasından türetilir; elle düzenlenmez).
+    ../ortak/hat.js      10 aşama ve 3 onay kapısı.
+    beyin.css  Görünüm.   beyin.js  Gezinme, arama, çizim.
+  Derleme adımı yoktur: bu dosyaya çift tıklaman yeterli.
+-->
+<a class="atla" href="#icerik">İçeriğe geç</a>
+
+<header class="ust">
+  <button type="button" class="ikon" id="menu-ac" aria-label="Menüyü aç" aria-controls="yan" aria-expanded="false">☰</button>
+  <a class="ust-ad" href="#harita">İkinci Beyin</a>
+  <a class="ikon" href="#ara" aria-label="Ara">⌕</a>
+</header>
+
+<div class="kabuk">
+  <nav class="yan" id="yan" aria-label="Gezinme">
+    <div class="yan-ust">
+      <a class="marka" href="#harita">İKİNCİ BEYİN</a>
+      <button type="button" class="ikon" id="menu-kapat" aria-label="Menüyü kapat">✕</button>
+    </div>
+    <label class="gizli" for="ara-kutu">Notlarda ara</label>
+    <input type="search" id="ara-kutu" placeholder="Ara…  ( / )" autocomplete="off" spellcheck="false">
+    <ul class="gezinme" id="gezinme"></ul>
+    <div class="yan-alt">
+      <div class="tema" role="group" aria-label="Görünüm">
+        <button type="button" data-tema="sistem" aria-pressed="true">Sistem</button>
+        <button type="button" data-tema="light" aria-pressed="false">Açık</button>
+        <button type="button" data-tema="dark" aria-pressed="false">Koyu</button>
+      </div>
+      <a class="panel-bag" href="../ajan-paneli/index.html">Ajan paneline geç →</a>
+      <p class="kucuk" id="guncelleme"></p>
+    </div>
+  </nav>
+
+  <main class="icerik" id="icerik" tabindex="-1"></main>
+</div>
+
+<nav class="alt-sekme" aria-label="Bölümler">
+  <a href="#harita" data-b="harita">Harita</a>
+  <a href="#bolum-surec" data-b="surec">Süreç</a>
+  <a href="#bolum-ajan" data-b="ajan">Ajan</a>
+  <a href="#bolum-arac" data-b="arac">Araç</a>
+  <a href="#ara" data-b="ara">Ara</a>
+</nav>
+
+<noscript><p style="padding:16px">Bu sayfa JavaScript ile çalışır.</p></noscript>
+
+<script src="../ortak/takim.js"></script>
+<script src="../ortak/hat.js"></script>
+<script src="../ortak/kararlar.js"></script>
+<script src="notlar.js"></script>
+<script src="beyin.js"></script>
+</body>
+</html>
