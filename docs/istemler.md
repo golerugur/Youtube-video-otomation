@@ -165,3 +165,26 @@ Bağlayıcı noktalar
 
 Uygulama notu: aynı turda `gh auth status` çalıştırıldı ve "You are not logged into any GitHub hosts" yanıtı
 alındı; uzak depo tanımlı değildi. Oturum bu makinedeki GitHub CLI'da görünmediği için depo açılamadı.
+
+## İ-010 · 7 Aralık 2026 · GitHub depo adresi
+
+İ-009'un ardından, CLI oturumu görünmediği bildirildikten sonra gönderildi. İleti yalnızca adresten oluşuyordu.
+
+> https://github.com/golerugur/Youtube-video-otomation.git
+
+Bağlayıcı noktalar
+
+1. Kullanıcı depoyu kendisi açmıştır; adres budur.
+2. Claude'un çıkarımı: yerel depo bu adrese bağlanır ve ilk gönderim buraya yapılır (İ-009'un devamı).
+
+## İ-011 · 7 Aralık 2026 · "açık"
+
+İ-010 işlenirken, tur ortasında gönderildi.
+
+> açık
+
+Bağlayıcı noktalar
+
+1. Claude'un çıkarımı: iki anlama gelebilir; "oturum açık" ya da "depo herkese açık". Aynı turda yapılan
+   denetimde depo anonim erişime açık (herkese açık) ve boş çıktı. Plan özel depo öngördüğü ve S7 onaylanmadığı
+   için gönderimden önce kullanıcıya soruldu.
