@@ -84,8 +84,13 @@ Fazların kapsamı, teslimatı ve çıkış koşulu `docs/plan/index.html` için
   Google Drive, GitHub) Faz 3'ün ilk adımıdır; kullanıcı girer. GitHub deposu herkese açıktır (KR-013).
 - Faz 2 — Web sayfaları: **kapandı**. Kullanıcı 7 Aralık 2026'da kapattı (İ-023; KR-017). Sayfalar GitHub Pages'te:
   `https://golerugur.github.io/Youtube-video-otomation/` (`main` kökü; depodaki her dosya bu adresten de okunur).
-- **Faz 3 — n8n çekirdek hattı:** sürüyor. Tablolar, WF-00, WF-10, WF-20…23 (tek ajan adımı), WF-80, WF-90 ve K1 kuruldu (`n8n/README.md`). Koşu #3, bu oturumda üretilen hazır çıktılarla 01–03, K1 e-posta onayı ve 04 adımını geçti (İ-027, İ-028); ret dalı koşu #5 ile sınandı (İ-033); sınama kayıtları silindi, tablolar boş (İ-041); n8n içindeki Claude çağrısı sınanmadı. **Engel:** n8n'deki Anthropic kimliği reddediliyor; gerçek koşu sınaması ertelendi (İ-026). Notion ve Drive kimlikleri yok; çıktılar geçici olarak `outputs` tablosunda (KR-021). Kapsam: durum tabloları, durum akışı, orkestratör, fikirden senaryoya ve K1 onayı.
-  Kredi harcanmaz.
+- Faz 3 — n8n çekirdek hattı: **kapandı**, bir sapmayla. Kullanıcı 8 Aralık 2026'da kapattı (İ-043; KR-022).
+  Kurulu: tablolar, WF-00, WF-10, WF-20…23 (tek ajan adımı), WF-80, WF-90, K1 (`n8n/README.md`). Hazır çıktılarla
+  sınandı: form, 01–03, K1 onay ve ret, 04, panel, hata yakalayıcı, çift kayıt. **Sınanmadı:** n8n içindeki
+  Claude çağrısı (Anthropic kimliği reddediliyor; kullanıcı n8n alt sürümünde yalnızca MCP olduğunu bildirdi),
+  süre ve maliyet. **Faz 4'e devreden:** ajan çıktıları şimdilik Claude Code alt ajanlarıyla üretilip `outputs`
+  tablosuna yazılır; Notion ve Drive kimlikleri yok (KR-021). Tablolar boş; örnek çıktı
+  `referanslar/son-isik-kosu-3.md`. Faz 4'e geçiş onayı verilmedi.
 - Faz 4 — Üretim hattı: ses, müzik, görsel; onaylı Higgsfield modeli; K2 onayı.
 - Faz 5 — Kurgu, son rötuş, kalite kontrol: CapCut teslim paketi; K3 onayı.
 - Faz 6 — Yayın ve öğrenme: yayın paketi, analiz, arşiv.

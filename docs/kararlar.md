@@ -29,6 +29,7 @@ değişen karar yeni satırla yazılır ve eskisine atıf yapar. Kodlar `KR-` il
 | KR-019 | 7 Aralık 2026 | S1: konu alanı animasyon kısa hikâye; dil Türkçe; biçim hem YouTube uzun video hem ondan kesilen dikey kısalar. Hat önce kısa videoyla sınanır. Görsel yön Faz 4 öncesinde ayrıca sorulur. | Deneme koşusunun brifi buna göre yazılır | Kullanıcı, soru formuyla |
 | KR-020 | 7 Aralık 2026 | S10: K1, K2, K3 onay istekleri e-postayla gelir (n8n'deki Gmail kimliği); Telegram kurulmaz. | Yeni kimlik gerektirmez | Kullanıcı, soru formuyla |
 | KR-021 | 7 Aralık 2026 | Faz 3 Notion kimliği beklenmeden ilerler: çıktılar geçici olarak n8n `outputs` tablosuna yazılır. 01–04 aşamaları tek "ajan adımı" akışıyla çalışır; talimatlar akışa gömülmez, yayınlanan depodan okunur (tek kaynak). İçerik çerçevesi `ajanlar/cerceve.md` dosyasındadır. | Notion kimliği yok (İ-025); tek akış bakımı kolaylaştırır | Kullanıcı (İ-025); akış yapısı Claude (yöntem kararı) |
+| KR-022 | 8 Aralık 2026 | Faz 3 kapandı, bir sapmayla: n8n içindeki Claude çağrısı sınanmadı ve süre ile maliyet ölçülmedi. Hattın kalanı hazır çıktılarla sınandı: giriş formu, 01–03, K1 e-postası, onay ve ret dalları, 04, panel, hata yakalayıcı, çift kayıt. Ajan çıktıları bu arada Claude Code alt ajanlarıyla üretilip `outputs` tablosuna yazılır ("Çıktı hazır mı?" dalı). Faz 4'e geçiş ayrıca onay ister. | Kullanıcının bildirdiği: n8n'in alt sürümü kullanılıyor; yalnızca MCP var, API olmuyor (İ-043). n8n'deki Anthropic kimliği reddediliyor (İ-026) | Kullanıcı (İ-043) |
 
 ## Onay bekleyen kararlar
 

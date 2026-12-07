@@ -594,3 +594,27 @@ Bağlayıcı noktalar
 
 Uygulama notu: beş tablo da boş (`runs`, `agent_state`, `agent_events`, `outputs`, `jobs`); panel boş durum
 gösteriyor. Koşu #3 "Son Işık" çıktıları tabloyla birlikte silindi; depoda dosya kopyası yok.
+
+## İ-042 · 8 Aralık 2026 · Son Işık çıktılarını referanslara toplama
+
+> Son ışık çıktılarını referans altına topla.
+
+Bağlayıcı noktalar
+
+1. Koşu #3 "Son Işık" çıktıları (brif, araştırma notu, senaryo, sahne planı) `referanslar/` altında toplanır.
+
+Uygulama notu: `referanslar/son-isik-kosu-3.md` oturum kaydından yazıldı. Rubrik gerekçeleri tabloya yazılırken
+kısaltıldığı için dosyada yoktur.
+
+## İ-043 · 8 Aralık 2026 · Faz 3 kapanışı
+
+İ-042 işlenirken, tur ortasında gönderildi.
+
+> Faz 3'ü kapatabilirsin. Çünkü N8N alt sürümünü kullanıyorum. Sadece MCP var. API olmuyor.
+
+Bağlayıcı noktalar
+
+1. Faz 3 kapanır.
+2. Gerekçe (kullanıcının bildirdiği): n8n'in alt sürümü kullanılıyor; yalnızca MCP var, API olmuyor.
+3. Claude'un çıkarımı: n8n içindeki Claude çağrısı sınanmadan kapanır; bu bir sapmadır ve kayda geçer. Faz 4'e
+   geçiş bu istemin kapsamında değildir, ayrıca onay ister.

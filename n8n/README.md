@@ -44,7 +44,7 @@ durum, ozet, icerik) yazılır.
 
 ### Açık işler
 
-- **Engel:** n8n'deki "Anthropic account" kimliği Claude çağrısında reddediliyor (7 Aralık 2026, koşu #2).
+- **Faz 3 bu sapmayla kapandı (İ-043, KR-022).** n8n'deki "Anthropic account" kimliği Claude çağrısında reddediliyor (7 Aralık 2026, koşu #2).
   Kullanıcı düzeltemedi ve adımın atlanmasını istedi (İ-026). Gerçek koşu sınaması kimlik çalışana kadar ertelendi.
 - Claude düğümü hata verince ajan durumu artık "hata" olur ve özet panele yazılır (düzeltme yayınlandı; gerçek koşuyla sınanmadı).
 - Hata başına tek e-posta (İ-035): ajan adımının hata yakalayıcı bağı kaldırıldı; koşu #6 ile sınandı, WF-90 bir kez çalıştı.
