@@ -1,12 +1,12 @@
 # Kullanıcının animasyon karakteri
 
 Kullanıcının kendi fotoğraflarından üretilen stilize 3B animasyon karakteri (İ-056). Vosvos'la aynı görünüm ve
-aynı kare modeli (`nano_banana_2_1`, KR-028). **Durum:** ilk kare üretildi, görünüm onayı bekliyor. Henüz adı,
+aynı kare modeli (`nano_banana_2_1`, KR-028). **Durum:** iki kare üretildi; ikincisi yüzü daha çok benzetmek için (İ-057). Görünüm onayı bekliyor. Henüz adı,
 arka/yan görünüşü ve Higgsfield elementi yok.
 
 ## Görünüm
 
-Kısa, koyu, kıvırcık, kır serpiştirilmiş saç; kırlaşmış kısa sakal; belirgin kaşlar. Açık siyah fermuarlı ceket,
+Geniş yüz, şakaklardan açılan saç çizgisi; kısa, koyu, kıvırcık, kır serpiştirilmiş saç; dolu kırlı sakal ve bıyık; kalın düz kaşlar; büyütülmemiş kahverengi gözler; buğday ten. Açık siyah fermuarlı ceket,
 düz lacivert tişört, siyah pantolon. Giyside yazı ve logo yok.
 
 ## Kareler
@@ -14,6 +14,7 @@ düz lacivert tişört, siyah pantolon. Giyside yazı ve logo yok.
 | Kare | Model | Boyut | İş kimliği | Kredi |
 |---|---|---|---|---|
 | Boydan, üç çeyrek önden, güneşli sokak | `nano_banana_2_1` | 768×1376 | `f0f6a5b1-7c0a-4304-943a-5c62ea89e958` | 1,5 |
+| Belden yukarı, önden; yüz fotoğrafa yaklaştırıldı (güncel aday) | `nano_banana_2_1` | 768×1376 | `1ba1cfcc-1d5e-4455-9643-a4429399c92a` | 1,5 |
 
 ## Referanslar
 

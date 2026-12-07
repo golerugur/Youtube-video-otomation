@@ -827,3 +827,30 @@ Uygulama notu: üç giyinik fotoğraf (yüz, önden boy, profil) Higgsfield'a re
 693,85 → 692,35). Boydan, üç çeyrek önden, güneşli sokakta; kıvırcık kırlı saç, kırlaşmış sakal, siyah fermuarlı
 ceket, lacivert tişört, siyah pantolon; giyside yazı ya da logo yok. Kayıt: `referanslar/kullanici-karakteri.md`.
 Görünüm onayı bekliyor; arka/yan görünüş ve element kaydı yapılmadı.
+
+## İ-057 · 8 Aralık 2026 · Yüzü daha çok benzetme
+
+İ-056 raporunun altındaki yanıt düğmesinden gönderildi. Soru: "Bu karakter görünümünü onaylıyor musunuz?"
+
+> Yüzü daha çok benzet
+
+Bağlayıcı noktalar
+
+1. İlk kare onaylanmadı; karakterin yüzü kullanıcıya daha çok benzetilir.
+2. Claude'un çıkarımı: kare aynı modelle (`nano_banana_2_1`, 1,5 kredi) yeniden üretilir; giysi, poz ve sahne
+   korunur, yüz oranları fotoğraflara yaklaştırılır.
+
+## İ-058 · 8 Aralık 2026 · Nano Banana kullanılsın
+
+İ-057 işlenirken, tur ortasında gönderildi.
+
+> nano bananyı kullan
+
+Bağlayıcı noktalar
+
+1. Yüzü benzetme denemesi Nano Banana modeliyle yapılır.
+2. Claude'un çıkarımı: kastedilen, zaten kullanılan `nano_banana_2_1` modelidir (KR-028); model değişmez.
+
+Uygulama notu (İ-057, İ-058): kare `nano_banana_2_1` ile yeniden üretildi (iş `1ba1cfcc-1d5e-4455-9643-a4429399c92a`;
+1,5 kredi, bakiye 692,35 → 690,85). Belden yukarı, önden; yüz oranları fotoğrafa yaklaştırıldı: geniş yüz, şakaklardan
+açılan saç çizgisi, büyütülmemiş kahverengi gözler, dolu kırlı sakal ve bıyık, buğday ten. Görünüm onayı bekliyor.
