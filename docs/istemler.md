@@ -498,3 +498,17 @@ ister misiniz?"
 Bağlayıcı noktalar
 
 1. Anthropic kimliği şimdilik yeniden denenmez; Faz 3'ün Claude çağrısına bağlı çıkış koşulu açık kalır.
+
+## İ-035 · 8 Aralık 2026 · Çift hata e-postasını düzeltme
+
+İ-034 raporunun altındaki yanıt düğmesinden gönderildi. Soru: "Bu arada çift hata e-postasını düzelteyim mi?"
+
+> Evet, düzelt
+
+Bağlayıcı noktalar
+
+1. Bir hata için iki e-posta üretilmesi düzeltilir.
+
+Uygulama notu: ajan adımının hata yakalayıcı bağı (errorWorkflow) kaldırıldı ve yayınlandı; hata orkestratör
+üzerinden WF-90'a tek kez gider. Koşu #6 "Hata sınaması" hazır çıktı olmadan açıldı: 01 adımında Anthropic
+kimliği reddedildi, WF-90 bir kez çalıştı (önceden iki kez).

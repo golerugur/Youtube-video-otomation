@@ -47,13 +47,13 @@ durum, ozet, icerik) yazılır.
 - **Engel:** n8n'deki "Anthropic account" kimliği Claude çağrısında reddediliyor (7 Aralık 2026, koşu #2).
   Kullanıcı düzeltemedi ve adımın atlanmasını istedi (İ-026). Gerçek koşu sınaması kimlik çalışana kadar ertelendi.
 - Claude düğümü hata verince ajan durumu artık "hata" olur ve özet panele yazılır (düzeltme yayınlandı; gerçek koşuyla sınanmadı).
-- Alt akış hatası hem alt akış hem orkestratör için ayrı e-posta üretiyor (hata başına iki e-posta).
+- Hata başına tek e-posta (İ-035): ajan adımının hata yakalayıcı bağı kaldırıldı; koşu #6 ile sınandı, WF-90 bir kez çalıştı.
 - Koşu #3 (hazır çıktılarla, İ-027, İ-028): 01–03, K1 e-postası, onay dalı ve 04 adımı çalıştı; koşu "üretim hattı kurulmadı" emriyle 04 aşamasında duruyor. Çift kayıt sınaması henüz denenmedi.
 - Direktör satırı K1 yanıtından sonra güncelleniyor (İ-029). Onay tarafı koşu #4, ret tarafı koşu #5 ile çalıştı.
 - Koşu #4 (İ-031): kullanıcı "Geri gönder"e bastığını bildirdi, n8n yanıtı "approved: true" olarak kaydetti; neden bilinmiyor. Koşu onay dalına girdi, 04 adımında Anthropic kimliği reddedildiği için hatayla durdu. Ret dalı koşu #5 ile sınandı (İ-033): K1 "geri_gonderildi", koşu durdu, 04 çalışmadı. Koşu #4'teki onay kaydı yinelenmedi; bağlantı taraması olasılığı zayıf ama dışlanmadı. Koşu #3'ün Direktör satırı eski hâliyle "onay_bekliyor" kaldı.
 - n8n içindeki Claude çağrısı hâlâ sınanmadı; hazır çıktı dalı bunun yerine geçmez.
 - Çalıştırma süresi (5 dakika sınırı) ve Claude API maliyeti ölçülmedi.
-- Tablolarda sınamadan kalan kayıtlar: koşu #1 "Hat sınaması", koşu #2 "Fenerdeki robot (deneme)", koşu #3 "Son Işık (deneme)", koşu #4 "Ret dalı sınaması", koşu #5 "Ret dalı sınaması 2" ve
+- Tablolarda sınamadan kalan kayıtlar: koşu #1 "Hat sınaması", koşu #2 "Fenerdeki robot (deneme)", koşu #3 "Son Işık (deneme)", koşu #4 "Ret dalı sınaması", koşu #5 "Ret dalı sınaması 2", koşu #6 "Hata sınaması" ve
   `agent_events` içinde `hata:deneme-1`.
 - WF-00 formunun adresi rastgele bir yoldur ve parola korumasızdır; adresi bilen koşu açabilir.
 - Notion kimliği girilince çıktılar Videolar veritabanına da yazılacak.

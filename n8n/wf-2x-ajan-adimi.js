@@ -352,7 +352,7 @@ return [{ json: { kosu_no: s.kosu_no, asama: s.asama, kod: s.kod, durum: s.durum
   }
 });
 
-// Ayar: errorWorkflow = WF-90 (PLf3bickmmCBkQrp), n8n'de workflow ayarından verildi.
+// Ayar: errorWorkflow yok (İ-035). Bu akışı yalnızca orkestratör çağırır; hata oradan WF-90'a tek kez gider.
 const sonZincir = ayristir.to(ciktiyiYaz).to(ajanBitti).to(olay).to(sonuc);
 
 export default workflow('wf-2x-ajan-adimi', 'WF-20…23 · Ajan adımı')
