@@ -331,11 +331,29 @@ const ajanBitti = node({
   }
 });
 
+// Olay zamanı (İ-038): aynı anahtarda aynı metinli olay zaten varsa ilk zamanı korunur.
+const oncekiOlay = node({
+  type: 'n8n-nodes-base.dataTable',
+  version: 1.1,
+  config: {
+    name: 'Önceki olay',
+    executeOnce: true, alwaysOutputData: true,
+    parameters: {
+      resource: 'row', operation: 'get',
+      dataTableId: { __rl: true, mode: 'id', value: '1mbFOzABJWWpD95b', cachedResultName: 'agent_events' },
+      matchType: 'allConditions',
+      filters: { conditions: [{ keyName: 'anahtar', condition: 'eq', keyValue: expr("{{ $('Çıktıyı ayrıştır').first().json.kosu_no + ':' + $('Çıktıyı ayrıştır').first().json.asama + ':sonuc' }}") }] },
+      returnAll: true
+    }
+  }
+});
+
 const olay = node({
   type: 'n8n-nodes-base.dataTable',
   version: 1.1,
   config: {
     name: 'Adım olayı',
+    executeOnce: true,
     parameters: {
       resource: 'row', operation: 'upsert',
       dataTableId: { __rl: true, mode: 'id', value: '1mbFOzABJWWpD95b', cachedResultName: 'agent_events' },
@@ -343,7 +361,7 @@ const olay = node({
       filters: { conditions: [{ keyName: 'anahtar', condition: 'eq', keyValue: expr("{{ $('Çıktıyı ayrıştır').first().json.kosu_no + ':' + $('Çıktıyı ayrıştır').first().json.asama + ':sonuc' }}") }] },
       columns: {
         mappingMode: 'defineBelow',
-        value: { anahtar: expr("{{ $('Çıktıyı ayrıştır').first().json.kosu_no + ':' + $('Çıktıyı ayrıştır').first().json.asama + ':sonuc' }}"), kosu_no: expr("{{ $('Çıktıyı ayrıştır').first().json.kosu_no }}"), zaman: expr('{{ $now.toISO() }}'), ajan: expr("{{ $('Çıktıyı ayrıştır').first().json.kod }}"), tur: expr("{{ $('Çıktıyı ayrıştır').first().json.durum === 'tamam' ? 'bilgi' : 'hata' }}"), metin: expr("{{ $('Çıktıyı ayrıştır').first().json.ozet }}"), asama: expr("{{ $('Çıktıyı ayrıştır').first().json.asama }}") },
+        value: { anahtar: expr("{{ $('Çıktıyı ayrıştır').first().json.kosu_no + ':' + $('Çıktıyı ayrıştır').first().json.asama + ':sonuc' }}"), kosu_no: expr("{{ $('Çıktıyı ayrıştır').first().json.kosu_no }}"), zaman: expr("{{ (() => { const e = $('Önceki olay').first().json || {}; const s = $('Çıktıyı ayrıştır').first().json; return e.zaman && e.metin === s.ozet ? new Date(e.zaman).toISOString() : $now.toISO(); })() }}"), ajan: expr("{{ $('Çıktıyı ayrıştır').first().json.kod }}"), tur: expr("{{ $('Çıktıyı ayrıştır').first().json.durum === 'tamam' ? 'bilgi' : 'hata' }}"), metin: expr("{{ $('Çıktıyı ayrıştır').first().json.ozet }}"), asama: expr("{{ $('Çıktıyı ayrıştır').first().json.asama }}") },
         schema: [
           { id: 'anahtar', displayName: 'anahtar', required: false, defaultMatch: false, display: true, type: 'string', canBeUsedToMatch: true },
           { id: 'kosu_no', displayName: 'kosu_no', required: false, defaultMatch: false, display: true, type: 'number', canBeUsedToMatch: true },
@@ -376,7 +394,7 @@ return [{ json: { kosu_no: s.kosu_no, asama: s.asama, kod: s.kod, durum: s.durum
 });
 
 // Ayar: errorWorkflow yok (İ-035). Bu akışı yalnızca orkestratör çağırır; hata oradan WF-90'a tek kez gider.
-const sonZincir = ayristir.to(ciktiyiYaz).to(ajanBitti).to(olay).to(sonuc);
+const sonZincir = ayristir.to(ciktiyiYaz).to(ajanBitti).to(oncekiOlay).to(olay).to(sonuc);
 
 export default workflow('wf-2x-ajan-adimi', 'WF-20…23 · Ajan adımı')
   .add(al).to(girdiDenetimi).to(kosuyuGuncelle).to(ajanCalisiyor).to(oncekiCiktilar)

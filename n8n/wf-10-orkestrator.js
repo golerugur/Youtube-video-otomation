@@ -14,11 +14,29 @@ const basla = trigger({
   }
 });
 
+// Olay zamanı (İ-038): başlangıç olayı zaten varsa ilk zamanı korunur.
+const oncekiBaslangic = node({
+  type: 'n8n-nodes-base.dataTable',
+  version: 1.1,
+  config: {
+    name: 'Önceki başlangıç olayı',
+    executeOnce: true, alwaysOutputData: true,
+    parameters: {
+      resource: 'row', operation: 'get',
+      dataTableId: { __rl: true, mode: 'id', value: '1mbFOzABJWWpD95b', cachedResultName: 'agent_events' },
+      matchType: 'allConditions',
+      filters: { conditions: [{ keyName: 'anahtar', condition: 'eq', keyValue: expr("{{ $('Koşuyu al').first().json.kosu_no + ':orkestrator-basladi' }}") }] },
+      returnAll: true
+    }
+  }
+});
+
 const baslangicOlayi = node({
   type: 'n8n-nodes-base.dataTable',
   version: 1.1,
   config: {
     name: 'Başlangıç olayı',
+    executeOnce: true,
     parameters: {
       resource: 'row', operation: 'upsert',
       dataTableId: { __rl: true, mode: 'id', value: '1mbFOzABJWWpD95b', cachedResultName: 'agent_events' },
@@ -26,7 +44,7 @@ const baslangicOlayi = node({
       filters: { conditions: [{ keyName: 'anahtar', condition: 'eq', keyValue: expr("{{ $('Koşuyu al').first().json.kosu_no + ':orkestrator-basladi' }}") }] },
       columns: {
         mappingMode: 'defineBelow',
-        value: { anahtar: expr("{{ $('Koşuyu al').first().json.kosu_no + ':orkestrator-basladi' }}"), kosu_no: expr("{{ $('Koşuyu al').first().json.kosu_no }}"), zaman: expr('{{ $now.toISO() }}'), ajan: 'DIR', tur: 'bilgi', metin: 'Orkestratör koşuyu aldı', asama: '01' },
+        value: { anahtar: expr("{{ $('Koşuyu al').first().json.kosu_no + ':orkestrator-basladi' }}"), kosu_no: expr("{{ $('Koşuyu al').first().json.kosu_no }}"), zaman: expr("{{ (() => { const e = $('Önceki başlangıç olayı').first().json || {}; return e.zaman ? new Date(e.zaman).toISOString() : $now.toISO(); })() }}"), ajan: 'DIR', tur: 'bilgi', metin: 'Orkestratör koşuyu aldı', asama: '01' },
         schema: [
           { id: 'anahtar', displayName: 'anahtar', required: false, defaultMatch: false, display: true, type: 'string', canBeUsedToMatch: true },
           { id: 'kosu_no', displayName: 'kosu_no', required: false, defaultMatch: false, display: true, type: 'number', canBeUsedToMatch: true },
@@ -360,7 +378,7 @@ const direktorVerdi = direktorDurumu('Direktör K1 verdi', 'K1 onaylandı');
 const direktorGeriGonderdi = direktorDurumu('Direktör K1 geri gönderdi', 'K1 geri gönderildi, koşu durdu');
 
 export default workflow('wf-10-orkestrator', 'WF-10 · Orkestratör')
-  .add(basla).to(baslangicOlayi).to(adim01).to(adim02).to(adim03)
+  .add(basla).to(oncekiBaslangic).to(baslangicOlayi).to(adim01).to(adim02).to(adim03)
   .to(k1Bekliyor).to(direktorBekliyor).to(ciktilar).to(epostaKur).to(k1Onayi)
   .to(onayMi
     .onTrue(k1Verildi.to(direktorVerdi.to(adim04.to(faz4Bekliyor))))

@@ -542,3 +542,16 @@ Uygulama notu: ajan adımına "Girdiyi denetle" düğümü eklendi ve yayınland
 `runs` tablosundaki boş satır değişmedi ve yenisi oluşmadı. Geçerli girdiyle sınama (koşu #3, aşama 01) başarılı.
 Bu sınama koşu #3'ün satırını geçici olarak aşama 01'e çekti; orkestratör sınama kipinde yeniden çalıştırılarak
 aşama 04 durumuna geri getirildi. Eski boş satır tabloda duruyor.
+
+## İ-038 · 8 Aralık 2026 · Olay zamanlarının ezilmesi
+
+> olay zamanlarının ezilmesini düzelt
+
+Bağlayıcı noktalar
+
+1. Bir koşu yeniden çalıştırıldığında olayların ilk zamanı korunur.
+
+Uygulama notu: ajan adımına "Önceki olay", orkestratöre "Önceki başlangıç olayı" düğümleri eklendi ve yayınlandı.
+Olay zaten varsa (adım olayında metin de aynıysa) ilk zaman korunur. Koşu #3 yeniden çalıştırıldı: beş olayın
+satırı güncellendi ama `zaman` alanları değişmedi. Önceki yeniden çalıştırmalarda ezilen zamanlar geri gelmedi;
+ilk yazılma anı satırların `createdAt` alanında duruyor. WF-90 hata olaylarına dokunulmadı.
