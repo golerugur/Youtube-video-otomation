@@ -188,3 +188,15 @@ Bağlayıcı noktalar
 1. Claude'un çıkarımı: iki anlama gelebilir; "oturum açık" ya da "depo herkese açık". Aynı turda yapılan
    denetimde depo anonim erişime açık (herkese açık) ve boş çıktı. Plan özel depo öngördüğü ve S7 onaylanmadığı
    için gönderimden önce kullanıcıya soruldu.
+
+## İ-012 · 7 Aralık 2026 · Herkese açık depoya gönderim onayı
+
+Deponun herkese açık olduğu ve nelerin görünür olacağı (commit'lerdeki e-posta adresi, istem günlüğü, plan,
+kararlar, araç kaydı, ajan talimatları) bildirildikten sonra, yanıt düğmesinden gönderildi.
+
+> Açık kalsın, gönder
+
+Bağlayıcı noktalar
+
+1. Depo herkese açık kalır.
+2. Proje bu depoya gönderilir.

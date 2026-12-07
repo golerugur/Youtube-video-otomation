@@ -20,6 +20,7 @@ değişen karar yeni satırla yazılır ve eskisine atıf yapar. Kodlar `KR-` il
 | KR-010 | 7 Aralık 2026 | P3: altı program winget ile kurulur (Node.js LTS 26.14.0, GitHub CLI 2.106.1, FFmpeg Essentials 9.0.2, Python 3.12.10, yt-dlp 2026.12.06, Deno 2.9.8; 248,3 MB). uv kurulmaz. | Sürümler kurulumdan önce winget kaydıyla yeniden doğrulandı, planla aynı | Kullanıcı, soru formuyla |
 | KR-011 | 7 Aralık 2026 | P4: D1 evet, D2 evet, D3 evet, D4 kabul, D5 kabul. caveman yazım tarzı dosyası alınır (2 dosya); hiçbir eklenti açılmaz. | Plan 11. bölümdeki öneri | Kullanıcı, soru formuyla |
 | KR-012 | 7 Aralık 2026 | S3: Anthropic Console hesabı var; API anahtarını n8n Credentials ekranına kullanıcı girer. | Faz 1 çıkış koşulu | Kullanıcı, soru formuyla |
+| KR-013 | 7 Aralık 2026 | GitHub deposu `golerugur/Youtube-video-otomation` kullanıcı tarafından açıldı ve herkese açık kalır; proje bu depoya gönderilir. Plandaki "özel depo" öngörüsü bu kararla değişti. Görünür olanlar (commit e-postası, istem günlüğü, plan, araç kaydı) kullanıcıya bildirildi. Gizli bilgi kuralı (kural 5) artık herkese açık depo için de geçerlidir. | Kullanıcının tercihi | Kullanıcı (İ-010, İ-012) |
 
 ## Onay bekleyen kararlar
 
