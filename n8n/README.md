@@ -27,7 +27,7 @@ Kaynaklardaki `DURUM_YOLU` gibi büyük harfli adlar yer tutucudur; gerçek değ
 | WF-80 Durum akışı | `wf-80-durum-akisi.js` | `qOYReLyRCIWthpy1` | Yayında (7 Aralık 2026). Boş tablolarla ve örnek veriyle sınandı |
 | WF-90 Hata yakalayıcı | `wf-90-hata-yakalayici.js` | `PLf3bickmmCBkQrp` | Yayında. Örnek hatayla sınandı: olay günlüğe yazıldı; e-posta adımı sınamada gerçek gönderim yapmadı |
 | WF-00 Giriş | `wf-00-giris.js` | `ICsMydME2XITenTr` | Yayında. Örnek fikirle sınandı: koşu #1 "Hat sınaması" açıldı |
-| WF-10 Orkestratör | `wf-10-orkestrator.js` | `CXJnbVd11pzZZq7X` | Yayında: 01 → 02 → 03 → K1 e-posta onayı → 04. Koşu #2 01 adımında Anthropic kimliği reddedildiği için durdu. Koşu #3 hazır çıktılarla 01–03'ü geçti ve K1 onay e-postasında bekliyor (İ-027). İlk iskelet `UT2myp1ksAChv5wZ` kullanım dışı |
+| WF-10 Orkestratör | `wf-10-orkestrator.js` | `CXJnbVd11pzZZq7X` | Yayında: 01 → 02 → 03 → K1 e-posta onayı → 04. Koşu #2 01 adımında Anthropic kimliği reddedildiği için durdu. Koşu #3 hazır çıktılarla uçtan uca geçti: 01–03, K1 e-posta onayı, 04 (İ-027, İ-028). İlk iskelet `UT2myp1ksAChv5wZ` kullanım dışı |
 | WF-20…23 Ajan adımı | `wf-2x-ajan-adimi.js` | `XgvoMEv8aU8OBWV8` | Yayında. Tablo yazmaları ve talimat okuma çalıştı; Claude çağrısı "Authorization failed" verdi (n8n'deki Anthropic kimliği). Geçici "Çıktı hazır mı?" dalı: aşamanın çıktısı `outputs` tablosunda varsa Claude çağrılmaz (İ-027); koşu #3 ile çalıştı |
 
 ### WF-80 notları
@@ -48,7 +48,8 @@ durum, ozet, icerik) yazılır.
   Kullanıcı düzeltemedi ve adımın atlanmasını istedi (İ-026). Gerçek koşu sınaması kimlik çalışana kadar ertelendi.
 - Claude düğümü hata verince ajan durumu artık "hata" olur ve özet panele yazılır (düzeltme yayınlandı; gerçek koşuyla sınanmadı).
 - Alt akış hatası hem alt akış hem orkestratör için ayrı e-posta üretiyor (hata başına iki e-posta).
-- Koşu #3 (hazır çıktılarla, İ-027): 01–03 ve K1 "bekliyor" durumu çalıştı. Onay dalı ve 04 adımı kullanıcının e-postadaki yanıtını bekliyor; ret dalı ve çift kayıt sınaması henüz denenmedi.
+- Koşu #3 (hazır çıktılarla, İ-027, İ-028): 01–03, K1 e-postası, onay dalı ve 04 adımı çalıştı; koşu "üretim hattı kurulmadı" emriyle 04 aşamasında duruyor. Ret dalı ve çift kayıt sınaması henüz denenmedi.
+- Direktör satırı K1 onayından sonra da "onay_bekliyor" kalıyor; "K1 verildi" adımı Direktör durumunu güncellemiyor.
 - n8n içindeki Claude çağrısı hâlâ sınanmadı; hazır çıktı dalı bunun yerine geçmez.
 - Çalıştırma süresi (5 dakika sınırı) ve Claude API maliyeti ölçülmedi.
 - Tablolarda sınamadan kalan kayıtlar: koşu #1 "Hat sınaması", koşu #2 "Fenerdeki robot (deneme)", koşu #3 "Son Işık (deneme)" ve

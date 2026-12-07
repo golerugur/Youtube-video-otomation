@@ -400,3 +400,18 @@ Uygulama notu: ajan adımına "Çıktı hazır mı?" dalı eklendi; aşamanın �
 çağrılmaz. Stratejist, Araştırmacı, Senarist ve Görsel Yönetmen alt ajanları bu oturumda çalıştırıldı, çıktıları
 `3:01`…`3:04` anahtarlarıyla tabloya yazıldı. Koşu #3 "Son Işık (deneme)" formdan başlatıldı; 01–03 dört saniyede
 hazır çıktıyla geçti, K1 "bekliyor" oldu ve onay e-postası adımında durdu (bekleme süresi 7 gün).
+
+## İ-028 · 7 Aralık 2026 · K1 onaylandı, sınama
+
+Koşu #3 raporunun altındaki yanıt düğmesinden gönderildi. Soru: "K1 e-postasındaki "Onayla" düğmesine bastınız mı?"
+
+> Onayladım, sına
+
+Bağlayıcı noktalar
+
+1. Kullanıcı K1 e-postasında "Onayla" düğmesine bastığını bildirir.
+2. Onay dalı, 04 adımı ve koşunun son durumu sınanır.
+
+Uygulama notu: durum akışı K1 "verildi", aşama 04 ve Görsel Yönetmen "tamam" gösterdi; orkestratör çalıştırması
+başarıyla bitti (onaydan 04 adımının sonuna yaklaşık 3 saniye). Açık: Direktör satırı onaydan sonra da
+"onay_bekliyor" kaldı.
