@@ -240,3 +240,14 @@ Bağlayıcı noktalar
 1. Kullanıcı kimlikleri eklediğini bildirir; n8n kimlik listesi yeniden okunur.
 
 Uygulama notu: liste yeniden okundu; yine yalnızca "Gmail account" ve "Google Sheets account" görünüyordu.
+
+## İ-016 · 7 Aralık 2026 · n8n'de yalnızca iki kimlik
+
+"Credentials sayfasında kaç kayıt görüyorsunuz" sorusunun altındaki yanıt düğmesinden gönderildi.
+
+> Yalnızca iki kayıt var
+
+Bağlayıcı noktalar
+
+1. Kullanıcının n8n ekranında da yalnızca iki kimlik (Gmail, Google Sheets) görünüyor; yeni kimlikler
+   kaydedilmemiş. Claude'un çıkarımı: doğru örneğe bakılıyor, eksik olan kayıt adımı.
