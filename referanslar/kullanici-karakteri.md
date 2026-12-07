@@ -1,7 +1,7 @@
 # Kullanıcının animasyon karakteri
 
 Kullanıcının kendi fotoğraflarından üretilen stilize 3B animasyon karakteri (İ-056). Vosvos'la aynı görünüm ve
-aynı kare modeli (`nano_banana_2_1`, KR-028). **Durum:** dört kare üretildi; dördüncüsü neredeyse fotoğrafın kendisi (İ-061: daha da az efekt), o da beğenilmedi (İ-062). Beşinci kare, yüz özellikleri tarifte madde madde kilitlenerek üretildi (İ-063: yüz hatları aynı, yalnızca animasyon görüntüsü). Altıncıda animasyon bir kademe artırıldı (İ-064), yedincide saç kıvırcık yapıldı (İ-065); yedinci de onaylanmadı (İ-066: "hiçbiri"). Kullanıcı kredisiz Nano Banana istedi (İ-067); Higgsfield hesabında ücretsiz hak yok, yol soruldu. İlk üçü: ilk ikisi benzemedi (İ-057, İ-059). Üçüncüsü yüz fotoğrafının hafif stilizasyonla animasyona çevrilmiş hâlidir (İ-060: az efekt, yüz aynı kalsın). Görünüm onayı bekliyor. Henüz adı,
+aynı kare modeli (`nano_banana_2_1`, KR-028). **Durum:** dört kare üretildi; dördüncüsü neredeyse fotoğrafın kendisi (İ-061: daha da az efekt), o da beğenilmedi (İ-062). Beşinci kare, yüz özellikleri tarifte madde madde kilitlenerek üretildi (İ-063: yüz hatları aynı, yalnızca animasyon görüntüsü). Altıncıda animasyon bir kademe artırıldı (İ-064), yedincide saç kıvırcık yapıldı (İ-065); yedinci de onaylanmadı (İ-066: "hiçbiri"). Kullanıcı kredisiz Nano Banana istedi (İ-067); Higgsfield hesabında ücretsiz hak yok. Kullanıcı kareyi Gemini uygulamasında kendisi üretecek (İ-068); beğenilen kare gelince Higgsfield'a yüklenip kaydedilecek. İlk üçü: ilk ikisi benzemedi (İ-057, İ-059). Üçüncüsü yüz fotoğrafının hafif stilizasyonla animasyona çevrilmiş hâlidir (İ-060: az efekt, yüz aynı kalsın). Görünüm onayı bekliyor. Henüz adı,
 arka/yan görünüşü ve Higgsfield elementi yok.
 
 ## Görünüm

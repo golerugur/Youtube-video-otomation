@@ -997,3 +997,15 @@ kapalı, ücretsiz hak yalnızca iki "cameo" videosu). Ücretsiz tahmin: `nano_b
 yüksek kalite 1,25 kredi. ElevenLabs'ta `gemini-nano-banana-2.1` var ama ElevenLabs aylık kredisinden harcar
 (kalan 130.399 / 131.000). Gerçekten kredisiz tek yol, kullanıcının Gemini uygulamasında Nano Banana'yı kendi
 hesabıyla kullanmasıdır; bunun için hazır tarif verildi. Seçim kullanıcıya soruldu.
+
+## İ-068 · 8 Aralık 2026 · Gemini'de deneme
+
+İ-067 raporunun altındaki yanıt düğmesinden gönderildi. Soru: "Hangi yoldan gidelim?"
+
+> Gemini'de deneyeceğim
+
+Bağlayıcı noktalar
+
+1. Kullanıcı karakter karesini verilen tarifle Gemini uygulamasında (Nano Banana) kendisi üretecek; kredi harcanmaz.
+2. Claude'un çıkarımı: beğenilen kare gönderilince Higgsfield'a yüklenip karakter olarak kaydedilmesi önerilir;
+   o zamana kadar bu karakter için üretim yapılmaz.
