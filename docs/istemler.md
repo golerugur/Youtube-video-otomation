@@ -567,3 +567,16 @@ Bağlayıcı noktalar
 Uygulama notu: denetimde yalnızca `runs` tablosundaki koşu numarası boş satırın silindiği görüldü (7 → 6 satır).
 Sınama koşuları #1–#6 ve bağlı kayıtları duruyor: `agent_state` 19, `agent_events` 32, `outputs` 13 satır
 (4'ü koşu #3, 9'u diğer koşular), `jobs` boş.
+
+## İ-040 · 8 Aralık 2026 · Tümü silindi, yeniden denetim
+
+> Hepsini sildim. Tekrar kontrol et.
+
+Bağlayıcı noktalar
+
+1. Kullanıcı sınama kayıtlarının tümünü sildiğini bildirir; tablolar yeniden denetlenir.
+
+Uygulama notu: `runs` tablosu boş (6 → 0), panel boş durum gösteriyor. Diğer üç tablo silinmemiş: `agent_state`
+19, `agent_events` 32, `outputs` 13 satır. Risk: yeni koşular #1'den başlar; eski `outputs` satırları (3:, 4:,
+5: anahtarlı) aynı numaralı yeni koşularda hazır çıktı sayılır, eski ajan durumları ve olayları da yeni koşulara
+karışır.
