@@ -228,3 +228,15 @@ Bağlayıcı noktalar
 Uygulama notu: yerine getirilemedi. Kimlik oluşturmak API anahtarı girmeyi ya da kullanıcının hesabıyla oturum
 açıp yetki onaylamayı gerektirir; bunlar `CLAUDE.md` kural 5 ve Claude'un güvenlik kuralları gereği kullanıcının
 kendi işlemidir. n8n bağlayıcısında kimlik oluşturma aracı da yoktur. Kullanıcıya adım adım yol tarifi verildi.
+
+## İ-015 · 7 Aralık 2026 · Kimlikler eklendi, yeniden bakma
+
+İ-014'e verilen yol tarifinin altındaki yanıt düğmesinden gönderildi.
+
+> Ekledim, yeniden bak
+
+Bağlayıcı noktalar
+
+1. Kullanıcı kimlikleri eklediğini bildirir; n8n kimlik listesi yeniden okunur.
+
+Uygulama notu: liste yeniden okundu; yine yalnızca "Gmail account" ve "Google Sheets account" görünüyordu.
