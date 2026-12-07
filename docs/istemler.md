@@ -807,3 +807,23 @@ Bağlayıcı noktalar
 Uygulama notu: arka çapraz ve yan görünüş `nano_banana_2_1` ile üretildi (3 kredi; bakiye 696,85 → 693,85).
 Karakter Higgsfield'a "Vosvos" adıyla (çağrı adı `vosvos`, kategori karakter) element olarak kaydedildi; ön plakalı,
 arka ve yan kareler bağlı. Kare modeli kararı KR-028 olarak işlendi. Karakter kaydı: `referanslar/vosvos.md`.
+
+## İ-056 · 8 Aralık 2026 · Kullanıcının animasyon karakteri
+
+On üç fotoğrafla birlikte gönderildi: kullanıcının kendi fotoğrafları (yüz yakın çekim, önden boy, iki profil,
+arkadan, yandan boy, bir kafe özçekimi, iki banyo aynası özçekimi). Fotoğraflar depoya eklenmedi.
+
+> verdiğim fotoğraflardan bir animasyon karakterimi yarat
+
+Bağlayıcı noktalar
+
+1. Kullanıcının fotoğraflarından, kendisine benzeyen bir animasyon karakteri üretilir.
+2. Claude'un çıkarımı: karakter Vosvos'la aynı görünümde (stilize 3B) ve aynı modelle (`nano_banana_2_1`, KR-028)
+   üretilir. Yalnızca giyinik üç fotoğraf (yüz, önden boy, profil) referans olarak yüklenir; tişörtteki marka
+   yazısı karaktere taşınmaz. Önce tek kare üretilir, görünüm onayı sorulur.
+
+Uygulama notu: üç giyinik fotoğraf (yüz, önden boy, profil) Higgsfield'a referans olarak yüklendi. Tek kare
+üretildi (`nano_banana_2_1`, 9:16, 1k, 768×1376; iş `f0f6a5b1-7c0a-4304-943a-5c62ea89e958`; 1,5 kredi, bakiye
+693,85 → 692,35). Boydan, üç çeyrek önden, güneşli sokakta; kıvırcık kırlı saç, kırlaşmış sakal, siyah fermuarlı
+ceket, lacivert tişört, siyah pantolon; giyside yazı ya da logo yok. Kayıt: `referanslar/kullanici-karakteri.md`.
+Görünüm onayı bekliyor; arka/yan görünüş ve element kaydı yapılmadı.
