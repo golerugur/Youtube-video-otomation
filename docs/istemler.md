@@ -555,3 +555,15 @@ Uygulama notu: ajan adımına "Önceki olay", orkestratöre "Önceki başlangı�
 Olay zaten varsa (adım olayında metin de aynıysa) ilk zaman korunur. Koşu #3 yeniden çalıştırıldı: beş olayın
 satırı güncellendi ama `zaman` alanları değişmedi. Önceki yeniden çalıştırmalarda ezilen zamanlar geri gelmedi;
 ilk yazılma anı satırların `createdAt` alanında duruyor. WF-90 hata olaylarına dokunulmadı.
+
+## İ-039 · 8 Aralık 2026 · Sınama kayıtları silindi, denetim
+
+> sildim kontrol et
+
+Bağlayıcı noktalar
+
+1. Kullanıcı sınama kayıtlarını n8n arayüzünden sildiğini bildirir; tablolar denetlenir.
+
+Uygulama notu: denetimde yalnızca `runs` tablosundaki koşu numarası boş satırın silindiği görüldü (7 → 6 satır).
+Sınama koşuları #1–#6 ve bağlı kayıtları duruyor: `agent_state` 19, `agent_events` 32, `outputs` 13 satır
+(4'ü koşu #3, 9'u diğer koşular), `jobs` boş.
