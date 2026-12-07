@@ -236,3 +236,25 @@ Uyarılar
 - Görsel stil onay bekliyor: 2B/3B ve palet öneridir.
 - Higgsfield modeli, kademesi ve tavanı onay bekliyor; üretim yapılmadı.
 - 1b ve 4a anlatım satırları uzun; hız sıkışırsa 5 sn'yi aşabilir, Senarist ile süre kontrolü gerekir.
+
+---
+
+## Kareler (Faz 4, 8 Aralık 2026)
+
+Model `seedream_5_5`, 1k, 9:16 (768×1360), kare başına 1 kredi; toplam 8 kredi (bakiye 707,85 → 699,85).
+Önce 1b üretildi ve robotun görünümünü sabitlemek için robotlu diğer karelerde referans görsel olarak
+kullanıldı. Dosyalar Higgsfield hesabında durur; aşağıdaki kimlikler iş (job) kimlikleridir. K2 onayı bekliyor.
+
+| Çekim | İş kimliği | Referans | Not |
+|---|---|---|---|
+| 1a | `6c7f2896-b4f9-4df5-8364-7b85b2c596a7` | yok | Fırtınada kule, lamba yanık |
+| 1b | `3051ba1d-21a6-4ddb-a135-32623b672b02` | yok | Robot, göğüs ışığı yanık; diğer karelerin referansı |
+| 2a | `1bff5bfd-655f-4793-aa74-284eb85b1212` | 1b | Spiral merdiven, elinde ışık |
+| 2b | `e5ec5b13-3516-4163-87dc-7a1df873713b` | 1b | Fener odası, mercek ve ışın |
+| 3a | `a9a57622-677e-489a-a468-a9cefbe5e0af` | yok | Tekne, uzakta parıltı |
+| 3b | `5bb67d09-4986-4870-a682-ddf6836b4685` | 1b | İskele; robot galeride küçük görünüyor |
+| 4a | `9e15ec48-5969-4cdb-b3ae-d9e6f2845784` | 1b | Sabah, kız ampulle yaklaşır |
+| 4b | `9f6e15d8-264d-4544-9e75-0f9532c02ab4` | 1b | Arkadan, ikisi denize bakar |
+
+Gözlemler (Claude): robot karelerde tutarlı. Fener kulesinin biçimi 1a, 3b ve 4b arasında değişiyor. 4b'de
+robot arkadan göründüğü için göğüs ışığının yandığı seçilmiyor. 1a'da lamba yanık; patlama klipte olacak.

@@ -635,3 +635,19 @@ Uygulama notu: Faz 4'ün ilk adımı olarak M1–M3 ve görsel stil soru formuyl
 "Ekonomik"; M2 karşılaştırma turu = "Hayır, atla"; M3 tavan = "80 / 600"; görsel stil = "Evet, stilize 3B
 (Recommended)". Fiyatlar 8 Aralık 2026'da ücretsiz tahminle doğrulandı: seedance_2_0_mini 720p 5 sn klip 5 kredi,
 seedream_5_5 1k kare 1 kredi. Bakiye 707,85 kredi. Kredi harcanmadı.
+
+## İ-045 · 8 Aralık 2026 · Kare üretimi onayı
+
+Faz 4 kararlar raporunun altındaki yanıt düğmesinden gönderildi. Soru: "Son Işık'ın 8 karesini şimdi üreteyim
+mi? (seedream_5_5, 8 kredi)"
+
+> Evet, kareleri üret
+
+Bağlayıcı noktalar
+
+1. Son Işık'ın 8 karesi `seedream_5_5` ile üretilir (8 kredi).
+2. Claude'un çıkarımı: onay yalnızca kareleri kapsar; klip üretimi K2 onayını bekler.
+
+Uygulama notu: sekiz kare `seedream_5_5` 1k ile üretildi; 8 kredi harcandı (bakiye 707,85 → 699,85). Önce 1b
+üretilip robotlu karelerde referans olarak kullanıldı. İş kimlikleri `referanslar/son-isik-kosu-3.md` içinde.
+Dosyalar indirilmedi; Higgsfield hesabında duruyor. K2 onayı bekliyor.
