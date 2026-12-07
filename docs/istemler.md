@@ -460,3 +460,15 @@ Uygulama notu: n8n kaydında koşu #4'ün K1 yanıtı "approved: true" (yanıt z
 saniye sonra). Akış onay dalına girdi: K1 "verildi", Direktör "K1 onaylandı" oldu; 04 adımı hazır çıktı
 olmadığı için Claude'u çağırdı ve Anthropic kimliği yine reddedildi. Ret dalı sınanamadı. Yanıtın neden onay
 olarak kaydedildiği bilinmiyor (yanlış düğme ya da bağlantıyı önceden açan bir tarayıcı/posta taraması olabilir).
+
+## İ-032 · 8 Aralık 2026 · Koşu #5
+
+İ-031 raporunun altındaki yanıt düğmesinden gönderildi. Soru: "Ret dalını yeniden denemek için koşu #5'i açayım mı?"
+
+> Evet, koşu #5'i aç
+
+Bağlayıcı noktalar
+
+1. Koşu #5 hazır çıktılarla açılır; ret dalı yeniden denenir.
+
+Uygulama notu: `5:01`…`5:03` sınama kopyaları tabloya yazıldı; koşu #5 "Ret dalı sınaması 2" formdan açıldı.

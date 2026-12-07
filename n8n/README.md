@@ -53,7 +53,7 @@ durum, ozet, icerik) yazılır.
 - Koşu #4 (İ-031): kullanıcı "Geri gönder"e bastığını bildirdi, n8n yanıtı "approved: true" olarak kaydetti; neden bilinmiyor. Koşu onay dalına girdi, 04 adımında Anthropic kimliği reddedildiği için hatayla durdu. Ret dalı hâlâ sınanmadı. Koşu #3'ün Direktör satırı eski hâliyle "onay_bekliyor" kaldı.
 - n8n içindeki Claude çağrısı hâlâ sınanmadı; hazır çıktı dalı bunun yerine geçmez.
 - Çalıştırma süresi (5 dakika sınırı) ve Claude API maliyeti ölçülmedi.
-- Tablolarda sınamadan kalan kayıtlar: koşu #1 "Hat sınaması", koşu #2 "Fenerdeki robot (deneme)", koşu #3 "Son Işık (deneme)", koşu #4 "Ret dalı sınaması" ve
+- Tablolarda sınamadan kalan kayıtlar: koşu #1 "Hat sınaması", koşu #2 "Fenerdeki robot (deneme)", koşu #3 "Son Işık (deneme)", koşu #4 "Ret dalı sınaması", koşu #5 "Ret dalı sınaması 2" ve
   `agent_events` içinde `hata:deneme-1`.
 - WF-00 formunun adresi rastgele bir yoldur ve parola korumasızdır; adresi bilen koşu açabilir.
 - Notion kimliği girilince çıktılar Videolar veritabanına da yazılacak.
