@@ -854,3 +854,31 @@ Bağlayıcı noktalar
 Uygulama notu (İ-057, İ-058): kare `nano_banana_2_1` ile yeniden üretildi (iş `1ba1cfcc-1d5e-4455-9643-a4429399c92a`;
 1,5 kredi, bakiye 692,35 → 690,85). Belden yukarı, önden; yüz oranları fotoğrafa yaklaştırıldı: geniş yüz, şakaklardan
 açılan saç çizgisi, büyütülmemiş kahverengi gözler, dolu kırlı sakal ve bıyık, buğday ten. Görünüm onayı bekliyor.
+
+## İ-059 · 8 Aralık 2026 · Yine benzemiyor
+
+İkinci kare gösterilirken, tur ortasında gönderildi.
+
+> yine benzemiyor
+
+Bağlayıcı noktalar
+
+1. İkinci kare de kullanıcıya benzemiyor; onaylanmadı.
+2. Claude'un çıkarımı: farklı bir yol denenir: yeni karakter tarif etmek yerine tek yüz fotoğrafı, yüz ve kadraj
+   korunarak yalnızca görünümü 3B animasyona çevrilir (`nano_banana_2_1`, 1,5 kredi).
+
+## İ-060 · 8 Aralık 2026 · Az efekt, yüz aynı kalsın
+
+Üçüncü deneme üretilirken, tur ortasında gönderildi.
+
+> çok fazla efekt eklemeye gerek yok yüz aynı kalsın
+
+Bağlayıcı noktalar
+
+1. Karakterde ağır stilizasyon istenmiyor; yüz fotoğraftaki gibi kalır.
+2. Claude'un çıkarımı: animasyon görünümü hafif tutulur (yüz oranları, gözler, saç çizgisi değişmez); yalnızca
+   yüzey ve ışık animasyon görünümüne çekilir.
+
+Uygulama notu (İ-059, İ-060): yalnızca yüz fotoğrafı referans verilerek, yüz ve kadraj korunup yalnızca görünüm
+3B animasyona çevrildi (`nano_banana_2_1`; iş `4e08b41a-7233-44f5-a86a-69ef6cfb3ba4`; 1,5 kredi, bakiye 690,85 →
+689,35). Yakın çekim, önden; yüz hatları fotoğraftaki oranlarda, stilizasyon hafif. Görünüm onayı bekliyor.
