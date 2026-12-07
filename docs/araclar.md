@@ -17,7 +17,8 @@ Gizli bilgi içermez; anahtar, token ve şifre yalnızca n8n Credentials ekranı
 | `.env.example` | Tamam | Yalnızca anahtar adları |
 | GitHub deposu | Tamam: `golerugur/Youtube-video-otomation`, herkese açık (KR-013); `main` 7 Aralık 2026'da gönderildi | `origin` |
 | GitHub Pages | Tamam: 7 Aralık 2026'da açıldı (`main`, kök). Giriş, panel, İkinci Beyin, plan ve js/css dosyaları 200 döndü; 375 px genişlikte konsol hatası ve taşma yok (İ-022) | `https://golerugur.github.io/Youtube-video-otomation/` |
-| n8n kimlikleri | Bekliyor: Anthropic, ElevenLabs, Higgsfield, Notion, Drive kimliklerini kullanıcı girer | - |
+| n8n kimlikleri | Kısmen: 7 Aralık 2026'da listede Gmail, Google Sheets ve Anthropic var. Eksik: Notion, Google Drive, GitHub; ElevenLabs ve Higgsfield Faz 4'te gerekir | - |
+| n8n durum tabloları ve WF-80 | Tamam: dört tablo ve durum akışı 7 Aralık 2026'da kuruldu, sınandı | `n8n/README.md` |
 | Bağlantı sınamaları | MCP tarafı tamam (aşağıdaki tablo); n8n tarafı bekliyor: n8n Credentials kayıtları yok | Faz 1 çıkış koşulu |
 
 Çalıştırılmadan önce okunması gerekenler: `cinematic-3d-video/scripts/render.mjs` ve watch skill'inin dört

@@ -25,6 +25,9 @@ değişen karar yeni satırla yazılır ve eskisine atıf yapar. Kodlar `KR-` il
 | KR-015 | 7 Aralık 2026 | Ajan Paneli ve İkinci Beyin'in görünümü onaylandı. Wireframe'den dört fark kabul edildi: "son güncellenen notlar" yerine faz durumu, telefonda departman süzgeci yok, dış ağdan yazı tipi yüklenmiyor, "Yeni video başlat" ve "Notion'da incele" Faz 3'e kadar pasif. | Faz 2 çıkış koşulu; farklar raporda bildirildi | Kullanıcı (İ-019) |
 | KR-016 | 7 Aralık 2026 | S7: web sayfaları telefondan GitHub Pages ile açılır. Kaynak `main` dalının kökü; ayrı bir sayfa deposu açılmaz. Kökte `.nojekyll` ve giriş sayfası (`index.html`) durur. Pages ayarını GitHub'da kullanıcı açar. | Depo zaten herkese açık (KR-013); panel koşuyu telefondan izlemek içindir | Kullanıcı (İ-020) |
 | KR-017 | 7 Aralık 2026 | Faz 2 kapandı. GitHub Pages açıldı ve adresler sınandı (`docs/araclar.md`). Faz 3'e geçildi; ilk adım n8n Credentials kayıtlarıdır (KR-014). | Faz 2 çıkış koşulu karşılandı | Kullanıcı (İ-023) |
+| KR-018 | 7 Aralık 2026 | S2: n8n hesabı deneme sürümünde. Akışlar Starter sınırlarına göre tasarlanır (tek çalıştırma en çok 5 dakika); kota ve deneme bitiş tarihi ilk koşuda sayaçtan okunur. | Deneme bitince plan seçimi gerekir | Kullanıcı, soru formuyla |
+| KR-019 | 7 Aralık 2026 | S1: konu alanı animasyon kısa hikâye; dil Türkçe; biçim hem YouTube uzun video hem ondan kesilen dikey kısalar. Hat önce kısa videoyla sınanır. Görsel yön Faz 4 öncesinde ayrıca sorulur. | Deneme koşusunun brifi buna göre yazılır | Kullanıcı, soru formuyla |
+| KR-020 | 7 Aralık 2026 | S10: K1, K2, K3 onay istekleri e-postayla gelir (n8n'deki Gmail kimliği); Telegram kurulmaz. | Yeni kimlik gerektirmez | Kullanıcı, soru formuyla |
 
 ## Onay bekleyen kararlar
 
