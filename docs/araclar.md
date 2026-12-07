@@ -15,7 +15,7 @@ Gizli bilgi içermez; anahtar, token ve şifre yalnızca n8n Credentials ekranı
 | Hesap için ZIP (D3) | Tamam: sekiz metin skill'i `teslim/claude-hesabi-skilleri/` altında (depoya girmez) | Yüklemeyi kullanıcı yapar |
 | Notion veritabanları | Tamam: Videolar, Müzik Kütüphanesi, Referanslar | Aşağıdaki tablo |
 | `.env.example` | Tamam | Yalnızca anahtar adları |
-| GitHub deposu | Bekliyor: kullanıcı oturumu (`gh auth login`) | - |
+| GitHub deposu | Tamam: `golerugur/Youtube-video-otomation`, herkese açık (KR-013); `main` 7 Aralık 2026'da gönderildi | `origin` |
 | n8n kimlikleri | Bekliyor: Anthropic, ElevenLabs, Higgsfield, Notion, Drive kimliklerini kullanıcı girer | - |
 | Bağlantı sınamaları | Bekliyor: kimliklerden sonra, kredi harcamayan birer okuma çağrısı | Faz 1 çıkış koşulu |
 
@@ -46,8 +46,8 @@ n8n'in bu sayfaya erişebilmesi için Notion yetkilendirmesi sırasında "Video 
 | Notion | Bağlı (MCP) | Notion yetkilendirmesi (kullanıcı) | Üç veritabanı kuruldu (aşağıda "Faz 1 durumu") |
 | CapCut | Yok | Yok | API yok; masaüstü 9.9.7 kurulu, elle rötuş |
 | VS Code | Kurulu | - | |
-| git | Kurulu (2.56) | - | Yerel depo, uzak depo henüz yok |
-| GitHub | Bağlayıcı yok; CLI 2.106.1 kurulu, oturum açılmadı | Kimlik yok | Kullanıcı `gh auth login` ile oturum açar; ardından özel depo ve ilk gönderim |
+| git | Kurulu (2.56) | Git Credential Manager (kullanıcı onayladı) | `origin` = `https://github.com/golerugur/Youtube-video-otomation.git` |
+| GitHub | Bağlayıcı yok; gönderim git + Credential Manager ile. CLI 2.106.1 kurulu, CLI oturumu açık değil | n8n kimliği yok | Depo herkese açık: gönderimden önce gizli bilgi taraması zorunlu |
 | Google Drive | Bağlı | Kimlik yok | Faz 1'de eklenir |
 | Gmail, Google Sheets | Bağlı | Kimlik var | Onay e-postaları |
 | YouTube, Instagram, TikTok | - | - | Faz 6 |

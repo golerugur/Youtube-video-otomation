@@ -56,7 +56,9 @@ yeniden yüklenir: burada yazanlar sohbet geçmişinden daha güvenilirdir.
   **Kurulu değil:** uv, Docker. Sürümler ve kurulum izinleri `docs/araclar.md` içinde. Yeni programlar,
   kurulumdan önce açılmış kabuklarda PATH'e görünmeyebilir.
 - Bu oturuma bağlı servisler: n8n, Higgsfield, ElevenLabs, Notion (+ Google Drive/Sheets/Docs, Canva).
-- Bağlayıcısı olmayanlar: CapCut, GitHub (CLI kurulu, oturum açılmadı, uzak depo yok). Suno'nun resmî MCP
+- Bağlayıcısı olmayanlar: CapCut, GitHub. Uzak depo `origin` = `golerugur/Youtube-video-otomation`, **herkese
+  açık** (KR-013): her gönderimden önce gizli bilgi taraması yapılır. `gh` CLI oturumu açık değil; gönderim
+  git + Credential Manager ile çalışır. Suno'nun resmî MCP
   sunucusu var (`https://api.suno.com/mcp`, 7 Aralık 2026'da suno.com/mcp sayfasından okundu) ama bu oturuma
   bağlı değil; özel bağlayıcı olarak eklemek ve Suno hesabıyla oturum açmak kullanıcının kendi işlemidir (S5).
 - Skiller eklenti olarak değil, sabit commit'ten dosya kopyası olarak `.claude/skills/` altında durur (caveman,
