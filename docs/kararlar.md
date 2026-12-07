@@ -22,6 +22,7 @@ değişen karar yeni satırla yazılır ve eskisine atıf yapar. Kodlar `KR-` il
 | KR-012 | 7 Aralık 2026 | S3: Anthropic Console hesabı var; API anahtarını n8n Credentials ekranına kullanıcı girer. | Faz 1 çıkış koşulu | Kullanıcı, soru formuyla |
 | KR-013 | 7 Aralık 2026 | GitHub deposu `golerugur/Youtube-video-otomation` kullanıcı tarafından açıldı ve herkese açık kalır; proje bu depoya gönderilir. Plandaki "özel depo" öngörüsü bu kararla değişti. Görünür olanlar (commit e-postası, istem günlüğü, plan, araç kaydı) kullanıcıya bildirildi. Gizli bilgi kuralı (kural 5) artık herkese açık depo için de geçerlidir. | Kullanıcının tercihi | Kullanıcı (İ-010, İ-012) |
 | KR-014 | 7 Aralık 2026 | Faz 1 kapandı. Çıkış koşulundaki bağlantı sınamaları MCP bağlayıcılarıyla yapıldı (`docs/araclar.md`); n8n Credentials kayıtları Faz 3'ün ilk adımına ertelendi. Faz 2'ye geçildi. | n8n kimlikleri Faz 2'de gerekmiyor; kullanıcı MCP üzerinden devam edilmesini istedi (İ-017) | Kullanıcı (İ-018) |
+| KR-015 | 7 Aralık 2026 | Ajan Paneli ve İkinci Beyin'in görünümü onaylandı. Wireframe'den dört fark kabul edildi: "son güncellenen notlar" yerine faz durumu, telefonda departman süzgeci yok, dış ağdan yazı tipi yüklenmiyor, "Yeni video başlat" ve "Notion'da incele" Faz 3'e kadar pasif. | Faz 2 çıkış koşulu; farklar raporda bildirildi | Kullanıcı (İ-019) |
 
 ## Onay bekleyen kararlar
 
