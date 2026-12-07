@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="noindex">
+<title>Ajan Paneli · Video Otomasyon</title>
+<link rel="stylesheet" href="panel.css">
+</head>
+<body data-sekme="studyo">
+<!--
+  AJAN PANELİ
+  Dosyalar:
+    ayarlar.js        Senin ayarların: renkler, karakterler, hız, yenileme aralığı.
+    veri/demo.js      Demo senaryosu (örnek veri).
+    ../ortak/takim.js Ajan takımı; ajanlar/takim.json dosyasından türetilir, elle düzenlenmez.
+    ../ortak/hat.js   10 aşama ve 3 onay kapısı.
+    panel.css         Görünüm.   panel.js  Motor.
+  Derleme adımı yoktur: bu dosyaya çift tıklaman yeterli.
+-->
+
+<a class="atla" href="#kat">İçeriğe geç</a>
+
+<header class="hud" id="hud">
+  <b class="hud-ad" id="h-ad">AJAN PANELİ</b>
+  <span class="cip cip--dolu" id="h-video">VİDEO —</span>
+  <div class="hud-asama">
+    <span id="h-asama">AŞAMA —</span>
+    <div class="cubuk" role="progressbar" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0" id="h-ilerleme"><i id="h-cubuk"></i></div>
+  </div>
+  <span class="cip sayac" id="h-hf" title="Kalan Higgsfield kredisi">HIGGSFIELD —</span>
+  <span class="cip sayac" id="h-el" title="Kalan ElevenLabs karakteri">ELEVENLABS —</span>
+  <span class="cip sayac" id="h-sure" title="Koşunun başından beri geçen süre">SÜRE —</span>
+  <span class="rozet" id="h-kip" role="status">● DEMO</span>
+  <div class="demo-kontrol" id="demo-kontrol" aria-label="Demo denetimleri">
+    <button type="button" id="d-oynat" aria-label="Demoyu duraklat">❚❚</button>
+    <button type="button" id="d-ileri" aria-label="Bir adım ilerlet">▶❘</button>
+    <button type="button" id="d-hiz" aria-label="Demo hızı">1×</button>
+  </div>
+  <button type="button" class="dugme hud-ayar" id="h-ayar" aria-controls="ayar" aria-expanded="false">AYAR</button>
+</header>
+
+<p class="uyari-serit" id="uyari" hidden></p>
+
+<main class="duzen">
+  <section class="kutu kutu--onay" id="onay" data-sekme="studyo" aria-labelledby="onay-b">
+    <h2 id="onay-b">ONAY BEKLEYENLER</h2>
+    <div id="onay-govde"></div>
+  </section>
+
+  <section class="kutu kat" id="kat" data-sekme="studyo" aria-labelledby="kat-b">
+    <h2 id="kat-b">STÜDYO KATI</h2>
+    <div class="one-cikan" id="one-cikan" hidden></div>
+    <div class="odalar" id="odalar"></div>
+    <div class="palet" id="palet" aria-label="Durum renkleri"></div>
+  </section>
+
+  <section class="kutu gunluk" id="gunluk" data-sekme="gunluk" aria-labelledby="gunluk-b">
+    <h2 id="gunluk-b">OLAY GÜNLÜĞÜ</h2>
+    <div class="suzgec" role="group" aria-label="Günlük süzgeci">
+      <button type="button" class="cip" data-suz="tumu" aria-pressed="true">TÜMÜ</button>
+      <button type="button" class="cip" data-suz="hata" aria-pressed="false">HATA</button>
+      <button type="button" class="cip" data-suz="onay" aria-pressed="false">ONAY</button>
+      <button type="button" class="cip" data-suz="devir" aria-pressed="false">DEVİR</button>
+    </div>
+    <ol class="olaylar" id="olaylar" aria-live="polite"></ol>
+  </section>
+
+  <section class="kutu hat" id="hat" data-sekme="hat" aria-labelledby="hat-b">
+    <h2 id="hat-b">ÜRETİM HATTI</h2>
+    <ol class="hat-sira" id="hat-sira"></ol>
+    <p class="aciklama">Dolu kutu: bitti · Sarı çerçeve: sürüyor · ◆ geçilen kapı · ◇ bekleyen kapı · Aşamaya dokun, ayrıntısı açılsın.</p>
+  </section>
+
+  <section class="kutu ayar" id="ayar" data-sekme="ayar" aria-labelledby="ayar-b">
+    <div class="ayar-ust"><h2 id="ayar-b">AYAR</h2><button type="button" class="dugme kapat" id="ayar-kapat" aria-label="Ayarı kapat">✕</button></div>
+
+    <h3>Sayaçlar</h3>
+    <dl class="sayaclar" id="ayar-sayac"></dl>
+
+    <h3>Durum akışı</h3>
+    <p id="ayar-kip-metin"></p>
+    <label for="akis-adres">n8n durum akışının adresi (WF-80, Faz 3'te kurulacak)</label>
+    <input type="url" id="akis-adres" inputmode="url" autocomplete="off" spellcheck="false" placeholder="https://…">
+    <div class="sira">
+      <button type="button" class="dugme" id="akis-kaydet">KAYDET VE DENE</button>
+      <button type="button" class="dugme dugme--soluk" id="akis-sil">SİL, DEMOYA DÖN</button>
+    </div>
+    <p class="aciklama">Adres depoya yazılmaz; yalnızca bu tarayıcıda saklanır. Akışa ulaşılamazsa panel demo kipine döner ve bunu üst şeritte yazar.</p>
+
+    <h3>Görünüm</h3>
+    <label class="onay-kutu"><input type="checkbox" id="hareket-kutu"> Hareketleri göster (karakter, devir animasyonu)</label>
+    <p class="aciklama">Renkler, karakterler, demo hızı ve yenileme aralığı <code>web/ajan-paneli/ayarlar.js</code> dosyasındadır. Ajan adları ve rolleri <code>ajanlar/takim.json</code> dosyasından gelir.</p>
+
+    <h3>Bağlantılar</h3>
+    <p><a id="ib-bag" href="../ikinci-beyin/index.html">İkinci Beyin'i aç →</a></p>
+  </section>
+</main>
+
+<nav class="alt-sekme" aria-label="Bölümler">
+  <button type="button" data-git="studyo" aria-current="true">STÜDYO</button>
+  <button type="button" data-git="hat">HAT</button>
+  <button type="button" data-git="gunluk">GÜNLÜK</button>
+  <button type="button" data-git="ayar">AYAR</button>
+</nav>
+
+<div class="perde" id="perde" hidden></div>
+<aside class="cekmece" id="cekmece" role="dialog" aria-modal="true" aria-labelledby="cek-baslik" hidden>
+  <div class="cek-ust"><h2 id="cek-baslik">Ayrıntı</h2><button type="button" class="dugme kapat" id="cek-kapat" aria-label="Çekmeceyi kapat">✕</button></div>
+  <div class="cek-govde" id="cek-govde"></div>
+</aside>
+
+<div class="devir-katmani" id="devir-katmani" aria-hidden="true"></div>
+
+<noscript><p class="uyari-serit">Bu panel JavaScript ile çalışır.</p></noscript>
+
+<script src="../ortak/takim.js"></script>
+<script src="../ortak/hat.js"></script>
+<script src="ayarlar.js"></script>
+<script src="veri/demo.js"></script>
+<script src="panel.js"></script>
+</body>
+</html>

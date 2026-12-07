@@ -196,6 +196,26 @@
       "talimat": "promptlar/arsivci.md"
     }
   ],
+  "etiketler": {
+    "altyazi": "altyazı", "arsiv_kaydi": "arşiv kaydı", "asama_ciktilari": "aşama çıktıları",
+    "bilgi_notu": "bilgi notu", "bitmis_video": "bitmiş video", "bitmis_video_kaydi": "bitmiş video kaydı",
+    "brif": "brif", "capcut_elle": "CapCut (elle)", "cekim_listesi": "çekim listesi", "claude": "Claude",
+    "drive": "Google Drive", "durum_tablolari": "durum tabloları", "elevenlabs": "ElevenLabs",
+    "elevenlabs_music": "ElevenLabs Music", "fikir": "fikir", "github": "GitHub", "gmail": "Gmail",
+    "higgsfield": "Higgsfield", "is_emri": "iş emri", "kaba_kurgu": "kaba kurgu",
+    "kaba_kurgu_motoru": "kaba kurgu motoru", "kalite_raporu": "kalite raporu",
+    "kapanis_raporu": "kapanış raporu", "kapi_ozeti": "kapı özeti", "kareler": "kareler", "klipler": "klipler",
+    "kredi_tavani": "kredi tavanı", "lisans_kaydi": "lisans kaydı", "maliyet_kaydi": "maliyet kaydı",
+    "muzik_kutuphanesi": "müzik kütüphanesi", "n8n": "n8n", "notion": "Notion",
+    "ogrenme_notlari": "öğrenme notları", "ogrenme_notu": "öğrenme notu", "olcum_araci": "ölçüm aracı",
+    "onayli_model": "onaylı model", "onayli_senaryo": "onaylı senaryo", "onayli_video": "onaylı video",
+    "parca_secimi": "parça seçimi", "rotus_listesi": "rötuş listesi", "rubrik_puani": "rubrik puanı",
+    "secili_ses": "seçili ses", "senaryo": "senaryo", "ses_dosyasi": "ses dosyası",
+    "ses_muzik_brifi": "ses ve müzik brifi", "stil_kilavuzu": "stil kılavuzu",
+    "suno_kutuphanesi": "Suno kütüphanesi", "teslim_paketi": "teslim paketi", "varlik_dokumu": "varlık dökümü",
+    "web_aramasi": "web araması", "yayin_baglantisi": "yayın bağlantısı", "yayin_olcumleri": "yayın ölçümleri",
+    "yayin_paketi": "yayın paketi", "youtube": "YouTube"
+  },
   "bos_koltuk": {
     "aday": "Hareket Tasarımcısı",
     "kosul": "Faz 4'teki tek başlık kartı denemesi işe yararsa eklenir (D1)"

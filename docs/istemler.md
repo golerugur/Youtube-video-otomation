@@ -263,3 +263,15 @@ Bağlayıcı noktalar
 1. Claude, servislere MCP bağlayıcılarıyla zaten bağlıdır; iş bu bağlantılar üzerinden sürdürülür.
 2. Claude'un çıkarımı: bağlantı sınamaları n8n kimlikleri beklenmeden, oturuma bağlı MCP bağlayıcılarıyla
    yapılır. n8n bağlayıcısında kimlik oluşturma aracı olmadığı için n8n Credentials kayıtları bu yolla açılamaz.
+
+## İ-018 · 7 Aralık 2026 · Faz 1 kapanışı, Faz 2'ye geçiş
+
+Faz 1 kapanış raporunun altındaki yanıt düğmesinden gönderildi. Rapordaki öneri: Faz 1, n8n kimlikleri
+Faz 3'ün ilk adımına ertelenerek kapatılsın.
+
+> Kapat, Faz 2'ye geç
+
+Bağlayıcı noktalar
+
+1. Faz 1 kapanır; n8n Credentials kayıtları Faz 3'ün ilk adımına ertelenir.
+2. Faz 2'ye (web sayfaları) geçilir.
