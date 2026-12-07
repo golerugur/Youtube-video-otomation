@@ -666,3 +666,22 @@ Bağlayıcı noktalar
 
 Uygulama notu: çalışan Higgsfield işi yoktu; durdurulacak çağrı çıkmadı. Sekiz kare (8 kredi) hesapta duruyor,
 silinmedi. Bakiye 699,85.
+
+## İ-047 · 8 Aralık 2026 · Arabayı animasyon karakterine çevirme
+
+Sekiz fotoğrafla birlikte gönderildi: sarı, alçaltılmış, port bagajlı klasik bir Volkswagen Beetle (çimde, sokakta,
+gece; birinde motor kapağı açık ve iki kişi görünüyor). Fotoğraflar depoya eklenmedi.
+
+> arabayı animasyon karakteri haline getir
+
+Bağlayıcı noktalar
+
+1. Fotoğraflardaki araba bir animasyon karakterine dönüştürülür.
+2. Claude'un çıkarımı: İ-046'daki "farklı üretim" budur. Karakter karesi onaylı Ekonomik kademe modeliyle
+   (`seedream_5_5`, kare başına 1 kredi) ve stilize 3B görünümle üretilir; fotoğraflar referans olarak verilir.
+   İnsan görünen fotoğraf yüklenmez, gerçek plaka karaktere taşınmaz.
+
+Uygulama notu: üç fotoğraf (ön çapraz iki, arka çapraz bir) Higgsfield'a referans olarak yüklendi. `seedream_5_5`
+1k ile iki kare istendi (karakter karesi ve iki görünüşlü sayfa; tahmin kare başına 1 kredi). İkisi de Higgsfield
+tarafından "Rejected due to copyright restrictions" (`ip_detected`) durumuyla reddedildi. Kredi düşmedi; bakiye
+699,85. Karakter üretilemedi; filtreyi dolanacak yeni deneme yapılmadı, nasıl ilerleneceği kullanıcıya soruldu.
