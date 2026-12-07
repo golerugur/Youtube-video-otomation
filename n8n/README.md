@@ -45,8 +45,8 @@ durum, ozet, icerik) yazılır.
 ### Açık işler
 
 - **Engel:** n8n'deki "Anthropic account" kimliği Claude çağrısında reddediliyor (7 Aralık 2026, koşu #2).
-  Kullanıcı kimliği n8n Credentials ekranında düzeltir; ardından koşu formdan yeniden başlatılır.
-- Claude düğümü hata verince ajan durumu "calisiyor" olarak kalıyor; hata dalı eklenmeli.
+  Kullanıcı düzeltemedi ve adımın atlanmasını istedi (İ-026). Gerçek koşu sınaması kimlik çalışana kadar ertelendi.
+- Claude düğümü hata verince ajan durumu artık "hata" olur ve özet panele yazılır (düzeltme yayınlandı; gerçek koşuyla sınanmadı).
 - Alt akış hatası hem alt akış hem orkestratör için ayrı e-posta üretiyor (hata başına iki e-posta).
 - K1 e-postası, onay ve ret dalları, 04 adımı ve çift kayıt sınaması gerçek koşuyla henüz denenmedi.
 - Çalıştırma süresi (5 dakika sınırı) ve Claude API maliyeti ölçülmedi.

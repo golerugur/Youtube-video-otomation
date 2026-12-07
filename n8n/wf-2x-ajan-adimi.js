@@ -182,6 +182,7 @@ const ajan = node({
   version: 1.9,
   config: {
     name: 'Ajanı çalıştır',
+    onError: 'continueRegularOutput',
     parameters: { promptType: 'define', text: expr('{{ $json.istem }}') },
     subnodes: { model: model }
   }
@@ -197,13 +198,17 @@ const ayristir = node({
       language: 'javaScript',
       jsCode: `
 const g = $('Adımı al').first().json;
-const ham = String($input.first().json.text || '');
+const girdi = $input.first().json || {};
+const ham = String(girdi.text || '');
+const cagriHatasi = !ham && girdi.error ? String(girdi.error.message || girdi.error) : '';
 const a = ham.indexOf('{'), b = ham.lastIndexOf('}');
 let z = null;
 try { z = JSON.parse(ham.slice(a, b + 1)); } catch (e) { z = null; }
 const gecerli = z && typeof z === 'object' && ['tamam', 'geri_gonder', 'engel'].includes(z.durum);
 const durum = gecerli ? z.durum : 'hata';
-const ozet = gecerli ? String(z.ozet || '').slice(0, 200) : 'Ajan çıktısı JSON zarfına uymadı';
+const ozet = gecerli ? String(z.ozet || '').slice(0, 200)
+  : cagriHatasi ? ('Claude çağrısı başarısız: ' + cagriHatasi).slice(0, 200)
+  : 'Ajan çıktısı JSON zarfına uymadı';
 const icerik = gecerli ? JSON.stringify({ cikti: z.cikti || {}, uyarilar: z.uyarilar || [] }) : ham.slice(0, 20000);
 return [{ json: { kosu_no: g.kosu_no, asama: g.asama, kod: g.kod, durum, ozet, icerik } }];
 `

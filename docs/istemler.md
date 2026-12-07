@@ -369,3 +369,15 @@ Bağlayıcı noktalar
 
 Uygulama notu: ajan adımı akışı ve aşamalı orkestratör kuruldu. Deneme koşusu #2 formdan başlatıldı; 01
 adımında n8n'deki Anthropic kimliği reddedildi ("Authorization failed"), WF-90 hatayı yakaladı. Koşu durdu.
+
+## İ-026 · 7 Aralık 2026 · Anthropic kimliği düzelmiyor
+
+Faz 3 üçüncü ara raporunun ardından yazıldı. Rapordaki soru: "n8n'deki Anthropic kimliğini düzelttiniz mi?"
+
+> düzelmiyor atla
+
+Bağlayıcı noktalar
+
+1. n8n'deki Anthropic kimliği düzeltilememiştir.
+2. Bu adım atlanır. Claude'un çıkarımı: Claude çağrısına bağlı gerçek koşu sınaması ertelenir, kimliğe bağlı
+   olmayan işlerle devam edilir; Faz 3 çıkış koşulu bu sınama yapılmadan karşılanmış sayılmaz.

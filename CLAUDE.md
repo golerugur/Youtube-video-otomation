@@ -84,7 +84,7 @@ Fazların kapsamı, teslimatı ve çıkış koşulu `docs/plan/index.html` için
   Google Drive, GitHub) Faz 3'ün ilk adımıdır; kullanıcı girer. GitHub deposu herkese açıktır (KR-013).
 - Faz 2 — Web sayfaları: **kapandı**. Kullanıcı 7 Aralık 2026'da kapattı (İ-023; KR-017). Sayfalar GitHub Pages'te:
   `https://golerugur.github.io/Youtube-video-otomation/` (`main` kökü; depodaki her dosya bu adresten de okunur).
-- **Faz 3 — n8n çekirdek hattı:** sürüyor. İlk adım kullanıcının n8n Credentials kayıtları (KR-014). Kapsam: durum tabloları, durum akışı, orkestratör, fikirden senaryoya ve K1 onayı.
+- **Faz 3 — n8n çekirdek hattı:** sürüyor. Tablolar, WF-00, WF-10, WF-20…23 (tek ajan adımı), WF-80, WF-90 ve K1 kuruldu (`n8n/README.md`). **Engel:** n8n'deki Anthropic kimliği reddediliyor; gerçek koşu sınaması ertelendi (İ-026). Notion ve Drive kimlikleri yok; çıktılar geçici olarak `outputs` tablosunda (KR-021). Kapsam: durum tabloları, durum akışı, orkestratör, fikirden senaryoya ve K1 onayı.
   Kredi harcanmaz.
 - Faz 4 — Üretim hattı: ses, müzik, görsel; onaylı Higgsfield modeli; K2 onayı.
 - Faz 5 — Kurgu, son rötuş, kalite kontrol: CapCut teslim paketi; K3 onayı.
