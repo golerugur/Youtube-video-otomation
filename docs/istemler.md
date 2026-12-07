@@ -932,3 +932,32 @@ Uygulama notu: beşinci kare üretildi (`nano_banana_2_1`, 3:4, 1k, 896×1200; i
 1,5 kredi, bakiye 687,85 → 686,35). Tarifte yüz özellikleri madde madde kilitlendi (kafa biçimi, saç çizgisi, kaş,
 göz, burun, dudak, sakal, ten, yaş); değişen yalnızca işleme: 3B animasyon dokusu. Kadraj, açı, ifade ve balkon arka
 planı fotoğraftaki gibi. Görünüm onayı bekliyor.
+
+## İ-064 · 8 Aralık 2026 · Biraz daha animasyon
+
+Beşinci kare raporunun altındaki yanıt düğmesinden gönderildi. Soru: "Bu beşinci kareyi onaylıyor musunuz?"
+
+> Biraz daha animasyon
+
+Bağlayıcı noktalar
+
+1. Beşinci karenin yönü doğru; animasyon görünümü bir kademe artırılır.
+2. Claude'un çıkarımı: yüz kilidi (İ-063) aynen korunur, oranlar karikatürleştirilmez; yalnızca işleme daha
+   belirgin animasyon filmi görünümüne çekilir (`nano_banana_2_1`, 1,5 kredi).
+
+## İ-065 · 8 Aralık 2026 · Saçlar kıvırcık
+
+Altıncı kare üretilirken, tur ortasında gönderildi.
+
+> saçları kıvırcık yap
+
+Bağlayıcı noktalar
+
+1. Karakterin saçları kıvırcık olur.
+2. Claude'un çıkarımı: saç çizgisi, saç boyu ve kır teller korunur; yalnızca üstteki saç belirgin kıvırcık
+   buklelere çevrilir (kafe ve ayna fotoğraflarındaki gibi). Yüz kilidi değişmez (`nano_banana_2_1`, 1,5 kredi).
+
+Uygulama notu (İ-064, İ-065): altıncı kare animasyonu bir kademe artırarak üretildi (`nano_banana_2_1`; iş
+`34acae37-a463-495f-b48a-b56c782c7aec`; 1,5 kredi). Ardından yalnızca saçı değiştirilerek yedinci kare üretildi
+(iş `39449b82-3f84-43b9-88c0-e3674c69ffcb`; 1,5 kredi): üstte belirgin, kır telli kıvırcık bukleler; saç çizgisi,
+yüz, sakal, giysi ve arka plan altıncıdaki gibi. Bakiye 686,35 → 683,35. Görünüm onayı bekliyor.

@@ -1,12 +1,12 @@
 # Kullanıcının animasyon karakteri
 
 Kullanıcının kendi fotoğraflarından üretilen stilize 3B animasyon karakteri (İ-056). Vosvos'la aynı görünüm ve
-aynı kare modeli (`nano_banana_2_1`, KR-028). **Durum:** dört kare üretildi; dördüncüsü neredeyse fotoğrafın kendisi (İ-061: daha da az efekt), o da beğenilmedi (İ-062). Beşinci kare, yüz özellikleri tarifte madde madde kilitlenerek üretildi (İ-063: yüz hatları aynı, yalnızca animasyon görüntüsü); görünüm onayı bekliyor. İlk üçü: ilk ikisi benzemedi (İ-057, İ-059). Üçüncüsü yüz fotoğrafının hafif stilizasyonla animasyona çevrilmiş hâlidir (İ-060: az efekt, yüz aynı kalsın). Görünüm onayı bekliyor. Henüz adı,
+aynı kare modeli (`nano_banana_2_1`, KR-028). **Durum:** dört kare üretildi; dördüncüsü neredeyse fotoğrafın kendisi (İ-061: daha da az efekt), o da beğenilmedi (İ-062). Beşinci kare, yüz özellikleri tarifte madde madde kilitlenerek üretildi (İ-063: yüz hatları aynı, yalnızca animasyon görüntüsü). Altıncıda animasyon bir kademe artırıldı (İ-064), yedincide saç kıvırcık yapıldı (İ-065); yedinci görünüm onayı bekliyor. İlk üçü: ilk ikisi benzemedi (İ-057, İ-059). Üçüncüsü yüz fotoğrafının hafif stilizasyonla animasyona çevrilmiş hâlidir (İ-060: az efekt, yüz aynı kalsın). Görünüm onayı bekliyor. Henüz adı,
 arka/yan görünüşü ve Higgsfield elementi yok.
 
 ## Görünüm
 
-Geniş yüz, şakaklardan açılan saç çizgisi; kısa, koyu, kıvırcık, kır serpiştirilmiş saç; dolu kırlı sakal ve bıyık; kalın düz kaşlar; büyütülmemiş kahverengi gözler; buğday ten. Açık siyah fermuarlı ceket,
+Geniş yüz, şakaklardan açılan saç çizgisi; üstte belirgin kıvırcık bukleli, kır telli koyu saç (İ-065); dolu kırlı sakal ve bıyık; kalın düz kaşlar; büyütülmemiş kahverengi gözler; buğday ten. Açık siyah fermuarlı ceket,
 düz lacivert tişört, siyah pantolon. Giyside yazı ve logo yok.
 
 ## Kareler
@@ -17,7 +17,9 @@ düz lacivert tişört, siyah pantolon. Giyside yazı ve logo yok.
 | Belden yukarı, önden; yüz fotoğrafa yaklaştırıldı | `nano_banana_2_1` | 768×1376 | `1ba1cfcc-1d5e-4455-9643-a4429399c92a` | 1,5 |
 | Yakın çekim, önden; fotoğraftan stil dönüşümü, hafif stilizasyon | `nano_banana_2_1` | 768×1376 | `4e08b41a-7233-44f5-a86a-69ef6cfb3ba4` | 1,5 |
 | Yakın çekim, önden; fotoğrafa çok yakın, etki çok az | `nano_banana_2_1` | 768×1376 | `7a15250f-9bfc-4033-9e29-f62303a59d2a` | 1,5 |
-| Yakın çekim, önden; yüz kilitli, 3B animasyon dokusu (güncel aday) | `nano_banana_2_1` | 896×1200 | `5217a73c-45e7-48cb-98a8-7238bdd9d1ac` | 1,5 |
+| Yakın çekim, önden; yüz kilitli, 3B animasyon dokusu | `nano_banana_2_1` | 896×1200 | `5217a73c-45e7-48cb-98a8-7238bdd9d1ac` | 1,5 |
+| Yakın çekim, önden; yüz kilitli, animasyon bir kademe fazla | `nano_banana_2_1` | 896×1200 | `34acae37-a463-495f-b48a-b56c782c7aec` | 1,5 |
+| Altıncının kıvırcık saçlı sürümü (güncel aday) | `nano_banana_2_1` | 896×1200 | `39449b82-3f84-43b9-88c0-e3674c69ffcb` | 1,5 |
 
 ## Referanslar
 
