@@ -287,3 +287,14 @@ Bağlayıcı noktalar
 1. Ajan Paneli ve İkinci Beyin'in görünümü onaylanmıştır (Faz 2 çıkış koşulu).
 2. Claude'un çıkarımı: bu onay S7'yi (sayfaların telefondan nasıl açılacağı) ve Faz 3'e geçişi kapsamaz;
    ikisi ayrıca sorulur.
+
+## İ-020 · 7 Aralık 2026 · S7: GitHub Pages
+
+"Sayfalar telefondan GitHub Pages ile mi açılsın?" sorusuna, yanıt düğmesinden gönderildi.
+
+> Evet, GitHub Pages
+
+Bağlayıcı noktalar
+
+1. Web sayfaları telefondan GitHub Pages üzerinden açılır (plan sorusu S7 karara bağlandı).
+2. Claude'un çıkarımı: Pages ayarını GitHub'da kullanıcı açar; depo bunun için hazırlanır.

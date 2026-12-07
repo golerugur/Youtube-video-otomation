@@ -83,7 +83,8 @@ Fazların kapsamı, teslimatı ve çıkış koşulu `docs/plan/index.html` için
   MCP üzerinden yapıldı. **Faz 3'e devreden iş:** n8n Credentials kayıtları (Anthropic, ElevenLabs, Notion,
   Google Drive, GitHub) Faz 3'ün ilk adımıdır; kullanıcı girer. GitHub deposu herkese açıktır (KR-013).
 - **Faz 2 — Web sayfaları:** sürüyor. Ajan paneli (demo kipi) ve ikinci beyin yazıldı; görünüm 7 Aralık 2026'da
-  onaylandı (İ-019; KR-015). Kapanış için S7 (sayfaların telefondan nasıl açılacağı) kararı bekleniyor.
+  onaylandı (İ-019; KR-015). S7 karara bağlandı: GitHub Pages, `main` kökünden (İ-020; KR-016). Kapanış için
+  kullanıcının Pages ayarını açması ve adreslerin sınanması bekleniyor.
 - Faz 3 — n8n çekirdek hattı: durum tabloları, durum akışı, orkestratör, fikirden senaryoya ve K1 onayı.
   Kredi harcanmaz.
 - Faz 4 — Üretim hattı: ses, müzik, görsel; onaylı Higgsfield modeli; K2 onayı.
