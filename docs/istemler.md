@@ -353,3 +353,16 @@ Bağlayıcı noktalar
 
 Uygulama notu: WF-90, WF-00 ve WF-10 iskeleti n8n'de kuruldu ve yayınlandı. Deneme koşusu #1 "Hat sınaması"
 açıldı; panel GitHub Pages üzerinden canlı durumu gösterdi.
+
+## İ-025 · 7 Aralık 2026 · Notion'suz ilerleme
+
+Faz 3 ikinci ara raporunun altındaki yanıt düğmesinden gönderildi. Soru: "Notion kimliğini n8n Credentials'a
+girdiniz mi?"
+
+> Notion'suz ilerle
+
+Bağlayıcı noktalar
+
+1. Notion kimliği henüz girilmemiştir.
+2. Aşama akışları (WF-20…23) ve K1 yazılır; çıktılar geçici olarak durum tablolarına yazılır, Notion bağlantısı
+   sonra eklenir.
