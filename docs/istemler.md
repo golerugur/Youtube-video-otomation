@@ -961,3 +961,39 @@ Uygulama notu (İ-064, İ-065): altıncı kare animasyonu bir kademe artırarak 
 `34acae37-a463-495f-b48a-b56c782c7aec`; 1,5 kredi). Ardından yalnızca saçı değiştirilerek yedinci kare üretildi
 (iş `39449b82-3f84-43b9-88c0-e3674c69ffcb`; 1,5 kredi): üstte belirgin, kır telli kıvırcık bukleler; saç çizgisi,
 yüz, sakal, giysi ve arka plan altıncıdaki gibi. Bakiye 686,35 → 683,35. Görünüm onayı bekliyor.
+
+## İ-066 · 8 Aralık 2026 · Hiçbiri
+
+Yedinci kare raporunun altında yazıldı. Soru: "Kıvırcık saçlı yedinci kareyi onaylıyor musunuz?" (düğmeler:
+"Onaylıyorum", "Düzeltme var").
+
+> hiçbiri
+
+Bağlayıcı noktalar
+
+1. Üretilen karelerin hiçbiri onaylanmadı; kullanıcının karakteri için onaylı kare yok.
+2. Claude'un çıkarımı: `nano_banana_2_1` ile yedi deneme (10,5 kredi) yüzü kullanıcının istediği ölçüde
+   korumadı. Aynı yolla yeniden üretmek yerine yüzü koruyan başka yollar ücretsiz tahminle araştırılır ve
+   maliyetiyle önerilir (kural 3); onaysız üretim yapılmaz.
+
+## İ-067 · 8 Aralık 2026 · Kredi tüketmeden Nano Banana
+
+Yedi fotoğrafla birlikte, İ-066 işlenirken tur ortasında gönderildi (kafe özçekimi, iki banyo aynası özçekimi, yandan
+boy, önden boy iki kare, sağ profil). Fotoğraflar depoya eklenmedi.
+
+> bunları baz al kredi tüketmeden nano bananada üret
+
+Bağlayıcı noktalar
+
+1. Bu yedi fotoğraf esas alınır.
+2. Üretim Nano Banana ile yapılır.
+3. Kredi tüketilmez.
+4. Claude'un çıkarımı: Higgsfield hesabında Nano Banana için ücretsiz üretim hakkı yoktur (sınırsız üretim kapalı;
+   ücretsiz hak yalnızca iki "cameo" videosu). Kredisiz yol aranır; bulunamazsa kullanıcıya söylenir, kredi
+   harcayan çağrı yapılmaz. Üstsüz fotoğraflar hiçbir servise yüklenmez.
+
+Uygulama notu (İ-066, İ-067): kredi harcanmadı. Higgsfield'da Nano Banana için ücretsiz hak yok (sınırsız üretim
+kapalı, ücretsiz hak yalnızca iki "cameo" videosu). Ücretsiz tahmin: `nano_banana_pro` 2 kredi, `gpt_image_2_6`
+yüksek kalite 1,25 kredi. ElevenLabs'ta `gemini-nano-banana-2.1` var ama ElevenLabs aylık kredisinden harcar
+(kalan 130.399 / 131.000). Gerçekten kredisiz tek yol, kullanıcının Gemini uygulamasında Nano Banana'yı kendi
+hesabıyla kullanmasıdır; bunun için hazır tarif verildi. Seçim kullanıcıya soruldu.
