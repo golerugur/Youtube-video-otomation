@@ -512,3 +512,17 @@ Bağlayıcı noktalar
 Uygulama notu: ajan adımının hata yakalayıcı bağı (errorWorkflow) kaldırıldı ve yayınlandı; hata orkestratör
 üzerinden WF-90'a tek kez gider. Koşu #6 "Hata sınaması" hazır çıktı olmadan açıldı: 01 adımında Anthropic
 kimliği reddedildi, WF-90 bir kez çalıştı (önceden iki kez).
+
+## İ-036 · 8 Aralık 2026 · Çift kayıt sınaması
+
+> çift kayıt sınamasını yap
+
+Bağlayıcı noktalar
+
+1. Aynı koşu yeniden çalıştırıldığında tablolarda yinelenen satır oluşup oluşmadığı sınanır.
+
+Uygulama notu: koşu #3, orkestratörün sınama çalıştırmasıyla (tetikleyici ve K1 e-postası pinlenerek, e-posta
+gönderilmeden) yeniden çalıştırıldı. Koşu #3 için satır sayıları değişmedi: `agent_state` 5 → 5, `agent_events`
+6 → 6, `runs` 1 → 1; `outputs` içinde 01 ve 02 aşamaları birer satır. Yan bulgular: yeniden çalıştırma olay
+zamanlarını yeni zamanla değiştiriyor; `runs` tablosunda koşu numarası boş bir satır var (20:45–20:46 UTC
+arasında ajan adımı akışının n8n arayüzünden beş kez elle çalıştırılmasından).

@@ -48,7 +48,9 @@ durum, ozet, icerik) yazılır.
   Kullanıcı düzeltemedi ve adımın atlanmasını istedi (İ-026). Gerçek koşu sınaması kimlik çalışana kadar ertelendi.
 - Claude düğümü hata verince ajan durumu artık "hata" olur ve özet panele yazılır (düzeltme yayınlandı; gerçek koşuyla sınanmadı).
 - Hata başına tek e-posta (İ-035): ajan adımının hata yakalayıcı bağı kaldırıldı; koşu #6 ile sınandı, WF-90 bir kez çalıştı.
-- Koşu #3 (hazır çıktılarla, İ-027, İ-028): 01–03, K1 e-postası, onay dalı ve 04 adımı çalıştı; koşu "üretim hattı kurulmadı" emriyle 04 aşamasında duruyor. Çift kayıt sınaması henüz denenmedi.
+- Koşu #3 (hazır çıktılarla, İ-027, İ-028): 01–03, K1 e-postası, onay dalı ve 04 adımı çalıştı; koşu "üretim hattı kurulmadı" emriyle 04 aşamasında duruyor. Çift kayıt sınaması yapıldı (İ-036): koşu #3 yeniden çalıştırıldı, `agent_state`, `agent_events` ve `runs` satır sayıları değişmedi.
+- Yeniden çalıştırma olayların `zaman` alanını yeni zamanla değiştiriyor (ilk zaman kayboluyor).
+- Ajan adımı koşu numarası olmadan çalıştırılırsa `runs` tablosuna koşu numarası boş bir satır yazıyor; tabloda böyle bir satır var (akış n8n arayüzünden elle çalıştırılmış).
 - Direktör satırı K1 yanıtından sonra güncelleniyor (İ-029). Onay tarafı koşu #4, ret tarafı koşu #5 ile çalıştı.
 - Koşu #4 (İ-031): kullanıcı "Geri gönder"e bastığını bildirdi, n8n yanıtı "approved: true" olarak kaydetti; neden bilinmiyor. Koşu onay dalına girdi, 04 adımında Anthropic kimliği reddedildiği için hatayla durdu. Ret dalı koşu #5 ile sınandı (İ-033): K1 "geri_gonderildi", koşu durdu, 04 çalışmadı. Koşu #4'teki onay kaydı yinelenmedi; bağlantı taraması olasılığı zayıf ama dışlanmadı. Koşu #3'ün Direktör satırı eski hâliyle "onay_bekliyor" kaldı.
 - n8n içindeki Claude çağrısı hâlâ sınanmadı; hazır çıktı dalı bunun yerine geçmez.
