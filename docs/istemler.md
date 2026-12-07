@@ -138,3 +138,16 @@ Uygulaması: iki commit atıldı. Birincisi bu oturumun Faz 0 işidir (`CLAUDE.m
 `docs/kararlar.md`, `docs/plan/index.html` ve bu günlük). İkincisi İ-005'in başka bir oturumda üretilen
 teslimatıdır (`referanslar/below-the-surface-animasyon-rehberi.html`); dosya 6 Aralık 2026'dan beri değişmemişti
 ve içeriğine dokunulmadı. Commit'ten önce altı dosya gizli bilgi desenleri için tarandı, eşleşme çıkmadı.
+
+## İ-008 · 7 Aralık 2026 · Faz 0 onayı, Faz 1'e geçiş
+
+> faz o planını onaylıyorum faz 1 e geçelim
+
+Bağlayıcı noktalar
+
+1. Faz 0 planı onaylanmıştır.
+2. Faz 1'e geçilir.
+
+Uygulama notu (Claude'un çıkarımı): plan sayfasının 13. bölümündeki kural gereği bu kısa onay P1 ve P2'yi kapsar.
+İndirme ve kurulum içeren P3 ile P4 (D1–D5) için `CLAUDE.md` kural 6 uyarınca ad, kaynak ve boyut belirtilerek
+ayrıca teyit istenir. M1–M3 ve S7 bu onayın kapsamında değildir.

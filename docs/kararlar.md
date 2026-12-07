@@ -16,6 +16,10 @@ değişen karar yeni satırla yazılır ve eskisine atıf yapar. Kodlar `KR-` il
 | KR-006 | 6 Aralık 2026 | Yerel önizleme, kurulum gerektirmeyen PowerShell sunucusuyla yapılır (`betikler/onizleme-sunucu.ps1`, `localhost:4173`). | İ-006; Node.js ve Python kurulu değil | Kullanıcı, istemle |
 | KR-007 | 7 Aralık 2026 | On depo, entegrasyondan önce salt okunur incelendi; hiçbiri klonlanmadı, kurulmadı, çalıştırılmadı. | İ-004 ve `CLAUDE.md` kural 6 ile 8 | Claude (yöntem kararı); entegrasyon kararı bekliyor |
 | KR-008 | 7 Aralık 2026 | Üç skill deposunun (caveman, taste-skill, claude-video) bilgisayardaki pazaryeri kopyası salt okunur incelendi; hiçbir eklenti etkinleştirilmedi, hiçbir betik çalıştırılmadı. | İ-001 ve `CLAUDE.md` kural 6 ile 8 | Claude (yöntem kararı); alınma biçimi D5 ile kullanıcıda |
+| KR-009 | 7 Aralık 2026 | Faz 0 planı onaylandı: P1 (iş akışı, wireframe'ler, 14 ajan) ve P2 (faz planı). Faz 1 başladı. | İ-008 | Kullanıcı, istemle |
+| KR-010 | 7 Aralık 2026 | P3: altı program winget ile kurulur (Node.js LTS 26.14.0, GitHub CLI 2.106.1, FFmpeg Essentials 9.0.2, Python 3.12.10, yt-dlp 2026.12.06, Deno 2.9.8; 248,3 MB). uv kurulmaz. | Sürümler kurulumdan önce winget kaydıyla yeniden doğrulandı, planla aynı | Kullanıcı, soru formuyla |
+| KR-011 | 7 Aralık 2026 | P4: D1 evet, D2 evet, D3 evet, D4 kabul, D5 kabul. caveman yazım tarzı dosyası alınır (2 dosya); hiçbir eklenti açılmaz. | Plan 11. bölümdeki öneri | Kullanıcı, soru formuyla |
+| KR-012 | 7 Aralık 2026 | S3: Anthropic Console hesabı var; API anahtarını n8n Credentials ekranına kullanıcı girer. | Faz 1 çıkış koşulu | Kullanıcı, soru formuyla |
 
 ## Onay bekleyen kararlar
 
@@ -24,9 +28,9 @@ Bekleyen kararların tek kaynağı plan sayfasıdır: `docs/plan/index.html`, 01
 
 | Kod | Konu | Öneri | Durum |
 |---|---|---|---|
-| P1 | İş akışı ve wireframe'ler | 10 aşama, 3 onay kapısı, 14 ajan, iki sayfa | Bekliyor |
-| P2 | Faz planı | Yedi faz, her biri kullanıcı onayıyla kapanır | Bekliyor |
-| P3 | Kurulum izinleri | Yedi programdan ilk altısı, 248,3 MB; yedisi 263,3 MB (`docs/araclar.md`) | Bekliyor |
-| P4 | Üç skill ve on depo | Depolar: üçünü al, ikisini sonraya bırak, beşini kurma (D1–D4). Skiller: eklenti açılmaz, yalnızca seçili dosyalar kopyalanır (D5; `docs/araclar.md`) | Bekliyor |
+| P1 | İş akışı ve wireframe'ler | 10 aşama, 3 onay kapısı, 14 ajan, iki sayfa | Onaylandı (KR-009) |
+| P2 | Faz planı | Yedi faz, her biri kullanıcı onayıyla kapanır | Onaylandı (KR-009) |
+| P3 | Kurulum izinleri | Yedi programdan ilk altısı, 248,3 MB; yedisi 263,3 MB (`docs/araclar.md`) | Onaylandı: ilk altısı (KR-010) |
+| P4 | Üç skill ve on depo | Depolar: üçünü al, ikisini sonraya bırak, beşini kurma (D1–D4). Skiller: eklenti açılmaz, yalnızca seçili dosyalar kopyalanır (D5; `docs/araclar.md`) | Onaylandı (KR-011) |
 | M1–M3 | Higgsfield kademesi, karşılaştırma turu, harcama tavanı | Dengeli kademe; karşılaştırma turu 67,5 kredi; tavan video başına 150, ayda 1.000 kredi; plan sayfası 09 | Bekliyor |
 | S1–S11 | Açık sorular | Plan sayfası 12. S8, 7 Aralık 2026'da "caveman nerede kullanılsın" sorusundan "altyazısız referans videolar" sorusuna çevrildi; caveman kararı D5'e taşındı | Bekliyor |
