@@ -716,3 +716,19 @@ skill şablonundan kopyalandı, yeni indirme yok). Farlar göz, ön tampon gül�
 beyaz jant korunur; arka plakada karakter adı yazar. Zıplama, göz kırpma, kendi dönme, gece kipi var. Yerel
 önizlemede masaüstü ve 375 px genişlikte açıldı, konsol hatası yok. "Biblo" adı arka camdaki yazıdan alındı
 (Claude'un seçimi). Görünüm taslaktır; kullanıcı onayı bekliyor.
+
+## İ-050 · 8 Aralık 2026 · Taslak beğenilmedi
+
+Biblo taslağı raporunun ardından yazıldı.
+
+> alakasız olmuş
+
+Bağlayıcı noktalar
+
+1. Kodla kurulan Biblo taslağı arabaya benzemiyor; kabul edilmedi.
+2. Claude'un çıkarımı: istenen, fotoğraftaki arabanın kendisine benzeyen bir animasyon karakteridir; basit
+   geometrik model bu işi görmüyor. Fotoğrafı referans alan başka bir görsel modeli maliyetiyle önerilir.
+
+Uygulama notu: Higgsfield'daki diğer görsel modelleri incelendi. Ücretsiz tahmin (9:16, 1k, üç referans fotoğrafla):
+`nano_banana_2_1` 1,5 kredi, `gpt_image_2_6` orta kalite 1 kredi. Üretim yapılmadı; model onayı kullanıcıya soruldu
+(kural 3). Biblo taslağı `web/karakter/` altında duruyor, silinmedi.
