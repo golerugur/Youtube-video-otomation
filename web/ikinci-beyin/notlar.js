@@ -19,8 +19,8 @@ window.VO_NOTLAR = {
   fazlar: [
     { no: 0, ad: "Plan ve onay", durum: "kapandi" },
     { no: 1, ad: "Temel ve bağlantılar", durum: "kapandi" },
-    { no: 2, ad: "Web sayfaları", durum: "suruyor" },
-    { no: 3, ad: "n8n çekirdek hattı", durum: "sirada" },
+    { no: 2, ad: "Web sayfaları", durum: "kapandi" },
+    { no: 3, ad: "n8n çekirdek hattı", durum: "suruyor" },
     { no: 4, ad: "Üretim hattı", durum: "sirada" },
     { no: 5, ad: "Kurgu, son rötuş, kalite kontrol", durum: "sirada" },
     { no: 6, ad: "Yayın ve öğrenme", durum: "sirada" }

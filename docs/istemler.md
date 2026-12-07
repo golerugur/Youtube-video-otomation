@@ -327,3 +327,14 @@ Bağlayıcı noktalar
 
 Uygulama notu: `has_pages: true` göründü, ilk dağıtım birkaç dakika içinde bitti. On yedi adres 200 döndü;
 panel ve İkinci Beyin telefon genişliğinde (375 px) açıldı, konsol hatası ve yatay taşma yok.
+
+## İ-023 · 7 Aralık 2026 · Faz 2 kapanışı, Faz 3'e geçiş
+
+Pages sınama raporunun altındaki yanıt düğmesinden gönderildi.
+
+> Kapat, Faz 3'e geç
+
+Bağlayıcı noktalar
+
+1. Faz 2 kapanır.
+2. Faz 3'e (n8n çekirdek hattı) geçilir.

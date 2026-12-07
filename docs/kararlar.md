@@ -24,6 +24,7 @@ değişen karar yeni satırla yazılır ve eskisine atıf yapar. Kodlar `KR-` il
 | KR-014 | 7 Aralık 2026 | Faz 1 kapandı. Çıkış koşulundaki bağlantı sınamaları MCP bağlayıcılarıyla yapıldı (`docs/araclar.md`); n8n Credentials kayıtları Faz 3'ün ilk adımına ertelendi. Faz 2'ye geçildi. | n8n kimlikleri Faz 2'de gerekmiyor; kullanıcı MCP üzerinden devam edilmesini istedi (İ-017) | Kullanıcı (İ-018) |
 | KR-015 | 7 Aralık 2026 | Ajan Paneli ve İkinci Beyin'in görünümü onaylandı. Wireframe'den dört fark kabul edildi: "son güncellenen notlar" yerine faz durumu, telefonda departman süzgeci yok, dış ağdan yazı tipi yüklenmiyor, "Yeni video başlat" ve "Notion'da incele" Faz 3'e kadar pasif. | Faz 2 çıkış koşulu; farklar raporda bildirildi | Kullanıcı (İ-019) |
 | KR-016 | 7 Aralık 2026 | S7: web sayfaları telefondan GitHub Pages ile açılır. Kaynak `main` dalının kökü; ayrı bir sayfa deposu açılmaz. Kökte `.nojekyll` ve giriş sayfası (`index.html`) durur. Pages ayarını GitHub'da kullanıcı açar. | Depo zaten herkese açık (KR-013); panel koşuyu telefondan izlemek içindir | Kullanıcı (İ-020) |
+| KR-017 | 7 Aralık 2026 | Faz 2 kapandı. GitHub Pages açıldı ve adresler sınandı (`docs/araclar.md`). Faz 3'e geçildi; ilk adım n8n Credentials kayıtlarıdır (KR-014). | Faz 2 çıkış koşulu karşılandı | Kullanıcı (İ-023) |
 
 ## Onay bekleyen kararlar
 
