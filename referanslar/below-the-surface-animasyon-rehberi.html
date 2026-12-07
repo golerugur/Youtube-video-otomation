@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jenerik Görünmeyen Yapay Zekâ Animasyonu — Sıfırdan İleri Seviye Rehber</title>
+<style>
+  :root {
+    --bg: #f6f4ee; --panel: #ffffff; --ink: #1c2330; --soft: #5a6475; --line: #dcd8cc;
+    --blue: #2f6fd6; --yellow: #e0a100; --green: #2e8b62; --red: #c8452f; --violet: #6b55c9;
+    --code: #f0ede4; --shadow: 0 1px 2px rgba(20,30,50,.06), 0 6px 20px rgba(20,30,50,.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f141c; --panel: #171e29; --ink: #e8ecf3; --soft: #9aa6b8; --line: #2a3342;
+      --blue: #6ea4ff; --yellow: #f2c13c; --green: #58c492; --red: #f0806b; --violet: #a493f5;
+      --code: #1f2836; --shadow: none;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.65 "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif; }
+  a { color: var(--blue); }
+  .wrap { display: grid; grid-template-columns: 270px minmax(0, 1fr); max-width: 1240px; margin: 0 auto; }
+  nav { position: sticky; top: 0; align-self: start; height: 100vh; overflow-y: auto;
+    padding: 24px 18px; border-right: 1px solid var(--line); font-size: 14px; }
+  nav .brand { font-weight: 700; margin-bottom: 4px; }
+  nav .sub { color: var(--soft); font-size: 12.5px; margin-bottom: 16px; }
+  nav a { display: block; padding: 5px 8px; border-radius: 6px; color: var(--ink); text-decoration: none; }
+  nav a:hover { background: var(--code); }
+  nav .lvl { margin: 14px 0 4px; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--soft); }
+  main { padding: 36px 40px 80px; min-width: 0; }
+  header.hero { border-bottom: 1px solid var(--line); padding-bottom: 26px; margin-bottom: 30px; }
+  .kicker { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--blue); font-weight: 700; }
+  h1 { font-size: clamp(28px, 4.2vw, 42px); line-height: 1.15; margin: 8px 0 12px; letter-spacing: -.01em; }
+  h2 { font-size: 26px; line-height: 1.25; margin: 56px 0 6px; padding-top: 10px; letter-spacing: -.005em; }
+  h3 { font-size: 18.5px; margin: 30px 0 8px; }
+  h4 { font-size: 15px; margin: 18px 0 6px; color: var(--soft); text-transform: uppercase; letter-spacing: .05em; }
+  p { margin: 10px 0; max-width: 76ch; }
+  ul, ol { max-width: 76ch; padding-left: 22px; }
+  li { margin: 5px 0; }
+  .lead { font-size: 18px; color: var(--soft); max-width: 70ch; }
+  .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+  .chip { background: var(--panel); border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; font-size: 13px; }
+  .badge { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+    padding: 3px 9px; border-radius: 5px; color: #fff; vertical-align: middle; }
+  .b1 { background: var(--green); } .b2 { background: var(--blue); } .b3 { background: var(--violet); } .b4 { background: var(--red); }
+  .ts { font: 600 12.5px/1 Consolas, "Cascadia Mono", monospace; background: var(--code); border: 1px solid var(--line);
+    padding: 3px 7px; border-radius: 5px; text-decoration: none; white-space: nowrap; color: var(--ink); }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; margin: 16px 0; box-shadow: var(--shadow); }
+  .grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); margin: 16px 0; }
+  .grid .card { margin: 0; }
+  .card h3:first-child, .card h4:first-child { margin-top: 0; }
+  .note { border-left: 4px solid var(--yellow); background: var(--panel); padding: 12px 16px; border-radius: 0 10px 10px 0; margin: 16px 0; max-width: 80ch; }
+  .note.lesson { border-color: var(--green); } .note.warn { border-color: var(--red); } .note.extra { border-color: var(--violet); }
+  .note b:first-child { display: block; font-size: 12px; letter-spacing: .07em; text-transform: uppercase; color: var(--soft); margin-bottom: 2px; }
+  .tablewrap { overflow-x: auto; margin: 16px 0; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); }
+  table { border-collapse: collapse; width: 100%; font-size: 14.5px; min-width: 560px; }
+  th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--soft); background: var(--code); }
+  tr:last-child td { border-bottom: 0; }
+  pre { background: var(--code); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; overflow-x: auto;
+    font: 13.5px/1.55 Consolas, "Cascadia Mono", monospace; white-space: pre-wrap; margin: 12px 0; }
+  code { background: var(--code); padding: 1px 5px; border-radius: 4px; font: 13.5px Consolas, "Cascadia Mono", monospace; }
+  .flow { display: flex; flex-wrap: wrap; gap: 8px; align-items: stretch; margin: 18px 0; }
+  .step { flex: 1 1 150px; background: var(--panel); border: 1px solid var(--line); border-top: 4px solid var(--blue);
+    border-radius: 10px; padding: 12px 14px; font-size: 14px; }
+  .step b { display: block; margin-bottom: 2px; } .step small { color: var(--soft); display: block; }
+  .step.h { border-top-color: var(--yellow); } .step.v { border-top-color: var(--violet); } .step.a { border-top-color: var(--green); } .step.e { border-top-color: var(--red); }
+  .iter { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin: 14px 0; }
+  .iter > div { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; font-size: 14.5px; }
+  .iter .n { font: 700 12px Consolas, monospace; color: var(--blue); }
+  .iter .x { color: var(--red); font-weight: 600; } .iter .ok { color: var(--green); font-weight: 600; }
+  .check label { display: flex; gap: 10px; align-items: flex-start; padding: 6px 0; cursor: pointer; max-width: 76ch; }
+  .check input { margin-top: 5px; width: 17px; height: 17px; accent-color: var(--green); flex: none; }
+  .check input:checked + span { color: var(--soft); text-decoration: line-through; }
+  footer { margin-top: 60px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--soft); font-size: 13.5px; }
+  @media (max-width: 880px) {
+    .wrap { display: block; }
+    nav { position: static; height: auto; border-right: 0; border-bottom: 1px solid var(--line); padding: 14px 16px; }
+    nav details > summary { font-weight: 700; cursor: pointer; }
+    main { padding: 22px 16px 60px; }
+    h2 { font-size: 22px; margin-top: 44px; }
+  }
+  @media (min-width: 881px) { nav details > summary { display: none; } }
+  @media print {
+    nav { display: none; } .wrap { display: block; } main { padding: 0; }
+    .card, .step, .iter > div, .tablewrap { box-shadow: none; break-inside: avoid; }
+    body { background: #fff; color: #000; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<nav>
+  <details open>
+    <summary>İçindekiler</summary>
+    <div class="brand">Animasyon Rehberi</div>
+    <div class="sub">“Below the Surface” sahne çözümlemesi</div>
+    <a href="#kunye">Video künyesi ve özet</a>
+    <a href="#zaman">Zaman çizelgesi</a>
+    <div class="lvl">Seviye 1 · Temel</div>
+    <a href="#hibrit">1. Hibrit hat nedir?</a>
+    <a href="#araclar">2. Araçlar ve rolleri</a>
+    <a href="#sozluk">3. Kavram sözlüğü</a>
+    <div class="lvl">Seviye 2 · Tasarım</div>
+    <a href="#jennie">4. Karakter: Jennie</a>
+    <a href="#emily">5. Karakter: Emily</a>
+    <a href="#mecha">6. Araç tasarımı: Mecha</a>
+    <a href="#magara">7. Mekân: Mağara</a>
+    <div class="lvl">Seviye 3 · Hareket</div>
+    <a href="#videoref">8. Video karakter sayfası</a>
+    <a href="#propref">9. Kokpit ve aksiyon referansı</a>
+    <a href="#sahne">10. Senaryodan çekim planına</a>
+    <a href="#uretim">11. Sahneyi üretmek</a>
+    <div class="lvl">Seviye 4 · İleri</div>
+    <a href="#ses">12. Sesi düzeltmek</a>
+    <a href="#oyunculuk">13. Oyunculuğu inceltmek</a>
+    <a href="#kurgu">14. Kurgu ve son hâl</a>
+    <div class="lvl">Uygulama</div>
+    <a href="#hatalar">Hata → çözüm tablosu</a>
+    <a href="#ilkeler">12 ilke</a>
+    <a href="#sablonlar">İstem şablonları</a>
+    <a href="#alistirma">Alıştırmalar</a>
+    <a href="#kontrol">Kontrol listesi</a>
+    <a href="#otomasyon">Otomasyonumuza etkisi</a>
+    <a href="#yontem">Yöntem ve sınırlar</a>
+  </details>
+</nav>
+
+<main>
+
+<header class="hero">
+  <div class="kicker">Referans video analizi · Sıfırdan ileri seviye</div>
+  <h1>Jenerik görünmeyen yapay zekâ animasyonu nasıl yapılır?</h1>
+  <p class="lead">Higgsfield'ın “Below the Surface” kısa filminden tek bir sahnenin, fikirden 1080p son hâle kadar
+  nasıl kurulduğunu adım adım açan rehber. Videoda anlatılan her karakter tasarımı ve animasyon konusu,
+  hiç bilmeyen birinin de izleyebileceği sırayla dizildi.</p>
+  <div class="meta">
+    <span class="chip">Kaynak: <a href="https://www.youtube.com/watch?v=mu_8D93Dkik">YouTube · mu_8D93Dkik</a></span>
+    <span class="chip">Kanal: Higgsfield AI / Higgsfield Animation</span>
+    <span class="chip">Süre: 39 dk</span>
+    <span class="chip">Yayın: 24 Kasım 2026</span>
+    <span class="chip">Analiz: 6 Aralık 2026</span>
+  </div>
+</header>
+
+<!-- ======================= KÜNYE ======================= -->
+<h2 id="kunye">Video künyesi ve özet</h2>
+<p><b>Başlık:</b> How To Make AI Animation That Doesn't Look Generic (Full Breakdown). Sunucu Amina, ekibin
+yaklaşan 11 dakikalık kısa filmi <i>Below the Surface</i>'tan tek bir sahneyi baştan kurarak anlatıyor.</p>
+<p><b>Filmin konusu:</b> Jennie bir mağara kâşifi. Eve dönmektense yer altında hayatını riske atmayı seçiyor,
+çünkü gerçek hayattaki sorunlarından işe gömülerek kaçıyor. Çözümlenen sahne, ablası Emily ile yaptığı görüntülü
+arama: Emily onu eve çağırıyor, Jennie bahane üretip aramayı kapatıyor, robotu da bahanesini bozuyor
+(“Sinyal stabil.”).</p>
+
+<div class="card">
+  <h3>Videonun tek cümlelik tezi</h3>
+  <p>Yapay zekâ tek başına “jenerik” sonuç verir. Özgün görünüm, <b>her aşamada insan kararının</b> araya girmesinden
+  doğar: tasarımı sanatçı elle boyar, modelin göremediği şeyi referansla gösterirsiniz, sesi ayrı yönetirsiniz ve
+  tek bir üretime güvenmek yerine en iyi parçaları seçip kurguda birleştirirsiniz.</p>
+</div>
+
+<div class="flow">
+  <div class="step"><b>1 · Fikir ve senaryo</b><small>Claude senaryoyu inceler, istemleri yazar</small></div>
+  <div class="step"><b>2 · Görsel varlıklar</b><small>Soul 2.0 ile toplu üretim, Seedream ile birleştirme</small></div>
+  <div class="step h"><b>3 · Elle boyama</b><small>Sanatçı yüzü, kıyafeti, dokuyu yeniden çizer</small></div>
+  <div class="step v"><b>4 · Video referansları</b><small>Seedance 2.5 ile karakter ve araç “video sayfası”</small></div>
+  <div class="step v"><b>5 · Taslak sahne</b><small>480p taslak, 4'lü parti, çekim seçimi</small></div>
+  <div class="step a"><b>6 · Ses</b><small>ElevenLabs ile yönetilen replikler</small></div>
+  <div class="step v"><b>7 · Yeniden üretim</b><small>Ses girdili, çekim çekim, 1080p</small></div>
+  <div class="step e"><b>8 · Kurgu</b><small>Kırpma, tepkiye zaman tanıma</small></div>
+</div>
+
+<!-- ======================= ZAMAN ======================= -->
+<h2 id="zaman">Zaman çizelgesi</h2>
+<p>Süre damgalarına tıklayınca video o saniyeden açılır.</p>
+<div class="tablewrap"><table>
+<tr><th>Süre</th><th>Bölüm</th><th>Ne öğretiyor?</th></tr>
+<tr><td><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=0s">00:00</a></td><td>Tanıtım fragmanı</td><td>Filmin görsel dili: boyanmış doku, karanlık mağara, sıcak-soğuk renk karşıtlığı</td></tr>
+<tr><td><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=20s">00:20</a></td><td>Giriş</td><td>Kanalın amacı: zanaatı kaybetmeden yapay zekâyı animasyon hattına oturtmak</td></tr>
+<tr><td><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=80s">01:20</a></td><td>Çözümlenecek sahne</td><td>Hedefin kendisi: bitmiş arama sahnesi</td></tr>
+<tr><td><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=145s">02:25</a></td><td>Varlıklar: yeni kadro</td><td>Hibrit hattın tanımı</td></tr>
+<tr><td><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=180s">03:00</a></td><td>Jennie'nin tasarımı</td><td>Toplu üretim, yineleme, yüz ve kıyafeti ayrı seçme</td></tr>
+<tr><td><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=380s">06:20</a></td><td>Tasarımın üzerinden boyama</td><td>Paintover: jenerikliği kıran adım</td></tr>
+<tr><td><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=445s">07:25</a></td><td>Video karakter referansı</td><td>Görünüş + hareket + ses tek klipte</td></tr>
+<tr><td><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=525s">08:45</a></td><td>Kasksız Jennie</td><td>Model görmediğini bilemez: saç referansı</td></tr>
+<tr><td><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=605s">10:05</a></td><td>Mecha tasarımı</td><td>İşlevden biçime: örümcek → retro-fütüristik → böcek gövde</td></tr>
+<tr><td><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=775s">12:55</a></td><td>Kokpit görünümleri ve üretim testleri</td><td>Varlıkları hareket hâlinde test etmek</td></tr>
+<tr><td><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=910s">15:10</a></td><td>Sondaj aksiyon referansı</td><td>Mekanizmayı önceden sabitlemek</td></tr>
+<tr><td><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=970s">16:10</a></td><td>Emily'nin tasarımı</td><td>Aile benzerliği kurmak</td></tr>
+<tr><td><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=1055s">17:35</a></td><td>Mağara ortamları</td><td>Işığın anlamı, videoda bozulmayan şekiller</td></tr>
+<tr><td><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=1165s">19:25</a></td><td>Senaryodan çekim planına</td><td>Çekim listesi, oyunculuk notu, süre bütçesi</td></tr>
+<tr><td><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=1265s">21:05</a></td><td>Aramanın açılışı</td><td>Sahneyi bölmek, ek görseller, 480p taslak</td></tr>
+<tr><td><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=1460s">24:20</a></td><td>Aramanın devamı</td><td>Konuşmadan önceki küçük tepkiler</td></tr>
+<tr><td><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=1585s">26:25</a></td><td>Seedance sesleriyle ilk kurgu</td><td>Önce çekim ve tempo, sonra cila</td></tr>
+<tr><td><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=1650s">27:30</a></td><td>ElevenLabs ile sesleri düzeltmek</td><td>Özel ses ve kütüphane sesi</td></tr>
+<tr><td><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=1710s">28:30</a></td><td>Diyalog hazırlığı ve ses üretimi</td><td>Köşeli parantezli oyunculuk notları</td></tr>
+<tr><td><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=1845s">30:45</a></td><td>Yeni sesle sahneyi yeniden kurmak</td><td>Recreate düğmesi, ses-çekim eşlemesi</td></tr>
+<tr><td><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=2010s">33:30</a></td><td>Oyunculuğu çekim çekim inceltmek</td><td>Duraklamaya eylem vermek, klipten devam etmek</td></tr>
+<tr><td><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=2225s">37:05</a></td><td>Son sahne</td><td>Öncesi ve sonrası karşılaştırması</td></tr>
+<tr><td><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=2275s">37:55</a></td><td>Özet ve sıradaki</td><td>Hattın tekrarı, modelin sesi değiştirdiği gözlemi</td></tr>
+</table></div>
+
+<!-- ======================= SEVİYE 1 ======================= -->
+<h2 id="hibrit"><span class="badge b1">Seviye 1</span> 1. Hibrit hat nedir?</h2>
+<p>“Hibrit” burada şu demek: yapay zekâ hızlı seçenek üretir, <b>geleneksel animasyon zanaatı</b> ise karar verir ve
+düzeltir. Ekip bunu iki tarafın da gücünü açığa çıkarmanın anahtarı olarak tanımlıyor
+(<a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=145s">02:25</a>).</p>
+<div class="grid">
+  <div class="card"><h4>Yapay zekânın işi</h4>
+    <ul><li>Bir fikrin onlarca varyasyonunu ucuza göstermek</li><li>Seçilen parçaları tek tasarımda birleştirmek</li>
+    <li>Sabit görseli hareketlendirmek</li><li>Yazılı repliği sese çevirmek</li></ul></div>
+  <div class="card"><h4>İnsanın işi</h4>
+    <ul><li>Hikâyeye uymayanı fark etmek (“bu kıyafet uzay giysisine benziyor”)</li><li>Yüzü, kaskı, dokuyu elle yeniden çizmek</li>
+    <li>Oyunculuk notu yazmak, en iyi çekimi seçmek</li><li>Kurguda ritmi kurmak</li></ul></div>
+</div>
+<div class="note lesson"><b>Ders</b>Jeneriklik modelden değil, ilk sonucu kabul etmekten gelir. Videodaki her adımda
+bir “baktık, şu olmadı, şunu değiştirdik” anı var. Rehberin geri kalanı o anların dökümü.</div>
+
+<h2 id="araclar"><span class="badge b1">Seviye 1</span> 2. Araçlar ve rolleri</h2>
+<div class="tablewrap"><table>
+<tr><th>Araç</th><th>Videodaki rolü</th><th>Neden o?</th></tr>
+<tr><td><b>Claude</b></td><td>Senaryoyu inceler; görsel, video ve çekim planı istemlerini yazar; istemleri yeni referanslara göre günceller; senaryodan replikleri ayıklar</td><td>Ekip isteği düz cümleyle anlatır, Claude modele uygun ayrıntılı isteme çevirir. Sunucu her seferinde istemde gereken ifadelerin geçtiğini kontrol eder.</td></tr>
+<tr><td><b>Higgsfield Soul 2.0</b></td><td>Karakter sayfası, araç, mekân ve ek görsellerin (aile fotoğrafı, hastane arka planı) üretimi</td><td>“Oldukça uygun fiyatlı”; 4'lü partilerle çok fikir denenebiliyor</td></tr>
+<tr><td><b>Seedream 5.0</b></td><td>Görsel düzenleme: bir görselden yüz, diğerinden gövde ve kıyafet alıp birleştirme</td><td>Hangi görselden neyin korunacağı istemle söylenebiliyor</td></tr>
+<tr><td><b>Seedance 2.5</b></td><td>Video üretimi: karakter video sayfası, araç 360°, aksiyon referansı, sahne çekimleri. Görsel, video ve ses girdisi alıyor</td><td>Çok referanslı, diyaloglu, çok çekimli üretim; 480p taslak ve 1080p son</td></tr>
+<tr><td><b>ElevenLabs</b> (Higgsfield içinde)</td><td>Metinden konuşma; örnek sesten özel ses; kütüphane sesi</td><td>Önce ses doğru yapılır, sonra sahne o sese göre yeniden üretilir</td></tr>
+<tr><td><b>Photoshop / elle boyama</b></td><td>Paintover, mağarayı karartma, saçı elle boyama</td><td>Tasarıma imza katan adım</td></tr>
+<tr><td><b>Kurgu yazılımı</b></td><td>Seçilen parçaları kırpıp birleştirme</td><td>Videoda adı verilmiyor</td></tr>
+</table></div>
+<p>Higgsfield tarafında işlemler <b>Cinema Studio</b> ekranında yapılıyor: model seçilir, istem yapıştırılır,
+referanslar eklenir, parti boyutu ve çözünürlük ayarlanır.</p>
+
+<h2 id="sozluk"><span class="badge b1">Seviye 1</span> 3. Kavram sözlüğü</h2>
+<div class="tablewrap"><table>
+<tr><th>Kavram</th><th>Anlamı</th></tr>
+<tr><td>Karakter sayfası (character sheet)</td><td>Karakterin ön, arka ve portre görünümünü tek görselde toplayan referans. Tutarlılığın temeli.</td></tr>
+<tr><td>Parti (batch)</td><td>Aynı istemle tek seferde üretilen sonuç grubu. Videoda hep 4.</td></tr>
+<tr><td>Yineleme (iteration)</td><td>Sonuca bak, sorunu adlandır, istemi değiştir, yeniden üret.</td></tr>
+<tr><td>Paintover</td><td>Üretilen görselin üzerinden sanatçının elle boyaması ve yeniden çizmesi.</td></tr>
+<tr><td>Video karakter sayfası</td><td>Karakteri farklı açılardan, hareket ederken ve konuşurken gösteren kısa klip. Sahne üretiminde video girdisi olarak kullanılır.</td></tr>
+<tr><td>Araç/aksesuar sayfası (prop sheet)</td><td>Aynı fikrin nesne için olanı: Mecha'nın 360° dönüşü, kapağın açılması, bacakların bükülmesi.</td></tr>
+<tr><td>Numaralı referans etiketi</td><td>İstemde “görsel 1, görsel 2, ses 1” diye anılan girdiler. Etiket ile yüklenen dosya sırası eşleşmek zorunda.</td></tr>
+<tr><td>Çekim listesi (shot list)</td><td>Her çekim için replik, kamera açısı, eylem ve yaklaşık süre.</td></tr>
+<tr><td>Ara plan (cutaway)</td><td>Yüzden ayrılıp ele, kumanda paneline, fotoğrafa geçen kısa çekim.</td></tr>
+<tr><td>Taslak modu (480p draft)</td><td>Düşük çözünürlüklü, ucuz üretim. Çekim ve tempo kararları burada verilir.</td></tr>
+<tr><td>Recreate</td><td>Önceki bir üretimin istemini ve tüm girdilerini geri çağıran düğme.</td></tr>
+<tr><td>Kayıt (take)</td><td>Aynı repliğin farklı okunuşlarından her biri.</td></tr>
+</table></div>
+
+<!-- ======================= SEVİYE 2 ======================= -->
+<h2 id="jennie"><span class="badge b2">Seviye 2</span> 4. Karakter tasarımı: Jennie</h2>
+<p><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=180s">03:00</a>
+Jennie dik başlı ve bağımsız; gerçek hayattaki sorunlarını işle bastırıyor. Tasarımın her kararı bu cümleye ya da
+mağara ortamına bağlanıyor.</p>
+
+<h3>4.1 Karakter özetinden başlamak</h3>
+<p>Ekip görsele geçmeden önce kişiliği ve durumu tanımlıyor. Sonra Claude'a şunu söylüyor: ince siluet, çok geniş
+botlar, mavi saç, kıyafet tarifi ve sanat stili. Claude bunu Soul 2.0 istemine çeviriyor; sunucu kopyalamadan önce
+“ince siluet, geniş bot, mavi saç” ifadelerinin istemde gerçekten geçtiğini kontrol ediyor.</p>
+
+<h3>4.2 Üç tur yineleme</h3>
+<div class="iter">
+  <div><span class="n">TUR 1</span><br>İnce siluet, çok geniş botlar, mavi saç.<br><span class="x">Sorun:</span> Kıyafet uzay giysisine benziyor. Jennie dar yarıklardan geçecek; bu donanım fazla hantal.</div>
+  <div><span class="n">TUR 2</span><br>Geniş pantolon kalır, ekipman kemere iner, üst daralır, uzun kol, daha küçük bot, aynı boyalı stil.<br><span class="ok">Kazanım:</span> Üst ve pantolon beğenildi; yüz bu partiden seçildi.<br><span class="x">Sorun:</span> Bazılarında kısa kol var, mağarada uzun kol mantıklı.</div>
+  <div><span class="n">TUR 3</span><br>Vizörü kalkık, yuvarlak kırmızı kask eklenir (toz ve gevşek kaya). Ön, arka, portre aynı stilde.<br><span class="ok">Kazanım:</span> Kıyafet bu partiden alındı: dar üst ile geniş pantolon karşıtlığı.</div>
+</div>
+
+<h3>4.3 Tasarım kararları ve gerekçeleri</h3>
+<div class="tablewrap"><table>
+<tr><th>Karar</th><th>Gerekçe (videoda söylenen)</th><th>Tasarım ilkesi</th></tr>
+<tr><td>Mavi saç</td><td>Öne çıksın; soğuk renk üzüntüsünü ima etsin</td><td>Renk duygu taşır</td></tr>
+<tr><td>Ekipmanı kemere indirmek, üstü sadeleştirmek</td><td>Dar geçitlerden sıkışarak geçmesi gerekiyor</td><td>İşlev biçimi belirler</td></tr>
+<tr><td>Uzun kol</td><td>Mağarada çalışıyor</td><td>Ortama inandırıcılık</td></tr>
+<tr><td>Dar üst + geniş pantolon</td><td>Karşıtlık hoşlarına gitti</td><td>Siluette kontrast</td></tr>
+<tr><td>Beyaz ağırlıklı kıyafet</td><td>Karanlık mağarada seçilsin</td><td>Karakter-zemin ayrımı</td></tr>
+<tr><td>Yeşil</td><td>Doğayla bağ</td><td>Renk anlamı</td></tr>
+<tr><td>Küçük sarı ayrıntılar</td><td>İncelenen gerçek mağaracılık ekipmanından esin</td><td>Gerçek dünya araştırması</td></tr>
+<tr><td>Kask ve vizör</td><td>Toz, gevşek kaya, yüzü koruma</td><td>İşlev</td></tr>
+<tr><td>Vizör sarı ve saydam</td><td>Sarı, mavi saç ve yeşil kıyafetin yanında sıcak vurgu; saydamlık ifadeyi okunur tutar</td><td>Yüz her zaman okunmalı</td></tr>
+</table></div>
+
+<h3>4.4 Yüzü bir görselden, kıyafeti başkasından almak</h3>
+<p><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=347s">05:47</a>
+Tek bir üretimin her şeyi doğru yapmasını beklemiyorlar. Yüz 2. turdan, kıyafet 3. turdan seçiliyor ve
+<b>Seedream 5.0</b> ile birleştiriliyor. İstem şunu söylüyor: yüzü görsel 1'den, gövde ve kıyafeti görsel 2'den al,
+üç görünümde de aynı boyalı stili koru. Sonuç “üzerinde çalışılacak bir taban”.</p>
+
+<h3>4.5 Paintover: tasarımı sahiplenmek</h3>
+<p><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=380s">06:20</a>
+Sanatçı kaskı ve pantolonun bağlama kayışlarını elle çizdi, doku ekledi, ayrıntıları inceltti. Yüzler yan yana
+konduğunda sunucunun ifadesiyle “neredeyse her ayrıntı farklı”. Vizör de sıfırdan elle boyandı.</p>
+<div class="note lesson"><b>Ders</b>Üretim sonucu bir eskizdir, nihai tasarım değildir. Jeneriklikten çıkış
+tam burada: yüz ve imza parçalar (kask, kayış, vizör) insan elinden geçiyor.</div>
+<div class="note extra"><b>Ek bağlam (videoda yok, benim eklemem)</b>Sıfırdan başlayan biri için karakter tasarımının
+üç klasik sorusu: siluet tek renge boyandığında tanınıyor mu, şekil dili (yuvarlak, köşeli, sivri) kişiliği anlatıyor mu,
+renk paleti üç-dört renkle sınırlı mı? Jennie'de yanıtlar: geniş pantolon + yuvarlak kask belirgin siluet veriyor;
+yuvarlak formlar sevimli ve yaklaşılabilir; palet mavi, beyaz, yeşil ve sarı vurgu.</div>
+
+<h2 id="emily"><span class="badge b2">Seviye 2</span> 5. Karakter tasarımı: Emily</h2>
+<p><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=970s">16:10</a>
+Emily abla. Sakin ve kendinden emin görünmeli; iki kardeş akraba gibi durmalı.</p>
+<ol>
+  <li><b>İlişkiyi referansla kur.</b> Jennie'nin karakter sayfası Claude'a referans verildi; kahverengi saç, sade koyu kıyafet, aynı boyalı stil ve iki görünüm istendi.</li>
+  <li><b>Kardeşle yan yana koy.</b> Seçenekler Jennie ile karşılaştırıldı. Biri “Jennie'ye yeterince benzemiyor” diye elendi.</li>
+  <li><b>Üretmeyi bırakmayı bil.</b> Tek partinin sonuçları yan yana konunca beğenilen parçaların zaten elde olduğu görüldü: yüz birinden, gövde ve kıyafet diğerinden. Yeni parti üretilmedi.</li>
+  <li><b>Birleştir ve boya.</b> Seedream ile birleştirildi, sanatçı tek bir sayfa gibi görünene kadar üzerinden geçti.</li>
+</ol>
+<div class="note lesson"><b>Ders</b>Yaş ve karakter kıyafet ve ifadeyle anlatılıyor: Jennie renkli ve donanımlı, Emily
+sade ve koyu. Aynı stil ve benzer yüz yapısı aile bağını kuruyor, zıt palet kişilik farkını.</div>
+
+<h2 id="mecha"><span class="badge b2">Seviye 2</span> 6. Araç tasarımı: Mecha</h2>
+<p><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=605s">10:05</a>
+Mecha, Jennie'nin her işini gördüğü araç: mağarada ilerliyor, kayayı deliyor, aramalar burada yapılıyor.
+Jennie'nin tasarımına uymalı ve <b>işlevsel</b> görünmeli. Hareketi bir hayvan gibi olsun istendi; ilk esin örümcek
+(duvara tırmanır, ağ kullanır).</p>
+<div class="iter">
+  <div><span class="n">SÜRÜM 1 · Örümcek</span><br>Mavi, altı uzun bacaklı, bacaklar yukarı ve dışa bükülü; ön ve arka görünüm, düz krem zemin.<br><span class="x">Sorun:</span> Sivri bacaklar korkutucu ve itici. Jennie'nin yanına yakışmıyor.</div>
+  <div><span class="n">SÜRÜM 2 · Retro-fütüristik</span><br>Daha uzun gövde, yumuşak kıvrımlar, altta dört ince bacak, yuvarlak ayaklar; mavi ve turuncu.<br><span class="ok">Kazanım:</span> Yuvarlak paneller, özgün şekiller.<br><span class="x">Sorun:</span> Jennie'nin oturacağı yer yok.</div>
+  <div><span class="n">SÜRÜM 3 · Kokpitli</span><br>İki ön, iki arka bacak; eklemler görünür; tek koltuk ve kumandalar; kapak açık çizilir ki oturma yeri görülsün.<br><span class="ok">Seçilen:</span> Yuvarlak, böcek gövdesi; pürüzsüz paneller; eklemli bacaklar.</div>
+  <div><span class="n">PAINTOVER</span><br>Bu bir iş makinesi, yıpranmış görünmeli. Sanatçı fazla ayrıntıyı attı, kir ve aşınma ekledi.<br><span class="ok">Sonuç:</span> Sunucunun deyişiyle “daha çok bir sineğe benziyor”.</div>
+</div>
+<div class="note lesson"><b>Ders</b>Bir araç da karakterdir. “Korkutucu mu, sıcak mı?” sorusu sivri/yuvarlak şekil
+kararıyla çözülüyor; “içinde nasıl oturuyor?” sorusu ise tasarımı baştan değiştiriyor. İstemde beyaz ya da krem düz
+zemin ve ön-arka görünüm istemek, sonucu doğrudan referans sayfası yapıyor.</div>
+
+<h2 id="magara"><span class="badge b2">Seviye 2</span> 7. Mekân tasarımı: Mağara</h2>
+<p><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=1055s">17:35</a>
+Mağara, Jennie'nin kaçtığı yer. Üç turda şekil ve ışık arandı.</p>
+<div class="iter">
+  <div><span class="n">TUR 1</span><br>Geniş 16:9 kadraj, kamera zemine yakın; sol üstte ve tavanda kıvrımlı, sırtlı dev sarkıt kütlesi; zemine inen tek ışık huzmesi.<br><span class="x">Sorun:</span> Huzme gün ışığı gibi okunuyor, mağara yüzeye yakın hissediliyor. Oysa Jennie çok derinde.</div>
+  <div><span class="n">TUR 2</span><br>Huzme yok, zemin daha açık (Mecha'nın hareket alanı), salon yine büyük.<br><span class="x">Sorun:</span> Tavandaki küçük şekiller görüntüyü kalabalıklaştırıyor; videoda değişip bozulacaklarından endişe edildi.</div>
+  <div><span class="n">TUR 3</span><br>Kayalık geçit, daha iri kaya kütleleri, ileride tünel, iki yanda kaya katmanları.<br><span class="ok">Kazanım:</span> İçine bakılacak bir derinlik ve net bir yol.</div>
+  <div><span class="n">ELLE</span><br>Sanatçı Photoshop'ta sahneyi kararttı.<br><span class="ok">Sonuç:</span> Kaya şekilleri hâlâ okunuyor ama mağara çok daha karanlık ve tekinsiz.</div>
+</div>
+<div class="note lesson"><b>Ders</b>İki mekân kuralı: (1) Işık kaynağı hikâye bilgisi taşır; yanlış ışık yanlış yer
+anlatır. (2) Arka planı video için tasarlayın: küçük ve çok sayıda ayrıntı karelar arasında titrer, iri ve sade
+kütleler sabit kalır. Zeminde aracın hareket edeceği boşluğu baştan bırakın.</div>
+
+<!-- ======================= SEVİYE 3 ======================= -->
+<h2 id="videoref"><span class="badge b3">Seviye 3</span> 8. Video karakter sayfası</h2>
+<p><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=445s">07:25</a>
+Sabit karakter sayfası görünüşü sabitler ama hareketi ve sesi anlatmaz. Çözüm: karakteri farklı açılardan,
+hareket ederken ve bir replik söylerken gösteren kısa bir klip. Sahne üretiminde bu klip video girdisi olarak
+verilir ve “nasıl görünür, nasıl hareket eder, nasıl konuşur” sorularının rehberi olur.</p>
+
+<h3>8.1 Klibin içeriği</h3>
+<ul>
+  <li><b>Girdiler:</b> Jennie'nin ana tasarımı ve vizörü takılı sürümü (iki görsel).</li>
+  <li><b>Açılış:</b> göğüsten yukarı çekim; yakın planlarda gerekecek yüz ayrıntısı için.</li>
+  <li><b>Devam:</b> tam boy, 360° dönüş.</li>
+  <li><b>Eylemler:</b> kendini tanıtır (“Merhaba, benim adım Jennie”), kaskına dokunup vizörü kapatır, kaskı çıkarır.</li>
+  <li><b>Saç tarifi (sözle):</b> kısa mavi küt saç, düz kâkül, uçları hafif dışa kıvrık.</li>
+</ul>
+
+<h3>8.2 Saç sorunu: üç denemede çözüm</h3>
+<div class="iter">
+  <div><span class="n">DENEME 1</span><br>Saç yalnızca sözle tarif edildi.<br><span class="x">Sonuç:</span> Kask çıkınca saç tuhaf. Model yalnızca kasklı görsel görmüştü, saçın tamamını hiç görmedi.</div>
+  <div><span class="n">DENEME 2</span><br>Soul 2.0'da ayrı saç referansı üretildi, sanatçı fırça dokusu ekledi. <b>Yüz kapatıldı</b> ki tek yüz referansı asıl karakter sayfası olsun. Üçüncü görsel olarak eklendi.<br><span class="x">Sonuç:</span> Referans izlendi ama saç hâlâ dağınık.</div>
+  <div><span class="n">ÇÖZÜM</span><br>Sanatçı klipten ekran görüntüsü aldı ve saçı elle boyadı. Bu kare, video referansının <b>sonuna sabit görüntü olarak eklendi</b>.<br><span class="ok">Sonuç:</span> Tek referansta iki görünüm. İstemde hangi sahnede hangisinin kullanılacağı söyleniyor.</div>
+</div>
+<div class="note lesson"><b>Ders</b>Model görmediği şeyi tutarlı üretemez. Karakterin sahnede alacağı her hâl
+(kasklı, kasksız, vizörlü) için görsel referans gerekir. Üretim inat ederse en kısa yol elle düzeltmektir.</div>
+<div class="note"><b>İnce ayrıntı</b>Ek referans verirken çakışmayı önleyin: saç görselinde yüzün kapatılması,
+modelin iki farklı yüz arasında kararsız kalmasını engelliyor.</div>
+
+<h2 id="propref"><span class="badge b3">Seviye 3</span> 9. Kokpit, araç video sayfası ve aksiyon referansı</h2>
+<h3>9.1 Üretim testi</h3>
+<p><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=758s">12:38</a>
+Tasarım bitince ekip Jennie'yi Mecha'yı kullanırken görmek istedi. Varlıkları birlikte ve hareket hâlinde test
+etmek hattın ana parçası: sabit görselde fark edilmeyen sorunlar burada çıkıyor. Karakter sayfası, Mecha tasarımı ve
+mekânlar numaralı referans olarak verildi, 25 saniyelik bir test üretildi.</p>
+<p><b>Bulunan sorun:</b> Jennie kabinde otururken bacaklarına yer yok, bacaklar “kayboluyor”. Model Mecha'nın dışını
+görmüştü, kokpitin içini ve ayak boşluğunu görmemişti.</p>
+
+<h3>9.2 Kabin referansları</h3>
+<p>Kabinin <b>beş sabit görünümü tek bir video olarak</b> üretildi (zaman kazanmak için), sonra kareler ekran görüntüsü
+olarak kaydedildi: kabin içi, ayak boşluğu, kumanda paneli, Jennie otururken belden yukarı ve tam boy.</p>
+
+<h3>9.3 Araç video sayfası</h3>
+<p><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=837s">13:57</a>
+Girdi: ana Mecha tasarımı + kabin içi + ayak boşluğu. İstenen: kokpit kapağı açılsın, kamera aracın etrafında tam tur
+atsın, Mecha çömelip kalksın (bacakların bükülüşü görünsün). Ek görsellerden yalnızca kabinin içi alınsın; Jennie ve
+hologram dışarıda bırakılsın.</p>
+
+<h3>9.4 Aksiyon referansı: sondaj</h3>
+<p><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=910s">15:10</a>
+Bir önceki 360° video, tasarımı sabit tutmak için referans yapıldı; yeni istem farklı bir eylem verdi ve kamerayı
+sabitledi. 12 saniye, 16:9. Eylem baştan sona tarif edildi: içi boş matkap başları numuneyi yerden çeker, kollar
+gövdeye geri taşır, yerde iki delik kalır. Bu klip filmdeki sondajın referansı oldu ve arama sahnesinde arka plan
+sesi ve titreşim için de kullanıldı.</p>
+<div class="note lesson"><b>Ders</b>Referans zinciri kurun: sabit tasarım → 360° video → o videodan aksiyon videosu.
+Her halka bir sonrakinin tutarlılık kaynağı olur. Mekanizma (bir şey nasıl açılır, nasıl deler) sahneden önce
+çözülür, sahnede doğaçlamaya bırakılmaz.</div>
+
+<h2 id="sahne"><span class="badge b3">Seviye 3</span> 10. Senaryodan çekim planına</h2>
+<p><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=1165s">19:25</a>
+Zor bir konuşma: Jennie neden daha fazla zamana ihtiyacı olduğunu anlatmaya çalışıyor, Emily eve dönmesini istiyor.
+Hem ses hem tepki doğru olmalı.</p>
+<ol>
+  <li><b>Claude'a verilenler:</b> senaryo + ekibin kendi oyunculuk notları. “Jennie gergin, sürekli kendini açıklamaya çalışıyor. Emily yorgun ama kardeşinin dinlemesine ihtiyacı var.”</li>
+  <li><b>Çekim tarifi:</b> kardeşler arasında gidip gelen kesmeler; ellere ve kumandalara birkaç ara plan; bazen <b>dinleyen</b> kardeşte kalmak, çünkü tepkisi de önemli.</li>
+  <li><b>İstenen çıktı:</b> her çekim için replik, kamera açısı, eylem ve yaklaşık süre içeren çekim listesi.</li>
+  <li><b>İkinci geçiş:</b> kamera, ışık ve animasyon notları eklendi; sahnenin 25 saniyeye sığdırılması istendi. Claude sekiz çekime böldü; her birinin kendi kamerası, oyunculuğu ve sesi var.</li>
+</ol>
+<div class="note warn"><b>İlk deneme başarısız</b>Sekiz çekim ve tüm diyalog tek 25 saniyelik üretime sıkıştırılınca
+kelimeler değişti (model “Almanya” yerine “Avusturya” diye düzeltme bile uydurdu) ve oyunculuk istenen yere gelmedi.
+Teşhis: tek videodan çok fazla şey istendi. Çözüm: konuşmayı ikiye bölüp ayrı ayrı çalışmak.</div>
+
+<h2 id="uretim"><span class="badge b3">Seviye 3</span> 11. Sahneyi üretmek</h2>
+<h3>11.1 Eksik varlıkları tamamlamak</h3>
+<p><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=1265s">21:05</a>
+Video üretmeden önce Soul 2.0'da ek görseller yapıldı ki ayrıntıların nasıl görüneceğine önceden karar verilsin:</p>
+<ul>
+  <li>Emily'nin arkasındaki <b>hastane</b>.</li>
+  <li>Kabindeki <b>aile fotoğrafı</b>: Emily eve çağırırken Jennie'nin geride bıraktığının sessiz hatırlatıcısı. Arama ekranının hemen yanına yerleşiyor; ek görsel modele nereye koyacağını gösteriyor.</li>
+  <li><b>Arama ekranı</b> ve Emily'nin <b>rehber fotoğrafı</b> (arama çalarken görünen sabit resim).</li>
+</ul>
+
+<h3>11.2 İstemde neler var?</h3>
+<ul>
+  <li>Dört çekim. Jennie aramayı fark eder, cevaplar, açıklamaya başlar, Emily sözünü keser.</li>
+  <li>Jennie'nin gergin okuyuşu, Emily'nin kırgın ve hayal kırıklığına uğramış tonu.</li>
+  <li><b>Dinleyenin eylemi:</b> Jennie konuşurken Emily'nin ne yaptığı da yazılı, böylece repliği bitince donup kalmıyor.</li>
+  <li>Kabinde kalınıyor ama dışarıda matkap çalışıyor: sesi ve hafif titreşimi istemde.</li>
+</ul>
+
+<h3>11.3 Referans sırası</h3>
+<p>Önce Jennie'nin video referansı ve Emily'nin görseli; sonra Mecha, kabin, mağara; ardından arama ekranı ve ek
+görseller; en son sondaj videosu. İstemdeki her etiketin doğru dosyaya denk geldiği tek tek kontrol ediliyor.</p>
+
+<h3>11.4 Taslakta çalışmak, çekim seçmek</h3>
+<p>Ayar: <b>480p taslak modu, 4'lü parti</b>. Sonuçların hiçbiri baştan sona kusursuz değil; ekip her üretimden
+işine yarayan çekimi alıyor.</p>
+<div class="tablewrap"><table>
+<tr><th>Üretim</th><th>Kusur</th><th>Alınan parça</th></tr>
+<tr><td>Açılış · A</td><td>Jennie “kabul” yerine “reddet” düğmesine basıyor</td><td>Emily'nin aramada belirmesi, Jennie'nin gergin açıklaması</td></tr>
+<tr><td>Açılış · B</td><td>—</td><td>Emily'nin cevabı (okuyuş beğenildi)</td></tr>
+<tr><td>Açılış · C (uzun)</td><td>—</td><td>Jennie'nin kamera açısı; aile fotoğrafı yanında görünüyor</td></tr>
+<tr><td>Devam · A</td><td>Emily'nin tepkisi hâlâ biraz donuk</td><td>—</td></tr>
+<tr><td>Devam · B</td><td>—</td><td>Aramanın sonu, Jennie'nin tepkisi</td></tr>
+<tr><td>Devam · C</td><td>—</td><td>Robotun “Sinyal stabil” demesi ve Jennie'nin ona attığı bakış</td></tr>
+</table></div>
+<div class="note lesson"><b>Ders</b>“Tek bir çekimini beğendik diye bütün üretimi tutmak zorunda değiliz.” Üretimi
+çekim havuzu olarak görün. Tasarımda yüzü birinden, kıyafeti diğerinden almakla aynı mantık.</div>
+
+<h3>11.5 Aramanın devamı: konuşmadan önceki tepki</h3>
+<p><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=1460s">24:20</a>
+İkinci yarının istemi neredeyse tamamen oyunculuk tarifi:</p>
+<ul>
+  <li>Emily üzgün olduğu hâlde sakin kalmaya çalışıyor.</li>
+  <li>Jennie dinliyor, aşağı bakıyor, <b>elini sıkıyor</b>. Bu küçük tepkiler bir şey söylemeden <b>önce</b> gelmeli.</li>
+  <li>Üzüntüden öfkeye geçiyor, bahane uyduruyor, aramayı kapatıyor.</li>
+  <li>Koltuğa geri düşüşü <b>ağır</b> hissedilmeli.</li>
+  <li>Robot “sinyal stabil” deyince ona attığı sinirli bakış görülmeli.</li>
+  <li>Robot: Jennie'nin yanında beliren küçük turuncu hologram; arama kapanınca çıkıyor, konuşurken nabız gibi atıyor.</li>
+</ul>
+
+<h3>11.6 İlk kurgu</h3>
+<p><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=1585s">26:25</a>
+480p taslaklardan ve Seedance'in kendi sesleriyle bir kurgu yapıldı. Bu aşamanın çıktısı görüntü kalitesi değil,
+<b>karar</b>: çekimler ve tempo oturdu. Kalan sorun: sesler hâlâ yapay zekâ gibi.</p>
+
+<!-- ======================= SEVİYE 4 ======================= -->
+<h2 id="ses"><span class="badge b4">Seviye 4</span> 12. Sesi düzeltmek: ElevenLabs</h2>
+<p><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=1650s">27:30</a>
+Yöntem: önce sesleri doğru yap, sonra sahneyi o seslerle <b>yeniden üret</b>. Higgsfield'da Audio → Text to Speech →
+model menüsünden ElevenLabs.</p>
+
+<h3>12.1 Üç karakter, üç ses kaynağı</h3>
+<div class="tablewrap"><table>
+<tr><th>Karakter</th><th>Ses kaynağı</th><th>Neden</th></tr>
+<tr><td>Jennie</td><td>Özel ses: karakter referansı için yapılan ilk Seedance testlerindeki diyalogdan</td><td>O testteki ses beğenilmişti; yeni repliklerde de aynı ses olsun</td></tr>
+<tr><td>Robot</td><td>Özel ses: beğenilen bir üretimin kaydından</td><td>Üretimden üretime sesi değişiyordu</td></tr>
+<tr><td>Emily</td><td>Kütüphaneden hazır ses</td><td>Önizlemesi dinlenip seçildi</td></tr>
+</table></div>
+
+<h3>12.2 Replikleri hazırlamak</h3>
+<ol>
+  <li>Sahne senaryosu Claude'a verilir, <b>yalnızca konuşulan satırlar</b> sırayla çıkarılır.</li>
+  <li>Oyunculuk notlarını <b>sanatçılar kendileri</b> yazar: duygu, hız, nefes ve duraklama için <b>köşeli parantez</b>.</li>
+  <li>Notlar, okuyuşun değiştiği yerde <b>kelimelerin arasına</b> konur.</li>
+  <li><b>Sabit süre verilmez.</b> Video testlerinde diyalog çekim süresine sığdırılıyordu ve aceleye geliyordu. Burada nefes ve duraklamaya yer bırakılarak önce ses dinlenir.</li>
+</ol>
+<p>Jennie'nin açılış repliği için tarif: başta küçük bir nefes; gergin; Emily sözünü kesmeden hemen önce hızlanıyor.</p>
+
+<h3>12.3 Kayıt seçmek</h3>
+<ul>
+  <li>Her replik için 4'lü parti. Sonuçlar birbirine çok benzerse aynı ses ve metinle bir parti daha.</li>
+  <li>Dinlerken aranan şey somut: “gergin başlangıç ve açıklamaya çalışırken hızlanma”.</li>
+  <li>Seçilen kayıt beğeni ile işaretlenir.</li>
+  <li><b>Art arda dinleme:</b> Jennie'nin repliğinden sonra Emily'ninki çalınır. Ölçüt: “birlikte gerçekten kardeş gibi mi duyuluyorlar?”</li>
+  <li>Seçilen kayıtlar indirilir; Seedance'e ses girdisi olarak verilecek.</li>
+</ul>
+<div class="note lesson"><b>Ders</b>Ses, oyunculuğun iskeletidir. Yüz animasyonu sesi izler; ses yapaysa yüz de
+yapay kalır. Repliği süreye değil, duyguya göre üretin; süreyi sonra video ona uydursun.</div>
+
+<h2 id="oyunculuk"><span class="badge b4">Seviye 4</span> 13. Yeni sesle yeniden üretim ve oyunculuğu inceltmek</h2>
+<h3>13.1 Çalışma düzeni</h3>
+<p><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=1845s">30:45</a></p>
+<ul>
+  <li>İlk kurgudaki videolar tek tek ele alınır.</li>
+  <li><b>Recreate</b> düğmesi her videonun istemini ve girdilerini geri getirir; her şeyi yeniden eklemek gerekmez.</li>
+  <li>Kayıtlar eklenir, oyunculuk notları <b>sese uyacak şekilde</b> güncellenir.</li>
+  <li>Oyunculuk kontrol edilirken 480p taslakta kalınır (kredi tasarrufu); memnun kalınınca 1080p.</li>
+</ul>
+
+<h3>13.2 Açılış: görsel düzeltmeler + üç kayıt</h3>
+<ul>
+  <li><b>Rehber fotoğrafı değişti:</b> Emily parkta, farklı kıyafetle. Arama çalarken sabit duruyor; Jennie açınca hastanedeki Emily'ye geçiliyor ve hareket ile konuşma başlıyor. Farklı fotoğraf geçişi netleştiriyor.</li>
+  <li>Hastane görseli, Emily'nin elinde dosya olmayan bir sürümle değiştirildi.</li>
+  <li><b>Donukluk çaresi:</b> Emily dinlerken küçük baş hareketleri, göz kırpma ve ifade değişimi istendi.</li>
+  <li>Üç kayıt: Jennie'nin açıklaması, Emily'nin cevabı, Jennie'nin “iyi para veriyorlar” repliği.</li>
+  <li>Claude'a verilen: özgün istem + yeni referans görselleri + <b>hangi kaydın hangi çekime gittiğini gösteren liste</b>. Claude talimatları günceller.</li>
+  <li>Kontrol: her kayıt doğru kişiye ve doğru çekime atanmış mı? Son çekimde Emily önce konuşur, Jennie cevaplar ama kamera <b>Emily'de kalır</b>.</li>
+  <li>1080p, 4'lü parti. Yine üç üretimden parça alındı: açılış çekimi birinden, aramayı cevaplama ikincisinden, Emily'nin dinlerken canlı kaldığı üçüncüden replikler.</li>
+</ul>
+
+<h3>13.3 Klinik repliği: duraklamaya eylem vermek</h3>
+<p><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=2010s">33:30</a>
+“Almanya'da iyi bir klinik var” repliği ayrı bir yakın plan olarak yapıldı. Jennie önce aşağı bakıyor, sonra
+Emily'ye dönüyor, onaylamasını umarak. Replik bitince yüzünde bir an daha kalınıyor.</p>
+<div class="note lesson"><b>Ders</b>“Duraklama zaten kayıtta var. Biz Jennie'ye o sırada yapacak bir şey veriyoruz.”
+Sessizlik boş bırakılırsa karakter donar; bir bakış, bir yutkunma, bir el hareketi verin.</div>
+
+<h3>13.4 Emily'nin cevabı: üst üste binen konuşma</h3>
+<p>Üç kayıt: Emily'nin cevabı, Jennie'nin bahanesi, Emily'nin “Bekle, Jennie” demesi. Emily sakin kalmaya çalışıyor,
+<b>küçük gülümsemesi konuşurken soluyor</b>. Jennie dinliyor, bahaneyi söylerken bakışını kaçırıyor. Emily “Bekle,
+Jennie”ye Jennie daha konuşurken başlıyor ve arama onu kesiyor. Süre 16 saniye.</p>
+
+<h3>13.5 Klipten devam etmek</h3>
+<p><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=2112s">35:12</a>
+Emily'nin kısmı beğenildi ama Jennie'ye kesme değiştirilmek istendi. Yapılan:</p>
+<ol>
+  <li>Beğenilen Emily çekiminden <b>4 saniyelik klip</b> kaydedildi.</li>
+  <li>Recreate ile kurulum geri çağrıldı, bu klip <b>video referansı</b> olarak eklendi.</li>
+  <li>Jennie'nin karakter videosu da kaldı. Biri sahnenin nereden başladığını, diğeri yüzünü, saçını, kıyafetini veriyor.</li>
+  <li>Emily'nin ilk replikleri klipte zaten var; yeni kısım için iki kayıt eklendi (bahane, “Bekle, Jennie”).</li>
+  <li>İstem: Emily'nin klibi başta kalsın, sonra Jennie'nin yakın planına kesilsin. <b>Bağlantı görüntüde net kalsın</b>, böylece bahane uydurduğu anlaşılır.</li>
+  <li>1080p. Sonuç: bahaneden önce Jennie ile bir an, sonra Emily'yi kesip koltuğa düşüş. Tamamı kurguya alındı.</li>
+</ol>
+<p>Robotun son çekimi önceki üretimlerden biriydi; zaten çalışıyordu, olduğu gibi kaldı.</p>
+
+<h2 id="kurgu"><span class="badge b4">Seviye 4</span> 14. Kurgu ve son hâl</h2>
+<p><a class="ts" href="https://www.youtube.com/watch?v=mu_8D93Dkik&t=2225s">37:05</a>
+Her klip tutulacak kısma kırpıldı, kesmeler ayarlandı. Öncelik: kardeşlere <b>tepki verecek zaman</b> tanımak,
+özellikle ikisi de konuşmazken.</p>
+<div class="card">
+  <h3>Dürüst bir gözlem</h3>
+  <p>Seedance kayıtları her zaman olduğu gibi korumadı: bazen duraklama ekledi, bazen bir repliği biraz hızlandırdı.
+  Okuyuşu sahneye uydurmaya çalışıyor gibiydi. Ekip bütün parçayı izlediğinde bu değişiklikler işe yaradı; ama ses
+  girdisinin birebir korunacağı varsayılmamalı.</p>
+</div>
+<p>Ekip, film çıktığında tam çözümlemeyi, harcanan süre ve maliyetle birlikte paylaşacağını söylüyor. Bu videoda
+süre ve maliyet rakamı yok.</p>
+
+<!-- ======================= UYGULAMA ======================= -->
+<h2 id="hatalar">Hata → çözüm tablosu</h2>
+<p>Videoda karşılaşılan bütün sorunlar ve yapılan düzeltmeler.</p>
+<div class="tablewrap"><table>
+<tr><th>Belirti</th><th>Kök neden</th><th>Çözüm</th></tr>
+<tr><td>Kıyafet uzay giysisi gibi, hantal</td><td>İstem karakterin işini hesaba katmıyor</td><td>İşlevi tarif et: ekipman kemere, üst sade</td></tr>
+<tr><td>Hiçbir üretim hem yüzü hem kıyafeti tutturmuyor</td><td>Tek üretimden her şeyi beklemek</td><td>Parçaları seç, Seedream ile birleştir, elle boya</td></tr>
+<tr><td>Kask çıkınca saç bozuk</td><td>Model saçı hiç görmedi</td><td>Ayrı saç referansı; olmazsa elle boyanmış kare</td></tr>
+<tr><td>Ek referans yüzü değiştirebilir</td><td>İki ayrı yüz kaynağı</td><td>Ek görselde yüzü kapat</td></tr>
+<tr><td>Araç korkutucu duruyor</td><td>Sivri şekiller</td><td>Yuvarlak, retro-fütüristik formlar</td></tr>
+<tr><td>Kabinde bacaklar kayboluyor</td><td>Kokpit içi ve ayak boşluğu referansı yok</td><td>Kabin görünümleri üret, araç video sayfasına kat</td></tr>
+<tr><td>Mağara yüzeye yakın hissediliyor</td><td>Işık huzmesi gün ışığı gibi okunuyor</td><td>Huzmeyi kaldır, elle karart</td></tr>
+<tr><td>Arka plan kalabalık, videoda bozulma riski</td><td>Çok sayıda küçük şekil</td><td>İri ve sade kütleler</td></tr>
+<tr><td>Replikler değişiyor, oyunculuk zayıf</td><td>Tek üretime fazla çekim ve diyalog</td><td>Sahneyi böl</td></tr>
+<tr><td>Yanlış düğmeye basıyor</td><td>Üretim rastlantısı</td><td>O çekimi başka üretimden al</td></tr>
+<tr><td>Dinleyen karakter fotoğraf gibi donuk</td><td>İstem yalnızca konuşanı tarif ediyor</td><td>Dinleyene eylem yaz: baş hareketi, göz kırpma, ifade değişimi</td></tr>
+<tr><td>Çalan arama ile açılan arama ayırt edilmiyor</td><td>Aynı görüntü</td><td>Rehber fotoğrafını farklı mekân ve kıyafetle yap</td></tr>
+<tr><td>Sesler yapay, aceleye gelmiş</td><td>Video modeli sesi çekim süresine sıkıştırıyor</td><td>ElevenLabs'te süresiz, notlu üret; ses girdisi olarak ver</td></tr>
+<tr><td>Robotun sesi her üretimde farklı</td><td>Ses referansı yok</td><td>Beğenilen kayıttan özel ses</td></tr>
+<tr><td>Kesme yeri yanlış ama çekimin yarısı iyi</td><td>—</td><td>İyi kısmı klip olarak kaydet, video referansı yapıp devamını üret</td></tr>
+</table></div>
+
+<h2 id="ilkeler">Videodan çıkan 12 ilke</h2>
+<ol>
+  <li><b>Önce karakter cümlesi, sonra görsel.</b> Her tasarım kararı kişiliğe ya da ortama bağlanır.</li>
+  <li><b>İstemi dil modeli yazsın, siz denetleyin.</b> Kritik kelimelerin istemde geçtiğini kontrol edin.</li>
+  <li><b>Ucuz modelde partilerle keşfedin.</b> Dört seçeneği yan yana koyup karşılaştırın.</li>
+  <li><b>Her turda tek sorunu adlandırın.</b> “Olmadı” değil, “uzay giysisine benziyor”.</li>
+  <li><b>Parça seçin, birleştirin.</b> Tasarımda da, çekimde de.</li>
+  <li><b>Elle boyayın.</b> İmza parçalar ve yüz insan elinden geçsin.</li>
+  <li><b>Model görmediğini bilemez.</b> Karakterin her hâli, aracın içi, mekanizmanın işleyişi için referans üretin.</li>
+  <li><b>Varlıkları hareket hâlinde test edin.</b> Sorunlar sabit görselde saklanır.</li>
+  <li><b>Sahneyi bölün.</b> Bir üretime az iş verin.</li>
+  <li><b>Dinleyeni yönetin.</b> Tepki, replik kadar oyunculuktur.</li>
+  <li><b>Önce taslak, sonra ses, en son çözünürlük.</b> Pahalı üretime karar verilmiş çekimler gider.</li>
+  <li><b>Kurguda sessizliğe yer açın.</b></li>
+</ol>
+
+<h2 id="sablonlar">İstem şablonları</h2>
+<div class="note warn"><b>Önemli</b>Videodaki özgün istemler ekranda görünüyor ama okunaklı biçimde elde edemedim.
+Aşağıdakiler, sunucunun <b>sözle anlattığı içerikten benim yeniden kurduğum</b> şablonlardır; ekibin birebir istemleri
+değildir. Özgün istem ve varlıklar video açıklamasındaki bağlantıda:
+<a href="https://higgsfield.ai/s/below-the-surface-higgsfieldai-yDmoQW">higgsfield.ai/s/below-the-surface…</a></div>
+
+<h4>A · Claude'dan karakter sayfası istemi istemek</h4>
+<pre>Soul 2.0 için karakter sayfası istemi yaz.
+Karakter: [ad], [meslek/ortam]. Kişilik: [1 cümle].
+Siluet: [ince / geniş], öne çıkan parça: [ör. çok geniş botlar].
+Saç: [renk, kesim]. Kıyafet: [parça parça, işlev gerekçesiyle].
+Görünümler: ön, arka, portre. Zemin: düz açık renk.
+Sanat stili: [ör. boyanmış, fırça dokulu] — üç görünümde aynı.</pre>
+
+<h4>B · Yüz + kıyafet birleştirme (Seedream)</h4>
+<pre>Yüzü görsel 1'den, gövdeyi ve kıyafeti görsel 2'den al.
+Değiştir: [yalnızca şu ayrıntılar]. Koru: [geri kalan her şey].
+Ön, arka ve portre görünümlerinde aynı boyalı stili sürdür.</pre>
+
+<h4>C · Video karakter sayfası (Seedance)</h4>
+<pre>Girdiler: görsel 1 = ana tasarım, görsel 2 = [alternatif hâl], görsel 3 = [saç referansı, yüz kapalı].
+Göğüsten yukarı çekimle başla, yüz ayrıntısı net olsun.
+Sonra tam boy, 360° dönüş.
+Karakter kendini tanıtır: "[kısa replik]".
+Eylem: [ör. kaskına dokunup vizörü kapatır, sonra kaskı çıkarır].
+Kask çıkınca saç görsel 3'teki gibi; yüz ve kıyafet görsel 1'den.</pre>
+
+<h4>D · Çekim listesi</h4>
+<pre>Aşağıdaki senaryoyu çekim listesine çevir.
+Oyunculuk notları: [A karakteri: ...], [B karakteri: ...].
+Kesmeler: karakterler arasında gidip gel; ellere ve [nesne]ye ara planlar;
+bazı çekimlerde dinleyen karakterde kal.
+Her çekim için: replik, kamera açısı, eylem, yaklaşık süre.
+Toplam süre: [sn]. Tek üretime en fazla [3-4] çekim düşecek şekilde böl.</pre>
+
+<h4>E · Oyunculuk odaklı sahne istemi</h4>
+<pre>[Karakter A] konuşurken [Karakter B]: küçük baş hareketleri, göz kırpma, ifade değişimi.
+[B] cevap vermeden ÖNCE: aşağı bakar, elini sıkar.
+Duygu geçişi: [üzgün] → [öfkeli] → bahane → aramayı kapatır.
+Fiziksel ağırlık: koltuğa geri düşüşü ağır hissedilsin.
+Ortam: [arka plan sesi] ve hafif titreşim sürer.
+Ses eşlemesi: ses 1 = [kim, hangi çekim], ses 2 = [...], ses 3 = [...].</pre>
+
+<h4>F · Notlu replik (metinden konuşma)</h4>
+<pre>[küçük nefes] [gergin] Sadece son sektör kaldı kapatacak. [hızlanarak] Üç dört gün kadar, sonra—</pre>
+<p>Köşeli parantez içindeki etiketlerin hangilerinin desteklendiği kullanılan ses modeline göre değişir; kendi
+modelinizde deneyerek doğrulayın.</p>
+
+<h2 id="alistirma">Alıştırmalar: sıfırdan ileri seviyeye</h2>
+<div class="grid">
+  <div class="card"><span class="badge b1">Seviye 1</span>
+    <h3>Karakter cümlesi</h3>
+    <p>Bir karakter için tek cümle yazın: kim, nerede çalışıyor, neyden kaçıyor. Üç tasarım kararı ve her birinin
+    gerekçesini listeleyin. Henüz hiçbir şey üretmeyin.</p></div>
+  <div class="card"><span class="badge b2">Seviye 2</span>
+    <h3>Üç tur, bir sayfa</h3>
+    <p>Üç parti üretin. Her turdan sonra tek bir sorunu yazıyla adlandırın. Yüzü bir sonuçtan, kıyafeti diğerinden
+    seçip birleştirin. En az bir parçayı elle değiştirin.</p></div>
+  <div class="card"><span class="badge b2">Seviye 2</span>
+    <h3>Mekânda ışık testi</h3>
+    <p>Aynı mekânı iki ışıkla üretin. Hangisinin hikâyeyi yanlış anlattığını bir cümleyle açıklayın. Küçük ayrıntıları
+    iri kütlelerle değiştirip tekrar deneyin.</p></div>
+  <div class="card"><span class="badge b3">Seviye 3</span>
+    <h3>Video karakter sayfası</h3>
+    <p>Yakın plan + 360° + tek replik + bir eylem içeren klip üretin. Bozulan ilk şeyi bulun ve o şey için ayrı bir
+    referans hazırlayıp yeniden deneyin.</p></div>
+  <div class="card"><span class="badge b3">Seviye 3</span>
+    <h3>İki kişilik sahne</h3>
+    <p>Dört replikli bir konuşmayı çekim listesine dökün. Taslak çözünürlükte 4'lü parti üretin ve en az iki farklı
+    üretimden parça alarak kurgulayın.</p></div>
+  <div class="card"><span class="badge b4">Seviye 4</span>
+    <h3>Ses önce</h3>
+    <p>Aynı sahnenin repliklerini notlu olarak ayrı üretin, kayıt seçin, sahneyi ses girdisiyle yeniden kurun.
+    İlk kurgu ile yan yana izleyip farkı üç maddeyle yazın.</p></div>
+  <div class="card"><span class="badge b4">Seviye 4</span>
+    <h3>Sessizliği yönetmek</h3>
+    <p>Bir replikten sonra iki saniyelik duraklama bırakın ve karaktere o sürede yapacak tek bir eylem yazın.
+    Eylemli ve eylemsiz sürümü karşılaştırın.</p></div>
+</div>
+
+<h2 id="kontrol">Kontrol listesi</h2>
+<p>İşaretler bu tarayıcıda saklanır.</p>
+<div class="check" id="checks">
+  <h4>Tasarım</h4>
+  <label><input type="checkbox"><span>Karakter cümlesi yazıldı; her tasarım kararının gerekçesi var</span></label>
+  <label><input type="checkbox"><span>İstemde kritik ifadeler (siluet, renk, stil, görünümler) kontrol edildi</span></label>
+  <label><input type="checkbox"><span>En az iki parti karşılaştırıldı; her turda sorun adlandırıldı</span></label>
+  <label><input type="checkbox"><span>Yüz ve kıyafet seçildi, birleştirildi</span></label>
+  <label><input type="checkbox"><span>Paintover yapıldı: yüz ve imza parçalar elden geçti</span></label>
+  <label><input type="checkbox"><span>İlişkili karakterler yan yana kondu, benzerlik ve fark doğrulandı</span></label>
+  <label><input type="checkbox"><span>Araç: işlev, oturma düzeni, iç mekân çözüldü</span></label>
+  <label><input type="checkbox"><span>Mekân: ışık hikâyeyle tutarlı, şekiller video için yeterince iri</span></label>
+  <h4>Referanslar</h4>
+  <label><input type="checkbox"><span>Video karakter sayfası: yakın plan, 360°, replik, eylem</span></label>
+  <label><input type="checkbox"><span>Karakterin her hâli için görsel referans var</span></label>
+  <label><input type="checkbox"><span>Araç video sayfası ve aksiyon referansı hazır</span></label>
+  <label><input type="checkbox"><span>Karakter + araç + mekân birlikte hareket testinden geçti</span></label>
+  <h4>Sahne</h4>
+  <label><input type="checkbox"><span>Çekim listesi: replik, açı, eylem, süre</span></label>
+  <label><input type="checkbox"><span>Sahne, üretim başına az çekim düşecek şekilde bölündü</span></label>
+  <label><input type="checkbox"><span>Ek görseller (ekran, fotoğraf, arka plan) önceden üretildi</span></label>
+  <label><input type="checkbox"><span>Referans etiketleri ile dosya sırası eşleşiyor</span></label>
+  <label><input type="checkbox"><span>Dinleyen karakterin eylemi yazıldı</span></label>
+  <label><input type="checkbox"><span>Taslak çözünürlükte çekimler ve tempo kararlaştırıldı</span></label>
+  <h4>Ses ve son hâl</h4>
+  <label><input type="checkbox"><span>Her karakterin ses kaynağı sabit (özel ses ya da kütüphane)</span></label>
+  <label><input type="checkbox"><span>Replikler notlu ve süresiz üretildi; kayıtlar art arda dinlenip seçildi</span></label>
+  <label><input type="checkbox"><span>Ses-çekim eşleme listesi isteme işlendi ve kontrol edildi</span></label>
+  <label><input type="checkbox"><span>Duraklamalara eylem verildi</span></label>
+  <label><input type="checkbox"><span>Yalnızca seçilen çekimler yüksek çözünürlükte üretildi</span></label>
+  <label><input type="checkbox"><span>Kurguda tepkilere zaman tanındı; modelin sesi değiştirip değiştirmediği dinlendi</span></label>
+</div>
+
+<h2 id="otomasyon">Otomasyonumuza etkisi</h2>
+<p>Bu bölüm videoda yok; analizin video-otomasyon projesine nasıl bağlandığına dair notlarım. Karar değil, öneridir.</p>
+<div class="tablewrap"><table>
+<tr><th>Videodaki adım</th><th>Hattımızdaki karşılığı</th><th>Not</th></tr>
+<tr><td>Claude istem yazıyor, insan denetliyor</td><td>Senaryo ve strateji ajanları</td><td>İstem üretimi otomatikleşir; “kritik ifade kontrolü” kalite kontrol ajanına kural olarak yazılabilir</td></tr>
+<tr><td>Elle paintover, çekim seçimi, kayıt seçimi</td><td>K1 / K2 / K3 onay kapıları</td><td>Videonun gösterdiği: kalite insan seçiminden geliyor. Bu adımlar otomasyonda atlanamaz, onay kapısına dönüşür</td></tr>
+<tr><td>480p taslak → karar → 1080p</td><td>Üretim hattında iki aşamalı üretim</td><td>Kredi tüketimini doğrudan düşüren düzen</td></tr>
+<tr><td>Ses önce, sonra yeniden üretim</td><td>Ses aşamasının görselden önce gelmesi</td><td>ElevenLabs bağlayıcımız mevcut; aşama sırası plan paketinde buna göre gözden geçirilebilir</td></tr>
+<tr><td>Soul 2.0, Seedream 5.0, Seedance 2.5</td><td>Higgsfield model önerisi</td><td>Model seçimi hâlâ onayınıza tabi. Bu video yalnızca ekibin hangi modeli hangi işte kullandığını gösteriyor; kredi maliyeti ayrıca tahmin edilecek</td></tr>
+</table></div>
+
+<h2 id="yontem">Yöntem ve sınırlar</h2>
+<ul>
+  <li>Analiz, videonun <b>otomatik oluşturulmuş İngilizce altyazısının tamamı</b> (39 dakika), bölüm başlıkları, açıklama metni ve videodan alınan <b>on kadar düşük çözünürlüklü kare</b> üzerinden yapıldı. Video baştan sona kare kare izlenmedi.</li>
+  <li>Otomatik altyazı araç adlarını bozuk yazıyor (“Cedance”, “Cream”, “11 laps”, “Hicksfield”). Bunlar açıklama metnine dayanarak Seedance 2.5, Seedream 5.0, ElevenLabs ve Higgsfield olarak düzeltildi. “Seedream 5.0” adı açıklamada geçmiyor; altyazıdan çıkarımdır.</li>
+  <li>Karakter adı bölüm başlıklarındaki yazımla “Jennie” olarak kullanıldı.</li>
+  <li>Ekrandaki istem metinleri okunamadı; şablonlar anlatımdan yeniden kuruldu ve öyle etiketlendi.</li>
+  <li>Emily için seçilen kütüphane sesinin adı altyazıda anlaşılır değil.</li>
+  <li>“Ek bağlam” ve “Otomasyonumuza etkisi” kutuları videoda yer almaz; benim eklememdir.</li>
+</ul>
+
+<footer>
+  Kaynak: Higgsfield AI, “How To Make AI Animation That Doesn't Look Generic (Full Breakdown)”, YouTube, 24 Kasım 2026.
+  Bu belge videonun Türkçe çözümlemesi ve çalışma rehberidir; videodaki anlatım özetlenmiş, kelimesi kelimesine
+  çevrilmemiştir. Hazırlanma tarihi: 6 Aralık 2026.
+</footer>
+
+</main>
+</div>
+
+<script>
+  // Kontrol listesi işaretlerini bu tarayıcıda sakla
+  (function () {
+    var KEY = 'bts-rehber-kontrol';
+    var boxes = document.querySelectorAll('#checks input[type=checkbox]');
+    var saved = {};
+    try { saved = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) {}
+    boxes.forEach(function (b, i) {
+      b.checked = !!saved[i];
+      b.addEventListener('change', function () {
+        saved[i] = b.checked;
+        try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (e) {}
+      });
+    });
+    // Mobilde içindekiler kapalı başlasın
+    if (window.matchMedia('(max-width: 880px)').matches) {
+      document.querySelector('nav details').removeAttribute('open');
+    }
+  })();
+</script>
+</body>
+</html>
