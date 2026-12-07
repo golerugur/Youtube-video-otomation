@@ -580,3 +580,17 @@ Uygulama notu: `runs` tablosu boş (6 → 0), panel boş durum gösteriyor. Diğ
 19, `agent_events` 32, `outputs` 13 satır. Risk: yeni koşular #1'den başlar; eski `outputs` satırları (3:, 4:,
 5: anahtarlı) aynı numaralı yeni koşularda hazır çıktı sayılır, eski ajan durumları ve olayları da yeni koşulara
 karışır.
+
+## İ-041 · 8 Aralık 2026 · Üç tablo boşaltıldı, denetim
+
+İ-040 raporunun altındaki yanıt düğmesinden gönderildi. Soru: "Kalan üç tabloyu (agent_state, agent_events,
+outputs) da boşalttınız mı?"
+
+> Boşalttım, kontrol et
+
+Bağlayıcı noktalar
+
+1. Kullanıcı kalan üç tabloyu boşalttığını bildirir; tablolar denetlenir.
+
+Uygulama notu: beş tablo da boş (`runs`, `agent_state`, `agent_events`, `outputs`, `jobs`); panel boş durum
+gösteriyor. Koşu #3 "Son Işık" çıktıları tabloyla birlikte silindi; depoda dosya kopyası yok.

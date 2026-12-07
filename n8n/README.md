@@ -55,6 +55,6 @@ durum, ozet, icerik) yazılır.
 - Koşu #4 (İ-031): kullanıcı "Geri gönder"e bastığını bildirdi, n8n yanıtı "approved: true" olarak kaydetti; neden bilinmiyor. Koşu onay dalına girdi, 04 adımında Anthropic kimliği reddedildiği için hatayla durdu. Ret dalı koşu #5 ile sınandı (İ-033): K1 "geri_gonderildi", koşu durdu, 04 çalışmadı. Koşu #4'teki onay kaydı yinelenmedi; bağlantı taraması olasılığı zayıf ama dışlanmadı. Koşu #3'ün Direktör satırı eski hâliyle "onay_bekliyor" kaldı.
 - n8n içindeki Claude çağrısı hâlâ sınanmadı; hazır çıktı dalı bunun yerine geçmez.
 - Çalıştırma süresi (5 dakika sınırı) ve Claude API maliyeti ölçülmedi.
-- Sınama kayıtları (İ-040, 8 Aralık 2026): `runs` boşaltıldı; `agent_state` (19), `agent_events` (32) ve `outputs` (13) hâlâ dolu. **Risk:** koşu numarası `runs` tablosundan türediği için yeni koşular #1'den başlar; eski `outputs` satırları aynı numaralı yeni koşuda hazır çıktı sayılır (3., 4., 5. koşu), eski durum ve olaylar da yeni koşulara karışır. Üç tablo boşaltılmadan yeni koşu açılmamalı.
+- Sınama kayıtları temizlendi (İ-041, 8 Aralık 2026): beş tablo da boş; sıradaki koşu #1 olarak açılır. Koşu #3 "Son Işık" çıktıları tabloyla birlikte silindi.
 - WF-00 formunun adresi rastgele bir yoldur ve parola korumasızdır; adresi bilen koşu açabilir.
 - Notion kimliği girilince çıktılar Videolar veritabanına da yazılacak.
