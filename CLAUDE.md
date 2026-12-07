@@ -43,7 +43,7 @@ yeniden yüklenir: burada yazanlar sohbet geçmişinden daha güvenilirdir.
 | `web/ikinci-beyin/` | "İkinci beyin": sekiz bölüm, mobil uyumlu. Elle yazılan içerik `notlar.js` içinde; ajanlar ve kararlar `web/ortak/` üzerinden gelir |
 | `web/ajan-paneli/` | Pixel görünümlü ajan paneli. Kullanıcı ayarları `ayarlar.js`, demo senaryosu `veri/demo.js`; canlı veri Faz 3'te bağlanır |
 | `web/ortak/` | Sayfaların ortak verisi: `takim.js` ve `kararlar.js` türetilir (elle düzenlenmez), `hat.js` 10 aşama ve 3 kapıdır |
-| `web/karakter/` | "Biblo": sarı klasik arabanın Three.js ile kodla kurulmuş karakter taslağı. Ayarlar `karakter.js` başında; Three.js kopyası `vendor/` altında |
+| `web/karakter/` | "Biblo": Three.js ile kodla kurulmuş ilk karakter taslağı; beğenilmedi, onaylı karakter `referanslar/vosvos.md` içindedir. Ayarlar `karakter.js` başında; Three.js kopyası `vendor/` altında |
 | `betikler/web-verisi-turet.ps1` | `ajanlar/takim.json` + talimatlar + `docs/kararlar.md` → `web/ortak/`. Takım ya da karar değişince çalıştırılır |
 | `n8n/` | n8n workflow kaynak kodları ve kurulum notları |
 | `referanslar/` | İzlenen YouTube / Instagram / TikTok videolarının analiz notları |
@@ -92,7 +92,8 @@ Fazların kapsamı, teslimatı ve çıkış koşulu `docs/plan/index.html` için
   süre ve maliyet. **Faz 4'e devreden:** ajan çıktıları şimdilik Claude Code alt ajanlarıyla üretilip `outputs`
   tablosuna yazılır; Notion ve Drive kimlikleri yok (KR-021). Tablolar boş; örnek çıktı
   `referanslar/son-isik-kosu-3.md`. Faz 4'e geçiş onayı verilmedi.
-- **Faz 4 — Üretim hattı:** sürüyor (İ-044; KR-023). Kararlar: Higgsfield Ekonomik kademe (`seedance_2_0_mini` 720p video, `seedream_5_5` 1k kare), karşılaştırma turu yok, tavan video başına 80 ve ayda 600 kredi (KR-024, KR-025); görsel stil stilize 3B (KR-026). Son Işık'ın sekiz karesi üretildi (8 kredi, bakiye 699,85; iş kimlikleri `referanslar/son-isik-kosu-3.md`); Kullanıcı Son Işık'ı durdurdu (İ-046): K2 verilmedi, klip üretilmedi; yeni üretim kullanıcının sarı klasik arabasının animasyon karakteri (İ-047). Üç kare denemesini (ikisi fotoğraflı, biri yalnızca metin; İ-048) Higgsfield telif filtresi reddetti (`ip_detected`). Bunun üzerine karakter kodla kuruldu (İ-049): `web/karakter/` altında Three.js taslağı "Biblo"; kullanıcı beğenmedi (İ-050). Ardından `nano_banana_2_1` ile üç referans fotoğraftan bir karakter karesi üretildi (İ-051; 1,5 kredi, bakiye 698,35; iş `5139880a-1957-4e40-ae88-07d301aa4945`); görünüm onaylandı (İ-052; KR-027). Bu model KR-024 kademesinin dışındadır; kalıcı kare modeli kararı ve videonun konusu bekliyor. Ses seçimi (S11) ve müzik (S5) bekliyor. Kapsam: ses, müzik, görsel; K2 onayı.
+- **Faz 4 — Üretim hattı:** sürüyor (İ-044; KR-023). Tavan video başına 80 ve ayda 600 kredi (KR-025); video modeli `seedance_2_0_mini` 720p (KR-024). Son Işık durduruldu (İ-046): sekiz karesi üretilmişti (8 kredi), K2 verilmedi, klip yok (`referanslar/son-isik-kosu-3.md`). **Güncel üretim: Vosvos** — kullanıcının sarı klasik arabasının animasyon karakteri (İ-047…İ-055; KR-027, KR-028). Kare modeli `nano_banana_2_1` (1,5 kredi/kare; `seedream_5_5` bu karakteri telif gerekçesiyle reddediyor). Onaylı ön, arka, yan kareler ve Higgsfield elementi `vosvos` kayıtlı: `referanslar/vosvos.md`. Vosvos'a 6 kredi harcandı; bakiye 693,85. **Bekleyen:** videonun konusu (brif → senaryo → K1), ses (S11), müzik (S5). `web/karakter/` altındaki Three.js taslağı beğenilmedi (İ-050), karakter kaynağı değildir.
+
 - Faz 5 — Kurgu, son rötuş, kalite kontrol: CapCut teslim paketi; K3 onayı.
 - Faz 6 — Yayın ve öğrenme: yayın paketi, analiz, arşiv.
 

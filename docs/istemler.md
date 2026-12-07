@@ -772,3 +772,38 @@ Bağlayıcı noktalar
 2. Claude'un çıkarımı: kastedilen, arabanın fotoğraflardaki kendi plakasıdır. Plaka üretim tarifine girer, ama
    depo herkese açık olduğu için numara depodaki dosyalara yazılmaz. Onaylanan kare boş plakalıdır; plakalı
    sürüm yeni bir üretimdir (1,5 kredi) ve ayrıca sorulur.
+
+## İ-054 · 8 Aralık 2026 · Plaka numarası
+
+İ-053'ün hemen ardından, tur ortasında gönderildi. İleti yalnızca plakadan oluşuyordu.
+
+> 35AL0379
+
+Bağlayıcı noktalar
+
+1. Karakterin plakasına bu numara yazılır.
+2. Claude'un çıkarımı: onaylanan kare, yalnızca plakası değiştirilerek `nano_banana_2_1` ile yeniden üretilir
+   (1,5 kredi). Numara bu günlüğe istem olduğu için kelimesi kelimesine yazıldı (kural 9); depo herkese açıktır.
+
+Uygulama notu: onaylanan kare yalnızca plakası değiştirilerek yeniden üretildi (`nano_banana_2_1`; iş
+`f1b2c226-77aa-4226-9cf9-332126e4a40f`; 1,5 kredi, bakiye 698,35 → 696,85). Plaka okunaklı ve doğru yazılmış,
+solunda mavi TR bandı var; karenin kalanı değişmedi.
+
+## İ-055 · 8 Aralık 2026 · Arka ve yan görünüş, kalıcı model, "vosvos"
+
+Plakalı kare denetlenirken, tur ortasında gönderildi.
+
+> arka ve yandan görüntülerini de oluştur ve kalıcı model olarak ayarla vosvos olarak adlandır ve kaydet
+
+Bağlayıcı noktalar
+
+1. Karakterin arka ve yan görünüşleri üretilir.
+2. Karakter "vosvos" adıyla kalıcı olarak kaydedilir.
+3. Claude'un çıkarımı: "kalıcı model" iki anlama gelebilir; ikisi de uygulanır. (a) Karakter, sonraki
+   üretimlerde yeniden kullanılacak kalıcı karakter olarak Higgsfield'a "Vosvos" adıyla kaydedilir. (b) Bu
+   üretimin kare modeli `nano_banana_2_1` olur (kare başına 1,5 kredi); İ-051'deki "kalıcı model kararını ayrıca
+   sorarım" notu bununla kapanır.
+
+Uygulama notu: arka çapraz ve yan görünüş `nano_banana_2_1` ile üretildi (3 kredi; bakiye 696,85 → 693,85).
+Karakter Higgsfield'a "Vosvos" adıyla (çağrı adı `vosvos`, kategori karakter) element olarak kaydedildi; ön plakalı,
+arka ve yan kareler bağlı. Kare modeli kararı KR-028 olarak işlendi. Karakter kaydı: `referanslar/vosvos.md`.
