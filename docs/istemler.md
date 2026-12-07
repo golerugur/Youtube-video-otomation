@@ -759,3 +759,16 @@ Bağlayıcı noktalar
 1. `nano_banana_2_1` ile üretilen araba karakteri karesinin görünümü onaylanmıştır.
 2. Claude'un çıkarımı: onay görünümü kapsar; bu modelin üretimin kalıcı kare modeli olmasını, yeni kare ya da
    klip üretimini ve videonun konusunu kapsamaz, bunlar ayrıca sorulur.
+
+## İ-053 · 8 Aralık 2026 · Plaka yazılabilir
+
+İ-052 işlenirken, tur ortasında gönderildi.
+
+> plaka yazabiliriz
+
+Bağlayıcı noktalar
+
+1. Karakterin plakasına yazı yazılabilir; boş plaka şartı kalkar.
+2. Claude'un çıkarımı: kastedilen, arabanın fotoğraflardaki kendi plakasıdır. Plaka üretim tarifine girer, ama
+   depo herkese açık olduğu için numara depodaki dosyalara yazılmaz. Onaylanan kare boş plakalıdır; plakalı
+   sürüm yeni bir üretimdir (1,5 kredi) ve ayrıca sorulur.
