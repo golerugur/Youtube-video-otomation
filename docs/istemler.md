@@ -472,3 +472,18 @@ Bağlayıcı noktalar
 1. Koşu #5 hazır çıktılarla açılır; ret dalı yeniden denenir.
 
 Uygulama notu: `5:01`…`5:03` sınama kopyaları tabloya yazıldı; koşu #5 "Ret dalı sınaması 2" formdan açıldı.
+
+## İ-033 · 8 Aralık 2026 · Koşu #5 geri gönderildi, sınama
+
+Koşu #5 raporunun altındaki yanıt düğmesinden gönderildi. Soru: "Koşu #5 e-postasında "Geri gönder" düğmesine
+bastınız mı?"
+
+> Geri gönderdim, sına
+
+Bağlayıcı noktalar
+
+1. Kullanıcı koşu #5'in K1 e-postasında "Geri gönder" düğmesine bastığını bildirir.
+2. Ret dalı sınanır.
+
+Uygulama notu: koşu #5'te ret dalı çalıştı. K1 "geri_gonderildi", emir "K1 geri gönderildi, koşu durdu",
+Direktör "tamam · K1 geri gönderildi, koşu durdu"; 04 adımı çalışmadı, orkestratör hatasız bitti.
