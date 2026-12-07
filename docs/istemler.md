@@ -366,3 +366,6 @@ Bağlayıcı noktalar
 1. Notion kimliği henüz girilmemiştir.
 2. Aşama akışları (WF-20…23) ve K1 yazılır; çıktılar geçici olarak durum tablolarına yazılır, Notion bağlantısı
    sonra eklenir.
+
+Uygulama notu: ajan adımı akışı ve aşamalı orkestratör kuruldu. Deneme koşusu #2 formdan başlatıldı; 01
+adımında n8n'deki Anthropic kimliği reddedildi ("Authorization failed"), WF-90 hatayı yakaladı. Koşu durdu.

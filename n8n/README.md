@@ -27,8 +27,8 @@ Kaynaklardaki `DURUM_YOLU` gibi büyük harfli adlar yer tutucudur; gerçek değ
 | WF-80 Durum akışı | `wf-80-durum-akisi.js` | `qOYReLyRCIWthpy1` | Yayında (7 Aralık 2026). Boş tablolarla ve örnek veriyle sınandı |
 | WF-90 Hata yakalayıcı | `wf-90-hata-yakalayici.js` | `PLf3bickmmCBkQrp` | Yayında. Örnek hatayla sınandı: olay günlüğe yazıldı; e-posta adımı sınamada gerçek gönderim yapmadı |
 | WF-00 Giriş | `wf-00-giris.js` | `ICsMydME2XITenTr` | Yayında. Örnek fikirle sınandı: koşu #1 "Hat sınaması" açıldı |
-| WF-10 Orkestratör | `wf-10-orkestrator.js` | `UT2myp1ksAChv5wZ` | İskelet yayında: koşuyu 01 aşamasına alır ve bekletir. İki kez çalıştırıldı, çift kayıt oluşmadı |
-| WF-20…23 Fikirden sahne planına, K1 | - | - | Sırada; Notion kimliği n8n'e girilince |
+| WF-10 Orkestratör | `wf-10-orkestrator.js` | `CXJnbVd11pzZZq7X` | Yayında: 01 → 02 → 03 → K1 e-posta onayı → 04. Koşu #2 ile denendi; 01 adımında Anthropic kimliği reddedildiği için durdu. İlk iskelet `UT2myp1ksAChv5wZ` kullanım dışı |
+| WF-20…23 Ajan adımı | `wf-2x-ajan-adimi.js` | `XgvoMEv8aU8OBWV8` | Yayında. Tablo yazmaları ve talimat okuma çalıştı; Claude çağrısı "Authorization failed" verdi (n8n'deki Anthropic kimliği) |
 
 ### WF-80 notları
 
@@ -37,9 +37,20 @@ Kaynaklardaki `DURUM_YOLU` gibi büyük harfli adlar yer tutucudur; gerçek değ
 - "Botları yok say" açık: tarayıcı kimliği taşımayan istekler (düz `curl`) 403 alır.
 - Adres panelin Ayar sekmesine bir kez girilir ve tarayıcıda saklanır.
 
+Plandan sapma (İ-025 ve Claude'un yöntem kararı): aşama başına ayrı akış yerine tek "ajan adımı" akışı var;
+orkestratör onu dört kez farklı girdiyle çağırır. Talimatlar akışa gömülmez, yayınlanan depodan okunur.
+Çıktılar Notion yerine geçici olarak `outputs` tablosuna (`b2074JS8NhjWnCxD`: anahtar, kosu_no, asama, kod,
+durum, ozet, icerik) yazılır.
+
 ### Açık işler
 
-- WF-00, WF-10 ve WF-80 ayarlarında "Error Workflow" olarak WF-90 henüz seçilmedi; aşama akışlarıyla birlikte bağlanacak.
-- Tablolarda sınamadan kalan kayıtlar var: koşu #1 "Hat sınaması" (`runs`, `agent_state`, `agent_events`) ve
-  `agent_events` içinde `hata:deneme-1` anahtarlı satır (koşu 0; panelde görünmez).
+- **Engel:** n8n'deki "Anthropic account" kimliği Claude çağrısında reddediliyor (7 Aralık 2026, koşu #2).
+  Kullanıcı kimliği n8n Credentials ekranında düzeltir; ardından koşu formdan yeniden başlatılır.
+- Claude düğümü hata verince ajan durumu "calisiyor" olarak kalıyor; hata dalı eklenmeli.
+- Alt akış hatası hem alt akış hem orkestratör için ayrı e-posta üretiyor (hata başına iki e-posta).
+- K1 e-postası, onay ve ret dalları, 04 adımı ve çift kayıt sınaması gerçek koşuyla henüz denenmedi.
+- Çalıştırma süresi (5 dakika sınırı) ve Claude API maliyeti ölçülmedi.
+- Tablolarda sınamadan kalan kayıtlar: koşu #1 "Hat sınaması", koşu #2 "Fenerdeki robot (deneme)" ve
+  `agent_events` içinde `hata:deneme-1`.
 - WF-00 formunun adresi rastgele bir yoldur ve parola korumasızdır; adresi bilen koşu açabilir.
+- Notion kimliği girilince çıktılar Videolar veritabanına da yazılacak.

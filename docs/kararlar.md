@@ -28,6 +28,7 @@ değişen karar yeni satırla yazılır ve eskisine atıf yapar. Kodlar `KR-` il
 | KR-018 | 7 Aralık 2026 | S2: n8n hesabı deneme sürümünde. Akışlar Starter sınırlarına göre tasarlanır (tek çalıştırma en çok 5 dakika); kota ve deneme bitiş tarihi ilk koşuda sayaçtan okunur. | Deneme bitince plan seçimi gerekir | Kullanıcı, soru formuyla |
 | KR-019 | 7 Aralık 2026 | S1: konu alanı animasyon kısa hikâye; dil Türkçe; biçim hem YouTube uzun video hem ondan kesilen dikey kısalar. Hat önce kısa videoyla sınanır. Görsel yön Faz 4 öncesinde ayrıca sorulur. | Deneme koşusunun brifi buna göre yazılır | Kullanıcı, soru formuyla |
 | KR-020 | 7 Aralık 2026 | S10: K1, K2, K3 onay istekleri e-postayla gelir (n8n'deki Gmail kimliği); Telegram kurulmaz. | Yeni kimlik gerektirmez | Kullanıcı, soru formuyla |
+| KR-021 | 7 Aralık 2026 | Faz 3 Notion kimliği beklenmeden ilerler: çıktılar geçici olarak n8n `outputs` tablosuna yazılır. 01–04 aşamaları tek "ajan adımı" akışıyla çalışır; talimatlar akışa gömülmez, yayınlanan depodan okunur (tek kaynak). İçerik çerçevesi `ajanlar/cerceve.md` dosyasındadır. | Notion kimliği yok (İ-025); tek akış bakımı kolaylaştırır | Kullanıcı (İ-025); akış yapısı Claude (yöntem kararı) |
 
 ## Onay bekleyen kararlar
 
