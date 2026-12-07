@@ -685,3 +685,17 @@ Uygulama notu: üç fotoğraf (ön çapraz iki, arka çapraz bir) Higgsfield'a r
 1k ile iki kare istendi (karakter karesi ve iki görünüşlü sayfa; tahmin kare başına 1 kredi). İkisi de Higgsfield
 tarafından "Rejected due to copyright restrictions" (`ip_detected`) durumuyla reddedildi. Kredi düşmedi; bakiye
 699,85. Karakter üretilemedi; filtreyi dolanacak yeni deneme yapılmadı, nasıl ilerleneceği kullanıcıya soruldu.
+
+## İ-048 · 8 Aralık 2026 · Metinle deneme onayı
+
+İ-047 raporunun altındaki yanıt düğmesinden gönderildi. Soru: "Karakteri fotoğraf vermeden, yalnızca metin
+tarifiyle bir kez deneyeyim mi? (1 kredi)"
+
+> Evet, metinle dene
+
+Bağlayıcı noktalar
+
+1. Araba karakteri referans fotoğraf verilmeden, yalnızca metin tarifiyle bir kez denenir (`seedream_5_5`, 1 kredi).
+
+Uygulama notu: fotoğrafsız, marka ve model adı geçmeyen tarifle tek kare istendi. Higgsfield bunu da "Rejected due
+to copyright restrictions" (`ip_detected`) ile reddetti. Üç denemede de kare çıkmadı.
