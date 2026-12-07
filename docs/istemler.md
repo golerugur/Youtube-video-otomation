@@ -899,3 +899,15 @@ Bağlayıcı noktalar
 Uygulama notu: dördüncü kare üretildi (`nano_banana_2_1`; iş `7a15250f-9bfc-4033-9e29-f62303a59d2a`; 1,5 kredi,
 bakiye 689,35 → 687,85). Sonuç neredeyse fotoğrafın kendisi: yüz ve arka plan aynı, animasyon etkisi yok denecek
 kadar az (ten biraz yumuşamış). Üçüncü kare ile bu kare iki uç; hangisinin esas alınacağı kullanıcıya soruldu.
+
+## İ-062 · 8 Aralık 2026 · Beğenilmedi
+
+Dördüncü kare raporunun ardından yazıldı. Soru: "Karakter için hangi kare esas alınsın?"
+
+> beğenmedim
+
+Bağlayıcı noktalar
+
+1. Dördüncü kare de beğenilmedi; kullanıcının karakteri için onaylı kare yok.
+2. Claude'un çıkarımı: neyin beğenilmediği belli değil (benzerlik mi, görünüm mü). Dört deneme (6 kredi) sonuç
+   vermediği için yeni kare üretmeden önce yön kullanıcıya sorulur.
