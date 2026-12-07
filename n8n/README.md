@@ -25,8 +25,10 @@ Kaynaklardaki `DURUM_YOLU` gibi büyük harfli adlar yer tutucudur; gerçek değ
 | Kod | Dosya | n8n kimliği | Durum |
 |---|---|---|---|
 | WF-80 Durum akışı | `wf-80-durum-akisi.js` | `qOYReLyRCIWthpy1` | Yayında (7 Aralık 2026). Boş tablolarla ve örnek veriyle sınandı |
-| WF-90 Hata yakalayıcı | - | - | Sırada |
-| WF-00 Giriş, WF-10 Orkestratör, WF-20…23 | - | - | Sırada; Notion kimliği n8n'e girilince |
+| WF-90 Hata yakalayıcı | `wf-90-hata-yakalayici.js` | `PLf3bickmmCBkQrp` | Yayında. Örnek hatayla sınandı: olay günlüğe yazıldı; e-posta adımı sınamada gerçek gönderim yapmadı |
+| WF-00 Giriş | `wf-00-giris.js` | `ICsMydME2XITenTr` | Yayında. Örnek fikirle sınandı: koşu #1 "Hat sınaması" açıldı |
+| WF-10 Orkestratör | `wf-10-orkestrator.js` | `UT2myp1ksAChv5wZ` | İskelet yayında: koşuyu 01 aşamasına alır ve bekletir. İki kez çalıştırıldı, çift kayıt oluşmadı |
+| WF-20…23 Fikirden sahne planına, K1 | - | - | Sırada; Notion kimliği n8n'e girilince |
 
 ### WF-80 notları
 
@@ -34,3 +36,10 @@ Kaynaklardaki `DURUM_YOLU` gibi büyük harfli adlar yer tutucudur; gerçek değ
 - CORS yalnızca `https://golerugur.github.io` ve `http://localhost:4173` için açıktır.
 - "Botları yok say" açık: tarayıcı kimliği taşımayan istekler (düz `curl`) 403 alır.
 - Adres panelin Ayar sekmesine bir kez girilir ve tarayıcıda saklanır.
+
+### Açık işler
+
+- WF-00, WF-10 ve WF-80 ayarlarında "Error Workflow" olarak WF-90 henüz seçilmedi; aşama akışlarıyla birlikte bağlanacak.
+- Tablolarda sınamadan kalan kayıtlar var: koşu #1 "Hat sınaması" (`runs`, `agent_state`, `agent_events`) ve
+  `agent_events` içinde `hata:deneme-1` anahtarlı satır (koşu 0; panelde görünmez).
+- WF-00 formunun adresi rastgele bir yoldur ve parola korumasızdır; adresi bilen koşu açabilir.

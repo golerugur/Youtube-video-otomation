@@ -338,3 +338,18 @@ Bağlayıcı noktalar
 
 1. Faz 2 kapanır.
 2. Faz 3'e (n8n çekirdek hattı) geçilir.
+
+## İ-024 · 7 Aralık 2026 · Kimliksiz kısımla devam
+
+Faz 3 ara raporunun altındaki yanıt düğmesinden gönderildi. Soru: "Notion ve Google Drive kimliklerini n8n
+Credentials'a girdiniz mi?"
+
+> Kimliksiz kısımla devam
+
+Bağlayıcı noktalar
+
+1. Notion ve Google Drive kimlikleri henüz girilmemiştir.
+2. Faz 3'ün bu kimlikleri gerektirmeyen kısmı (hata yakalayıcı, giriş formu, orkestratör iskeleti) yazılır.
+
+Uygulama notu: WF-90, WF-00 ve WF-10 iskeleti n8n'de kuruldu ve yayınlandı. Deneme koşusu #1 "Hat sınaması"
+açıldı; panel GitHub Pages üzerinden canlı durumu gösterdi.
