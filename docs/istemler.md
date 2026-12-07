@@ -487,3 +487,14 @@ Bağlayıcı noktalar
 
 Uygulama notu: koşu #5'te ret dalı çalıştı. K1 "geri_gonderildi", emir "K1 geri gönderildi, koşu durdu",
 Direktör "tamam · K1 geri gönderildi, koşu durdu"; 04 adımı çalışmadı, orkestratör hatasız bitti.
+
+## İ-034 · 8 Aralık 2026 · Anthropic kimliği şimdi değil
+
+Ret dalı raporunun altındaki yanıt düğmesinden gönderildi. Soru: "n8n'deki Anthropic kimliğini yeniden denemek
+ister misiniz?"
+
+> Şimdi değil
+
+Bağlayıcı noktalar
+
+1. Anthropic kimliği şimdilik yeniden denenmez; Faz 3'ün Claude çağrısına bağlı çıkış koşulu açık kalır.
