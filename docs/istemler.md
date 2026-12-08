@@ -1528,3 +1528,19 @@ Uygulama notu: `kurgu\hapsu-final-1080.mp4` FFmpeg ile yazıldı (1080×1920 lan
 dBFS; ses biçimi korunmuş (ortalama +5,0 dB). `hapsu-final.mp4` değiştirilmedi. Yapay zekâ etiketi notu brifteki
 yayın notuna yazıldı; İlayda'nın onayı yayından önce sorulacak. Yeniden puan 88/100, geçti. K3 soruldu. Kredi
 harcanmadı.
+
+## İ-098 · 8 Aralık 2026 · K3 verildi
+
+"Hapşu!'ya K3 onayı veriyor musunuz?" sorusunun altındaki yanıt düğmesinden gönderildi.
+
+> K3 onaylıyorum
+
+Bağlayıcı noktalar
+
+1. Hapşu! için K3 verilmiştir; bitmiş video `kurgu\hapsu-final-1080.mp4` (1080×1920, −14 LUFS, kalite 88/100).
+2. Claude'un çıkarımı: Faz 5'in çıkış koşulu (rubrikte en az 80 ve K3) karşılanmıştır. Bir önceki yanıtta
+   söylendiği gibi Faz 5 kapanış raporu hazırlanır; Faz 5'in kapanması ve Faz 6'ya geçiş ayrıca onay ister.
+
+Uygulama notu: KR-034 (K3) yazıldı, `web/ortak/kararlar.js` yeniden türetildi (34 karar). Faz 5 kapanış raporu
+`docs/faz-5-kapanis.md` olarak yazıldı: çıkış koşulu karşılandı (88/100, K3; rubrik uyarlamasıyla), teslimatta iki
+sapma (06–08 n8n akışları yok, teslim betiği yok), kredi harcanmadı. Faz 5'in kapanışı ve Faz 6'ya geçiş soruldu.

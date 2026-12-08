@@ -14,7 +14,7 @@ sayfada; kullanıcı 2. okumayı seçti (İ-089). Videonun tamamında erkek sesi
 Film müziksiz kalır (İ-090). Faz 5: dört dosya indirildi ve kaba kurgu FFmpeg ile kuruldu (İ-093, KR-033;
 "Kaba kurgu" bölümü) ve onaylandı (İ-094). Rötuş listesi onaylandı (İ-095). Kullanıcı CapCut'tan yazısız dışa aktardı
 (`kurgu\hapsu-final.mp4`, İ-096); kalite kontrolde 81/100, sınırda geçti. Düzeltmeler yapıldı (İ-097): `kurgu\hapsu-final-1080.mp4`,
-1080×1920, −14 LUFS; yeniden puan 88/100. K3 bekliyor. 02 araştırma atlandı: film kurgu, bilgi iddiası içermiyor.
+1080×1920, −14 LUFS; yeniden puan 88/100. **K3 verildi (İ-098; KR-034).** Sırada Faz 6: yayın paketi. 02 araştırma atlandı: film kurgu, bilgi iddiası içermiyor.
 
 ## Aşama 01 · Brif
 
