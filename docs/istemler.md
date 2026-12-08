@@ -1544,3 +1544,23 @@ Bağlayıcı noktalar
 Uygulama notu: KR-034 (K3) yazıldı, `web/ortak/kararlar.js` yeniden türetildi (34 karar). Faz 5 kapanış raporu
 `docs/faz-5-kapanis.md` olarak yazıldı: çıkış koşulu karşılandı (88/100, K3; rubrik uyarlamasıyla), teslimatta iki
 sapma (06–08 n8n akışları yok, teslim betiği yok), kredi harcanmadı. Faz 5'in kapanışı ve Faz 6'ya geçiş soruldu.
+
+## İ-099 · 8 Aralık 2026 · Faz 5 kapanışı, Faz 6'ya geçiş
+
+Faz 5 kapanış raporunun altındaki yanıt düğmesinden gönderildi. Soru: "Faz 5'i kapatıp Faz 6'ya geçeyim mi?"
+
+> Kapat, Faz 6'ya geç
+
+Bağlayıcı noktalar
+
+1. Faz 5 kapanır; kapanış raporu (`docs/faz-5-kapanis.md`) sapmalarıyla birlikte onaylanmıştır.
+2. Faz 6'ya (yayın ve öğrenme) geçilir.
+3. Claude'un çıkarımı: rapordaki "kalite rubriğine kısa ve sözsüz filmler için ek" önerisi takım tanımı
+   değişikliğidir ve rapor onayıyla verilmiş sayılmaz; ayrıca sorulur. Faz 6'nın ilk işi yayın basamağı kararıdır
+   (S6); yayın, platform hesabıyla oturum açmayı gerektirdiği için kullanıcının işlemidir.
+
+Uygulama notu: KR-035 (Faz 5 kapandı, iki sapmayla) ve KR-036 (Faz 6 başladı) yazıldı, `web/ortak/kararlar.js`
+yeniden türetildi (36 karar). `CLAUDE.md` "Durum" güncellendi: Faz 5 kalıcı kurallarıyla özetlendi, Faz 6 satırı
+açıldı. Yayıncı talimatı ve plan okundu. S6'nın üç seçeneği var: 1) paketi Claude hazırlar, kullanıcı yükler;
+2) n8n YouTube'a özel ve zamanlı yükler (n8n'de YouTube kimliği yok); 3) Instagram ve TikTok için ücretli aracı
+servis. Plan 1 ile başlamayı öneriyor. S6, platformlar ve İlayda'nın yayın onayı kullanıcıya soruldu.

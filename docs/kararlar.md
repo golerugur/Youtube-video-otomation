@@ -42,6 +42,8 @@ değişen karar yeni satırla yazılır ve eskisine atıf yapar. Kodlar `KR-` il
 | KR-032 | 8 Aralık 2026 | Faz 5 başladı. | Faz 4 kapandı (KR-031) | Kullanıcı (İ-092) |
 | KR-033 | 8 Aralık 2026 | S4: kaba kurgu bilgisayarda FFmpeg ile yapılır (plandaki C yolu); kredi harcamaz, n8n başlatamaz. Üretim dosyaları proje klasörünün, deponun ve yedeklerin dışında, `%USERPROFILE%\Videos\video-otomasyon\<film>\` altında durur: `indirilen\` (indirilen ham dosyalar), `kurgu\` (FFmpeg çıktısı). Son rötuş CapCut'ta yapılır. | Higgsfield'ın ücretsiz birleştirmesi (A) yalnızca uç uca ekler, klip 3'teki repliği değiştiremez; FFmpeg 7 Aralık'tan beri kurulu | Kullanıcı (İ-093) |
 | KR-034 | 8 Aralık 2026 | K3: Hapşu! onaylandı. Bitmiş video `%USERPROFILE%\Videos\video-otomasyon\hapsu\kurgu\hapsu-final-1080.mp4` (15,32 sn, 1080×1920, 30 kare/sn, −14,0 LUFS). Kalite rubriği sözsüz 15 sn filme uyarlanarak puanlandı: 88/100 (altyazı ölçütü uygulanamaz). CapCut rötuş listesindeki yazılar kullanıcının tercihiyle eklenmedi. Yayında "yapay zekâ ile üretildi" etiketi ve "çocuklara yönelik" işareti kullanılır (`referanslar/hapsu.md`). | Faz 5 çıkış koşulu: rubrikte en az 80 ve K3 | Kullanıcı (İ-098) |
+| KR-035 | 8 Aralık 2026 | Faz 5 kapandı, iki sapmayla: 06–08 aşamalarının n8n akışları kurulmadı (kurgu bilgisayarda FFmpeg ile, n8n başlatamaz) ve teslim betiği yazılmadı (indirme ve kurgu elle; ayrıntılar `referanslar/hapsu.md`). Çıkış koşulu Hapşu! ile karşılandı: kalite 88/100 (rubrik sözsüz 15 sn filme uyarlandı), K3 verildi (KR-034). Faz 5'te kredi harcanmadı (`docs/faz-5-kapanis.md`). | Kapanış raporu onaylandı | Kullanıcı (İ-098, İ-099) |
+| KR-036 | 8 Aralık 2026 | Faz 6 başladı. | Faz 5 kapandı (KR-035) | Kullanıcı (İ-099) |
 
 ## Onay bekleyen kararlar
 
