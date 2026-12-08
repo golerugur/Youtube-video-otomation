@@ -1177,3 +1177,20 @@ Bağlayıcı noktalar
 1. Hapşu!'nun üç klibi olduğu gibi kabul edilir; yeniden üretim yapılmaz, kredi harcanmaz.
 2. Claude'un çıkarımı: Vosvos'ta beliren ağız bu film için kabul edilmiştir. Karakter kaydı (ağzı yok) değişmez;
    sonraki üretimlerde tarif yine ağızsız yazılır.
+
+## İ-078 · 8 Aralık 2026 · Ses çıkmıyor
+
+"Klip 3'teki "Çok yaşa Vosvos!" repliği düzgün mü?" sorusuna yanıt olarak yazıldı.
+
+> SES ÇIKMIYOR
+
+Bağlayıcı noktalar
+
+1. Kullanıcı klipleri izlerken ses duymuyor; replik denetlenemedi.
+2. Claude'un çıkarımı: önce dosyalarda ses izi olup olmadığı denetlenir. İz varsa sorun oynatıcıdadır (galeri
+   önizlemesi ya da tarayıcı sekmesi sessiz kipte); klip sesli oynatılabilecek biçimde açılır.
+
+Uygulama notu: üç klibin dosyasında da stereo ses izi var ve ses düzeyi normal (tepe −9, −2, −5 dBFS; ortalama
+−21…−23 dBFS); yani ses üretilmiş, sorun oynatıcıda. Denetim sırasında yerleşik tarayıcı sekmesinde video sessize
+alınmış ve üstü kare şeridiyle örtülmüştü. Klip 3 aynı sekmede temiz açıldı (sessiz değil, ses 1, oynatma
+denetimleri açık) ve tarayıcı bölmesi kullanıcıya gösterildi. Kredi harcanmadı.
