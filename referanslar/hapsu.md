@@ -5,8 +5,9 @@
 (`referanslar/ilayda-animasyon.md`).
 
 **Durum:** K1 verildi (İ-074). İlk kare seti İlayda'yı çocuk, Uğur'u kır saçlı gösterdiği için yenilendi
-(İ-075, KR-029); geçerli olan 2. settir. **K2 bekliyor** (üç klip, 15 kredi). 02 araştırma atlandı: film kurgu,
-bilgi iddiası içermiyor.
+(İ-075, KR-029); geçerli olan 2. settir. K2 verildi, üç klip üretildi (İ-076). Üç klipte de Vosvos'ta
+senaryoda olmayan bir ağız beliriyor; yeniden üretim kararı ve Türkçe repliğin dinlenmesi bekliyor. 02 araştırma
+atlandı: film kurgu, bilgi iddiası içermiyor.
 
 ## Aşama 01 · Brif
 
@@ -153,16 +154,32 @@ boy ve oran açıkça yazılınca düzeldi. Bu set 6 kredi (dört kare).
 | K-2 | `b6a790df-4e62-47fe-ace5-9bf90b5cfc86` |
 | K-3 | `64921ced-7ebb-476d-89f9-21a69c383c65` |
 
+## Klipler (İ-076)
+
+Model `seedance_2_0_mini`, 720p, 9:16 (720×1280), 5,088 sn, yerleşik sesli, tür `comedy`; klip başına 5 kredi.
+Her klipte Vosvos ön karesi (`f1b2c226-…`), Uğur'un beyazsız karakter sayfası (`389020d5-…`) ve İlayda'nın karakter
+sayfası (`d258b7c0-…`) referans verildi. Dosyalar Higgsfield hesabında; indirilmedi. Her klip yerleşik tarayıcıda
+kare kare ve ses zarfıyla (çeyrek saniyelik dB ölçümü) denetlendi; seslerin içeriği dinlenerek denetlenmedi.
+
+| Klip | İş kimliği | Başlangıç / bitiş | Denetim |
+|---|---|---|---|
+| 1 | `29189079-9347-458d-b62f-a6c8cb3e6b2b` | K-1 / — | Kamera yaklaşıyor, Uğur kaputu ovuyor, Vosvos kıpırdanıyor, İlayda baloncuk üflüyor. İlayda yetişkin, Uğur'da beyaz yok, plaka doğru. **Sapma:** ~1,3 sn'de Vosvos'ta gülümseme çizgisi, ~2,3 ve 3,3 sn'de kocaman açık ağız beliriyor. Ses baştan sona var. |
+| 2 | `8f89ec73-0640-46d7-bdd8-b6a5094b5c98` | K-2 / K-3 | Baloncuk burna iniyor (~1,3 sn), hapşırık ve köpük bulutu (~2,0 sn), köpük başlara şapka gibi konuyor (~3,3 sn), K-3 ile bitiyor. Akış senaryodaki gibi. **Küçük sapma:** ~1,3 sn'de kısa süreli küçük "o" ağız. Ses zarfında en yüksek tepe ~2,5 sn'de, hapşırıkla örtüşüyor. |
+| 3 | `9f22e4d2-0db4-41e3-afff-6411802ea6bc` | K-3 / — | Köpük şapkalı ikili gülüyor (0–1 sn), arabaya dönüyor (~1,5–1,9 sn); ~2,6 sn'den sonra Uğur eğilip Vosvos'un önünü okşuyor. **Sapmalar:** ~2,6 sn'den sona dek Vosvos'ta gülümseyen ağız var (4,2 sn'de açık); kamera geri çekilmiyor; zıplama karelerde seçilmiyor. Replik ve kornalar ses zarfından ayırt edilemiyor, dinlenerek denetlenmeli. |
+
+Ağız sapmasının nedeni: tarifte "no mouth" yazıyor, ama model gülme ve hapşırma eylemlerini ağızla canlandırıyor.
+Yeniden üretilecekse tarif şöyle güçlendirilir: "the car has no mouth at all; its bumper and hood never form a
+mouth or a smile; all expression comes only from the headlight eyes, eyelids and body movement".
+
 ## Bütçe
 
 | Kalem | Kredi |
 |---|---|
 | 1. set kareler (iptal) | 4,5 |
 | 2. set kareler (K-1 iki deneme dahil) | 6 |
-| **Bu filme harcanan** | **10,5** |
-| Üç klip, `seedance_2_0_mini` 720p 9:16 5 sn, yerleşik sesli (ücretsiz tahmin) | 15 |
-| **Klipler dahil toplam** | **25,5** |
+| Üç klip, `seedance_2_0_mini` 720p 9:16 5 sn, yerleşik sesli | 15 |
+| **Bu filme harcanan** | **25,5** |
 
-Tavan video başına 80 kredi (KR-025). Uğur'un beyazsız kareleri (3 kredi) karakter kaydına harcandı, bu filmin
-bütçesine yazılmadı. Tek parça 15 sn klip de 15 kredi tutar, ama bir anı düzeltmek için bütün klip yeniden
-üretilir; bu yüzden üç çekim seçildi. Bakiye 669,85.
+Tavan video başına 80 kredi (KR-025); kalan pay 54,5. Uğur'un beyazsız kareleri (3 kredi) karakter kaydına
+harcandı, bu filmin bütçesine yazılmadı. Tek parça 15 sn klip de 15 kredi tutar, ama bir anı düzeltmek için bütün
+klip yeniden üretilir; bu yüzden üç çekim seçildi. Bakiye 654,85 (doğrulandı).

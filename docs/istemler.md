@@ -1145,3 +1145,22 @@ yok. "Uğur Animasyon" elementine bu iki kare bağlandı; iki elementin tanımı
 hâlâ çocuk boyundaydı (`54a6c475-cd3f-40ff-9877-6c44f60512bf`), yetişkin boy ve oran açıkça yazılınca düzeldi
 (`ab8a1c18-a0f7-4abc-a3d6-b979f0d6a0d6`); K-2 `bd33790a-40b1-466f-b79b-1192ee2ba7ee`, K-3
 `ca87783d-49f9-4139-8a71-b79930c1ac27`. Bu turda toplam 9 kredi; bakiye 678,85 → 669,85. Karar KR-029. K2 soruldu.
+
+## İ-076 · 8 Aralık 2026 · K2 verildi, klipler
+
+Aynı yaş düzeltmesi raporunun altındaki yanıt düğmesinden gönderildi. Soru: "Yeni kareleri onaylayıp üç klibi
+üreteyim mi? (15 kredi)"
+
+> Onayla, klipleri üret
+
+Bağlayıcı noktalar
+
+1. Hapşu! 2. set kareleri onaylanmıştır (K2).
+2. Üç klip `seedance_2_0_mini` 720p ile üretilir (15 kredi).
+
+Uygulama notu: üç klip tek toplu çağrıyla üretildi (`seedance_2_0_mini`, 720p, 9:16, 5 sn, yerleşik sesli, tür
+`comedy`): klip 1 `29189079-9347-458d-b62f-a6c8cb3e6b2b`, klip 2 `8f89ec73-0640-46d7-bdd8-b6a5094b5c98`, klip 3
+`9f22e4d2-0db4-41e3-afff-6411802ea6bc`. 15 kredi harcandı; bakiye 669,85 → 654,85 (doğrulandı). Klipler yerleşik
+tarayıcıda kare kare ve ses zarfıyla denetlendi. Akış senaryoya uyuyor, İlayda yetişkin, Uğur'da beyaz yok.
+Sapma: tarifte "no mouth" yazmasına rağmen Vosvos'ta ağız beliriyor (klip 1 ve 3'te belirgin, klip 2'de kısa
+süreli). Türkçe replik dinlenerek denetlenemedi. Yeniden üretim kullanıcıya soruldu; dosyalar indirilmedi.
