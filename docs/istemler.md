@@ -1490,3 +1490,21 @@ Bağlayıcı noktalar
 2. Kullanıcı son rötuşu ve dışa aktarmayı CapCut'ta yapar.
 3. Claude'un çıkarımı: bitmiş dosya `kurgu\hapsu-final.mp4` olarak beklenir; gelince Editör kaydı açılır, Kalite
    Kontrol rubriğiyle puanlanır ve K3 sorulur. O zamana kadar Hapşu! için Claude'un yapacağı iş yoktur.
+
+## İ-096 · 8 Aralık 2026 · CapCut'tan dışa aktarıldı
+
+"Dışa aktarınca haber verir misiniz?" sorusunun altındaki yanıt düğmesinden gönderildi.
+
+> Dışa aktardım
+
+Bağlayıcı noktalar
+
+1. Kullanıcı Hapşu!'nun son rötuşunu CapCut'ta yapıp dışa aktardığını bildirir.
+2. Claude'un çıkarımı: bitmiş dosya `kurgu\hapsu-final.mp4` konumunda aranır; Editör kaydı açılır (süre,
+   çözünürlük, kare hızı, boyut, listeden farklar), Kalite Kontrol rubriğiyle puanlanır, ardından K3 sorulur.
+
+Uygulama notu: `kurgu\hapsu-final.mp4` bulundu (7,3 MB; 720×1280, 30 kare/sn, H.264; 15,30 sn). Editör kaydı ve
+kalite raporu `referanslar/hapsu.md` içine yazıldı. Videoda listedeki yazılar yok (kullanıcı tercihi sayıldı);
+ses kaba kurguyla aynı, müzik ve bitiş kartı yok. Kalite rubriği sözsüz 15 sn filme uyarlanarak puanlandı: 9
+ölçütte 73/90, 100 üzerinden 81, sınırda geçti. Düzeltme önerileri: ses yüksekliği (−18,9 LUFS → −14),
+çözünürlük (1080×1920), yapay zekâ etiketi notu. Düzeltme ve K3 soruldu. Kredi harcanmadı.

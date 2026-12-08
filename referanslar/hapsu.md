@@ -12,8 +12,8 @@ Geçerli karar İ-088: klipte "çok yaşa vosvos" denen yerde, klibin kendi repl
 2") "Çok yaşa, Vosvos!" çalar; klibin kalan sesi olduğu gibi kalır. Klibin üzerinde dinleme önizlemesi yerel
 sayfada; kullanıcı 2. okumayı seçti (İ-089). Videonun tamamında erkek sesi kullanıcının sesidir (İ-084, KR-030).
 Film müziksiz kalır (İ-090). Faz 5: dört dosya indirildi ve kaba kurgu FFmpeg ile kuruldu (İ-093, KR-033;
-"Kaba kurgu" bölümü) ve onaylandı (İ-094). Rötuş listesi onaylandı (İ-095); CapCut'ta son rötuş kullanıcıda. Sonra kalite
-rubriği ve K3. 02 araştırma atlandı: film kurgu, bilgi iddiası içermiyor.
+"Kaba kurgu" bölümü) ve onaylandı (İ-094). Rötuş listesi onaylandı (İ-095). Kullanıcı CapCut'tan yazısız dışa aktardı
+(`kurgu\hapsu-final.mp4`, İ-096); kalite kontrolde 81/100, sınırda geçti; üç düzeltme önerildi. K3 bekliyor. 02 araştırma atlandı: film kurgu, bilgi iddiası içermiyor.
 
 ## Aşama 01 · Brif
 
@@ -274,6 +274,48 @@ dosyasında, aynısı aşağıda. Sese dokunulmaz.
 | 6 | dışa aktarma | — | 1080×1920, 30 kare/sn, H.264; klipler 24 kare/sn, takılma görülürse 24 |
 | 7 | dışa aktarma | — | Müzik, şablon ya da CapCut bitiş kartı eklenmez |
 | 8 | dışa aktarma | — | `kurgu\hapsu-final.mp4` adıyla kaydedilir; kalite kontrol bu dosyayla yapılır |
+
+### Bitmiş video kaydı (Editör, İ-096)
+
+- **Dosya:** `kurgu\hapsu-final.mp4`, 7.337.294 bayt (7,3 MB), CapCut'tan dışa aktarıldı (8 Aralık 2026, 21:09).
+- **Biçim:** 720×1280, 30 kare/sn, H.264 High; AAC LC 44,1 kHz stereo 128 kb/sn. Süre 15,30 sn (görüntü 15,23,
+  ses 15,28).
+- **Listeye uygun mu:** hayır, bir farkla: çözünürlük 720×1280 (liste 1080×1920). Kare hızı, kodek, müziksiz
+  ses ve bitiş kartı olmaması listeye uygun.
+- **Listeden farklı tercihler (hata sayılmaz):** 1–5. maddeler uygulanmamış; videoda "HAPŞU!" balonu,
+  yakınlaştırma darbesi, altyazı, nota simgeleri ve kapanış yazısı yok.
+- **Ses:** kaba kurguyla aynı; 50 ms'lik pencerelerde ortalama fark 0,6 dB, düzey farkı −0,1 dB, 50 ms kayma.
+  Başta ve sonda siyah kare, filigran ya da bitiş kartı yok.
+
+### Kalite kontrol (Kalite Kontrol, İ-096)
+
+Ölçüm araçları: FFmpeg 9.0.2 (`ffprobe`, `ebur128`, `volumedetect`, `blackdetect`), 2 ve 10 kare/sn kontak
+kareleri, 50 ms'lik ses zarfı karşılaştırması. Rubrik anlatımlı 30–50 sn videolar için yazılmış; bu sözsüz 15 sn
+film için senarist rubriğinde olduğu gibi onaylı brife göre uyarlandı. Uyarlanan ölçütler aşağıda belirtildi.
+
+| No | Ölçüt | Puan | Kanıt |
+|---|---|---|---|
+| 1 | Çözünürlük ve biçim | 6 | 30 kare/sn ve H.264 doğru; çözünürlük 720×1280, hedef 1080×1920. |
+| 2 | Süre | 10 | 15,30 sn; brifteki 15 sn hedefine uygun (uyarlandı: süre İ-073'te kullanıcı kararı, rubrikteki 30–50 sn anlatımlı videolar içindir). |
+| 3 | Ses seviyesi | 8 | Replik net, müzik yok, kırpma yok (tepe −2,2 dBTP), kesinti yok; ama bütün ses yüksekliği −18,9 LUFS, kısa video platformlarının ~−14 LUFS düzeyinin yaklaşık 5 dB altında. |
+| 4 | Kanca | 8 | 0–3 sn: Uğur kaputu ovuyor, Vosvos gıdıklanıp kıkırdıyor ve kıpırdanıyor, baloncuklar; görsel ve sesli kanca var, ilk saniyede sürpriz yok. |
+| 5 | Tempo | 7 | Çekim 5 ve 10 sn'de değişiyor (rubrik 2–3 sn ister); çekim içinde eylem sürüyor (gıdıklanma, baloncuk, 7,0 sn'de hapşırık, köpük, replik, kornalar), ölü an yok. |
+| 6 | Bilgi doğruluğu | 10 | Bilgi iddiası yok (02 araştırma atlandı). |
+| 7 | Özgünlük | 9 | Şablon görünümü yok: kullanıcının kendi arabası ve karakterleri, film için üretilmiş üç çekim. |
+| 8 | Altyazı doğruluğu | uygulanamaz | Videoda altyazı yok; film sözsüz, anlatım yok, tek replik var (uyarlandı). |
+| 9 | Görsel tutarlılık | 8 | Karakterler, palet ve stil üç çekimde tutuyor; 2→3 geçişi kesintisiz. Vosvos'ta ağız beliriyor (klip 1 ve 3; İ-077'de kabul edildi). Örnek karelerde bozuk el, yazı ya da titreme görülmedi. |
+| 10 | Etiket ve lisans kayıtları | 7 | Müzik yok, lisans kaydı gerekmiyor; logo ve marka yazısı yok. Yapay zekâ etiketi notu henüz kayıtlı değil. Araba gerçek bir klasik modelin tanınır biçiminde ve kullanıcının gerçek plakasıyla (İ-054); karakterler gerçek kişilere dayanıyor (Uğur kullanıcının kendisi, İlayda için kayıtlı bir onay notu yok). |
+
+**Toplam:** 9 ölçütte 73 / 90; 100 üzerinden 81. **Geçti, sınırda.** 6, 7 ve 10 numaralı ölçütler 7'nin altında
+değil.
+
+**Düzeltmeler**
+
+| Zaman | Sorun | Öneri | Dönüş |
+|---|---|---|---|
+| tümü | Ses yüksekliği −18,9 LUFS | Sınırlayıcıyla −14 LUFS'a, tepe −1 dBTP'ye çek (FFmpeg `loudnorm`, kredisiz) | 06 Kurgu |
+| tümü | Çözünürlük 720×1280 | 1080×1920'ye büyüterek dışa aktar (ayrıntı eklemez, platformlar 1080p'ye daha yüksek bit hızı verir) | 07 Son rötuş |
+| kayıt | Yapay zekâ etiketi notu yok | Yayın notuna "yapay zekâ ile üretildi" etiketini ekle; İlayda gerçek bir kişiyse yayından önce onayını kayda geç | Faz 6 öncesi kayıt |
 
 ## Bütçe
 
