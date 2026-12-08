@@ -1,30 +1,40 @@
 # Uğur Animasyon — karakter kaydı
 
 Kullanıcının kendi animasyon karakteri. İstek: İ-056. Ad ve kayıt: İ-069. **Durum:** onaylı ve Higgsfield'a kayıtlı.
-Kareleri kullanıcı Gemini uygulamasında (Nano Banana) kendisi üretti (İ-068); kredi harcanmadı. Higgsfield'da
+Kareleri kullanıcı Gemini uygulamasında (Nano Banana) kendisi üretti (İ-068); 8 Aralık 2026'da saçındaki ve
+sakalındaki beyazlar silindi, karakter beyazsız hâliyle yeniden kaydedildi (İ-075, KR-029). Higgsfield'da
 üretilen yedi deneme onaylanmadı (İ-066); bunlar karakterin kaynağı değildir.
 
 ## Görünüm
 
 - Stilize 3B animasyon filmi görünümü; yüz kullanıcının fotoğraflarından.
-- Kısa, kıvırcık, kır telli koyu saç; şakaklardan hafif açılan saç çizgisi.
-- Dolu, kısa, kırlı sakal ve bıyık; kalın koyu kaşlar; iri, sıcak kahverengi gözler; buğday ten; kapalı ağızla gülümseme.
+- **Yaş:** İlayda Animasyon'la aynı yaşta bir yetişkin (İ-075). Bütün videolarda ikisi akran olarak kurgulanır.
+- Kısa, kıvırcık, koyu kahve-siyah saç, hiç beyaz yok; şakaklardan hafif açılan saç çizgisi.
+- Dolu, kısa, koyu sakal ve bıyık, hiç beyaz yok; kalın koyu kaşlar; iri, sıcak kahverengi gözler; buğday ten;
+  kapalı ağızla gülümseme.
 - Siyah yün fermuarlı ceket (göğüste iki kapaklı cep), düz beyaz tişört, ince gümüş zincir kolye, bağcıklı siyah
   eşofman altı, beyaz spor ayakkabı. Giyside yazı ve logo yok.
 
 ## Kareler
 
-Gemini'de üretildi, kullanıcı gönderdi. Dosyalar depoya eklenmedi; Higgsfield hesabında durur.
+Geçerli kareler, Gemini karelerinden yalnızca saç, sakal, bıyık ve kaş rengi değiştirilerek `nano_banana_2_1` ile
+düzenlendi (İ-075; iki kare, 3 kredi). Yüz, giysi, poz ve fon aynı kaldı; yerleşik tarayıcıda eskisiyle yan yana
+karşılaştırılarak denetlendi. Dosyalar depoya eklenmedi; Higgsfield hesabında durur.
 
-| Kare | Boyut | Medya kimliği |
+| Kare | Boyut | Kimlik |
 |---|---|---|
-| Karakter sayfası: önden, üç çeyrek, yandan, arkadan boydan; beyaz fon | 1344×756 | `21b6ebd0-0e22-417a-95ef-020c4193cc95` |
-| Önden boydan, el sallıyor; açık bej fon | 864×1152 | `844be041-1dc4-4adc-a13e-558edcc30aa8` |
+| Karakter sayfası: önden, üç çeyrek, yandan, arkadan boydan; beyaz fon; beyazsız | 1376×768 | iş `389020d5-d0dd-4b06-bbf6-4feab881332b` |
+| Önden boydan, el sallıyor; açık bej fon; beyazsız | 896×1200 | iş `06489206-2596-4ba4-bdd8-a3036df0aebf` |
+
+Önceki kareler (kır telli, kullanıcının Gemini'de ürettiği; İ-069): karakter sayfası 1344×756 medya
+`21b6ebd0-0e22-417a-95ef-020c4193cc95`, el sallama 864×1152 medya `844be041-1dc4-4adc-a13e-558edcc30aa8`.
+Elementten çıkarıldı, silinmedi; beyazsız kareler bunlardan türetildi.
 
 ## Higgsfield kaydı
 
 - Element: "Uğur Animasyon", çağrı adı `char_u-ur-animasyon` (Higgsfield adı kendisi türetti, "ğ" harfini düşürdü),
-  kategori karakter, kimlik `2f9319af-f4de-4b40-bb0a-39a94c55ed30`; iki kare bağlı.
+  kategori karakter, kimlik `2f9319af-f4de-4b40-bb0a-39a94c55ed30`; iki beyazsız kare bağlı (İ-075). Element
+  tanımında "İlayda Animasyon'la aynı yaşta, saçta ve sakalda beyaz yok" yazar.
 - Kullanım: destekleyen modellerde tarife `<<<kimlik>>>` yazılır (Vosvos'taki gibi; `referanslar/vosvos.md`).
   Desteklemeyen modellerde kareler medya kimliğiyle referans görsel olarak verilir.
 

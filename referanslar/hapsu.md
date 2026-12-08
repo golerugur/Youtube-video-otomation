@@ -4,8 +4,9 @@
 (`referanslar/vosvos.md`), Uğur Animasyon (`referanslar/kullanici-karakteri.md`), İlayda Animasyon
 (`referanslar/ilayda-animasyon.md`).
 
-**Durum:** K1 verildi (İ-074). Üç kare üretildi (4,5 kredi); **K2 bekliyor** (üç klip, 15 kredi). 02 araştırma
-atlandı: film kurgu, bilgi iddiası içermiyor.
+**Durum:** K1 verildi (İ-074). İlk kare seti İlayda'yı çocuk, Uğur'u kır saçlı gösterdiği için yenilendi
+(İ-075, KR-029); geçerli olan 2. settir. **K2 bekliyor** (üç klip, 15 kredi). 02 araştırma atlandı: film kurgu,
+bilgi iddiası içermiyor.
 
 ## Aşama 01 · Brif
 
@@ -14,19 +15,23 @@ atlandı: film kurgu, bilgi iddiası içermiyor.
 - **Kanca:** ilk iki saniyede araba gıdıklanıp kıkırdar ve kıpırdanır. Kanca görseldir, söz gerekmez.
 - **Biçim:** 15 sn, dikey 9:16, beşer saniyelik üç çekim. Neredeyse sözsüz komedi; tek replik "Çok yaşa
   Vosvos!", Vosvos iki kornayla karşılık verir ("Sen de gör!" yerine).
+- **Karakterler:** Uğur ve İlayda aynı yaşta iki yetişkin (İ-075); Vosvos onların arabası.
 - **Ton:** neşeli, yumuşak, güvenli. Tehlike, korku ve alay yok; kimse incinmez, köpük oyunun parçasıdır.
-- **Dil:** Türkçe. Tek replik çocukların bildiği bir kalıptır, dili bilmeyen izleyici de gagı anlar.
+- **Dil:** Türkçe. Tek replik çocukların bildiği bir kalıptır, dili bilmeyen izleyici de şakayı anlar.
 - **Yayın notu (Faz 6):** yayında "çocuklara yönelik" işareti seçilir; karar K3'te verilir.
 
 ## Aşama 03 · Senaryo
 
-Başlık: **Hapşu!** Süre 15 sn, 3 çekim. Konuşma: 3 kelime ("Çok yaşa Vosvos!").
+Başlık: **Hapşu!** Süre 15 sn, 3 çekim. Konuşma: 3 kelime ("Çok yaşa Vosvos!"). K1: İ-074.
 
 | Çekim | Süre | Ne olur | Ses |
 |---|---|---|---|
 | 1 | 0:00–0:05 | Uğur, Vosvos'un köpüklü kaputunu kocaman bir süngerle ovuyor. Vosvos gıdıklanıyor: far gözlerini sıkıca kapatıp kıkırdıyor, süspansiyonunun üstünde sağa sola kıpırdıyor. İlayda elinde baloncuk çubuğuyla gülüyor. | Gıcırdayan sünger, Vosvos'un sözsüz kıkırtısı, İlayda'nın gülüşü, kuş sesleri |
-| 2 | 0:05–0:10 | İlayda kocaman bir baloncuk üflüyor. Baloncuk süzülüp Vosvos'un iki gözünün tam arasına konuyor ve patlıyor. Vosvos'un gözleri şaşılaşıyor, kirpikleri titriyor, geriye doğru yaslanıyor ve… HAPŞU! Kaputtaki köpük bulut gibi fırlayıp Uğur'la İlayda'yı tepeden tırnağa kaplıyor. | Baloncuk "pıt", "a… a…" birikmesi, kocaman "HAPŞU!", köpük "vuuş" |
-| 3 | 0:10–0:15 | Köpükten adam olmuş Uğur ve İlayda gözlerini silip birbirine bakıyor, kahkahayı basıyor ve birlikte: "Çok yaşa Vosvos!" Vosvos mutlulukla göz kırpıyor, iki kez zıplıyor ve iki neşeli korna çalıyor. Güneşte baloncuklar yükseliyor. | Kahkaha, replik, iki kısa korna |
+| 2 | 0:05–0:10 | İlayda kocaman bir baloncuk üflüyor. Baloncuk süzülüp Vosvos'un iki gözünün tam arasına konuyor ve patlıyor. Vosvos'un gözleri şaşılaşıyor, kirpikleri titriyor, geriye doğru yaslanıyor ve… HAPŞU! Kaputtaki köpük havaya fırlayıp Uğur'la İlayda'nın başına şapka gibi konuyor. | Baloncuk "pıt", "a… a…" birikmesi, kocaman "HAPŞU!", köpük "vuuş" |
+| 3 | 0:10–0:15 | Başları köpüklü Uğur ve İlayda birbirine bakıyor, kahkahayı basıyor ve birlikte: "Çok yaşa Vosvos!" Vosvos mutlulukla göz kırpıyor, iki kez zıplıyor ve iki neşeli korna çalıyor. Güneşte baloncuklar yükseliyor. | Kahkaha, replik, iki kısa korna |
+
+K1'de onaylanan metinde köpük ikiliyi "tepeden tırnağa" kaplıyordu; kareler üretilirken başlarına şapka gibi
+konan köpük daha okunaklı çıktı ve senaryo buna uyduruldu.
 
 ### Rubrik (89/100, yeniden yazım 0)
 
@@ -39,7 +44,7 @@ Senarist rubriği anlatımlı videolar için yazılmıştır; sözsüz kısa fil
 | Açıklık | 10 | Sözsüz bile tek izleyişte anlaşılır: gıdıklanma → baloncuk → hapşırık → köpük. |
 | Tempo | 9 | Her çekim yeni bir olay getirir; ölü an yok. |
 | Doğruluk | 10 | Bilgi iddiası yok. |
-| Özgünlük | 7 | Hapşırık gagı bilinen bir kalıp; "Çok yaşa / korna" karşılığı ve arabanın köpükle hapşırması onu ayırır. |
+| Özgünlük | 7 | Hapşırık şakası bilinen bir kalıp; "Çok yaşa / korna" karşılığı ve arabanın köpükle hapşırması onu ayırır. |
 | Görselleştirilebilirlik | 8 | Üç karakter tek karede ve köpük fiziği modeli zorlayabilir; her çekime tek eylem verildi. |
 | Süre | 10 | 3 × 5 sn = 15 sn; tek replik bir saniyeye sığar. |
 | Ton | 10 | Neşeli, güvenli, kimse incinmiyor. |
@@ -52,19 +57,22 @@ Senarist rubriği anlatımlı videolar için yazılmıştır; sözsüz kısa fil
 - **Sanat stili:** stilize 3B animasyon filmi görünümü, karakter kareleriyle aynı üslup; yuvarlak, yumuşak yüzeyler.
 - **Palet:** Vosvos sarısı (neşe, ana karakter), gökyüzü mavisi (ferahlık), köpük beyazı (oyun), çimen yeşili (güvenli bahçe).
 - **Işık:** sabah güneşi, sıcak ve yumuşak gölgeler; köpükte ve baloncuklarda gökkuşağı yansımaları.
-- **Kadraj:** dikey 9:16. Özneler orta üçte birde, alt beşte bir altyazı için boş. Kamera göz hizasının biraz
-  altında, çocuk boyunda.
-- **Mekân:** evin önünde güneşli, sakin bir bahçe yolu: çimen, beyaz çit, mavi kova. İri ve sade kütleler.
-- **Karakterler:** kayıtlı karelerdeki gibi, giysi değişmez. Vosvos'un ağzı yok, ifade gözlerden ve gövde
-  hareketinden gelir.
-- **Kaçınılacaklar:** marka, logo, amblem, karede yazı; korkutucu ifade; tehlikeli eylem; arabanın içinde ya da
-  üstünde çocuk.
+- **Kadraj:** dikey 9:16, orta-geniş çekim, kamera göz hizasında. Özneler orta üçte birde, alt beşte bir altyazı
+  için boş. Uğur solda, İlayda sağda, Vosvos ortada üç çeyrek önden.
+- **Mekân:** evin önünde güneşli, sakin bir bahçe yolu: çimen, beyaz çit, mavi kova, arkada bulanık eski cumbalı
+  Türk evleri. İri ve sade kütleler.
+- **Karakterler:** kayıtlı karelerdeki gibi, giysi değişmez. Uğur ve İlayda aynı yaşta yetişkinler; İlayda
+  Uğur'dan biraz kısa, arabanın tavanından uzun. Uğur'un saçında ve sakalında beyaz yok (KR-029). Vosvos'un
+  ağzı yok, ifade gözlerden ve gövde hareketinden gelir.
+- **Kaçınılacaklar:** marka, logo, amblem, karede yazı; korkutucu ifade; tehlikeli eylem; İlayda'yı çocuk
+  boyunda ya da çocuk yüzlü göstermek; Uğur'da kır saç ya da sakal.
 
 ### Referans ihtiyacı
 
-Karakter kareleri hazır: Vosvos (ön plakalı `f1b2c226-…`, yan `9f2898cc-…`), Uğur (karakter sayfası `21b6ebd0-…`,
-el sallama `844be041-…`), İlayda (karakter sayfası `d258b7c0-…`, el sallama `a9bb1320-…`). Mekân için ayrı
-referans üretilmez: 1. kare mekânı kurar, 2. ve 3. kare onu referans alır.
+Karakter kareleri hazır: Vosvos (ön plakalı `f1b2c226-…`, yan `9f2898cc-…`), Uğur (beyazsız karakter sayfası
+`389020d5-…`, beyazsız el sallama `06489206-…`), İlayda (karakter sayfası `d258b7c0-…`, el sallama `a9bb1320-…`).
+Mekân için ayrı referans üretilmez: K-1 mekânı kurar, K-2 ve K-3 onu referans alır. İlayda'nın kendi kareleri tek
+başına verildiğinde model onu çocuk boyunda çizebiliyor; tarifte yetişkin boy ve oran açıkça yazılır.
 
 ### Üretim düzeni
 
@@ -73,35 +81,36 @@ referans üretilmez: 1. kare mekânı kurar, 2. ve 3. kare onu referans alır.
 2. **K2:** kareler ve klip bütçesi onaya sunulur.
 3. **Klipler** (`seedance_2_0_mini`, 720p, 9:16, 5 sn, yerleşik ses açık; klip başına 5 kredi): her klip kendi
    karesiyle başlar. 2. klip K-3 ile biter, böylece 2→3 geçişi kesintisiz olur. Her klipte Vosvos ön karesi,
-   Uğur ve İlayda karakter sayfaları referans verilir.
+   Uğur'un beyazsız karakter sayfası ve İlayda'nın karakter sayfası referans verilir.
 
 ### Kare ve klip tarifleri
 
-Tarifler İngilizcedir (model girdisi). Ortak satır her tarifin başına eklenir:
+Tarifler İngilizcedir (model girdisi). Ortak satır her tarifin başına eklenir (K-2 ve K-3'te ayrıca "reference
+image 1 is the established scene" cümlesiyle K-1 mekân referansı olarak tanıtılır):
 
 > Stylized 3D animated feature film look, soft rounded shapes, warm morning sunlight, soft vibrant colors,
 > vertical 9:16, subjects in the middle third, lower fifth kept clear. Characters exactly as in the reference
 > images: a bright yellow lowered classic round car character with headlight eyes (pupils, highlights,
 > eyelids) and no mouth, chrome roof rack with wooden slats, white sun visor, white wheels, its own license
-> plate; an adult man with short curly dark hair with grey strands, full short greyish beard, black wool zip
-> jacket with two flap chest pockets, white t-shirt, thin silver chain, black drawstring joggers, white
-> sneakers; a young girl with long wavy auburn hair half-up with a cream pearl claw clip, freckles, small gold
-> hoop earrings, white t-shirt, black trousers, white sneakers. No text, no logos, no brand emblems.
+> plate; an adult man with short curly dark brown-black hair and a full short dark beard with no grey at all,
+> black wool zip jacket with two flap chest pockets, white t-shirt, thin silver chain, black drawstring joggers,
+> white sneakers; a grown adult woman of exactly the same age as the man, with the same face design as her
+> references but clearly adult: mature adult face, adult body proportions with the same head-to-body ratio as
+> the man, only slightly shorter than him and clearly taller than the car's roof; long wavy auburn hair half-up
+> with a cream pearl claw clip, freckles, small gold hoop earrings, white t-shirt, black trousers, white
+> sneakers. Absolutely no children in the image. No text, no logos, no brand emblems.
 
 | Kare | Tarif |
 |---|---|
-| K-1 | A sunny quiet front-garden driveway with green lawn, a white picket fence and a blue bucket. The yellow car stands in three-quarter front view, its hood covered in fluffy white soap foam. The man scrubs the hood with a big yellow sponge; the ticklish car giggles with its headlight eyes squeezed shut, body tilted slightly on its suspension. The girl stands by the front fender holding a bubble wand, laughing. Medium-wide shot, camera slightly below eye level. |
-| K-2 | The same driveway as the reference keyframe. Medium close shot of the car's front. The girl blows a big shimmering soap bubble from her wand; the bubble floats onto the car right between its headlight eyes. The car's eyes go wide and cross-eyed staring at the bubble, eyelids fluttering, about to sneeze. The man stands behind with the sponge, leaning in curiously. Foam still on the hood. |
-| K-3 | The same driveway as the reference keyframe. The man and the girl are covered head to toe in fluffy white soap foam, foam piled on their heads like hats, laughing at each other. The yellow car, now clean and shiny, looks at them with happy crescent-shaped eyes. Dozens of soap bubbles float in the sunlight with rainbow reflections. Medium-wide shot. |
+| K-1 | A sunny quiet front-garden driveway with green lawn, a white picket fence, a blue bucket, trees and old Turkish-style houses with wooden bay windows softly blurred in the background. The yellow car stands in three-quarter front view, its hood covered in fluffy white soap foam. The man and the woman stand side by side at the front of the car. The man scrubs the hood with a big yellow sponge; the ticklish car giggles with its headlight eyes squeezed shut, body tilted slightly on its suspension. The woman holds a bubble wand and laughs. Both adults fully visible, standing upright. Medium-wide shot, camera at eye level. |
+| K-2 | Same framing as reference image 1. The woman, standing at the right behind the front of the car, has just blown a big shimmering soap bubble from her wand; the bubble rests on the car's nose between its two headlight eyes. The car's headlight eyes are wide open and comically cross-eyed, staring at the bubble, about to sneeze. The man at the left holds the sponge on the hood and leans in curiously. Foam still on the hood. |
+| K-3 | Same framing as reference image 1, just after a big sneeze. The man and the woman each have a big fluffy pile of white soap foam on their heads like a hat and flecks of foam on their shoulders; faces clearly visible, laughing joyfully at each other. The car's hood is clean and shiny; the car looks at them with happy crescent-shaped eyes. Dozens of soap bubbles float in the sunlight. The yellow sponge lies on the ground. |
 
 | Klip | Başlangıç / bitiş | Hareket ve ses tarifi |
 |---|---|---|
-| 1 | K-1 / — | The man scrubs the foamy hood in small circles. The ticklish car giggles: eyes squeezed shut, body wiggling side to side on its suspension, foam wobbling. The girl laughs and claps. Slow push-in. Sound: squeaky sponge, cute high-pitched wordless car giggles, girl's laughter, birdsong. No background music. |
-| 2 | K-2 / K-3 | The bubble on the car's nose pops. The car's eyes flutter, it leans back on its rear wheels, then a huge cartoon sneeze: the whole car jolts forward and bounces, the foam on its hood blasts up in a big white puff and lands on the man's and the girl's heads like fluffy hats, with flecks on their shoulders, and dozens of soap bubbles fly into the air. Static camera, small shake on the sneeze. Sound: bubble pop, "ah… ah…" build-up, big funny sneeze, foam whoosh. No background music. |
-| 3 | K-3 / — | The man and the girl, with fluffy foam hats on their heads, look at each other, burst out laughing and say together in Turkish: "Çok yaşa Vosvos!" The car blinks happily, bounces twice on its suspension and honks two short cheerful beeps. Bubbles drift upward. Gentle pull-back. Sound: laughter, the Turkish line, two cute horn beeps. No background music. |
-
-Klip 2 ve 3'ün tarifleri kareler üretildikten sonra K-3'e uyduruldu: köpük ikiliyi tepeden tırnağa kaplamıyor,
-başlarına şapka gibi konuyor.
+| 1 | K-1 / — | The man scrubs the foamy hood in small circles. The ticklish car giggles: eyes squeezed shut, body wiggling side to side on its suspension, foam wobbling. The woman laughs and blows a few small bubbles. Slow push-in. Sound: squeaky sponge, cute high-pitched wordless car giggles, the woman's laughter, birdsong. No background music. |
+| 2 | K-2 / K-3 | The big bubble drifts down onto the car's nose between its headlight eyes and pops. The car's eyes flutter, it leans back on its rear wheels, then a huge cartoon sneeze: the whole car jolts forward and bounces, the foam on its hood blasts up in a big white puff and lands on the man's and the woman's heads like fluffy hats, with flecks on their shoulders, and dozens of soap bubbles fly into the air. Static camera, small shake on the sneeze. Sound: bubble pop, "ah… ah…" build-up, big funny sneeze, foam whoosh. No background music. |
+| 3 | K-3 / — | The man and the woman, with fluffy foam hats on their heads, look at each other, burst out laughing and say together in Turkish: "Çok yaşa Vosvos!" The car blinks happily, bounces twice on its suspension and honks two short cheerful beeps. Bubbles drift upward. Gentle pull-back. Sound: laughter, the Turkish line, two cute horn beeps. No background music. |
 
 ### Ses ve müzik brifi
 
@@ -117,29 +126,43 @@ başlarına şapka gibi konuyor.
 - 0:11 civarında "Çok yaşa Vosvos!" altyazısı; kornalarda küçük nota simgeleri isteğe bağlı.
 - Kapanışta yarım saniyelik "Vosvos" yazısı isteğe bağlı.
 
-## Kareler (8 Aralık 2026)
+## Kareler
 
-Model `nano_banana_2_1`, 9:16, 1k (768×1376), kare başına 1,5 kredi; toplam 4,5 kredi, bakiye 683,35 → 678,85.
-K-1 altı karakter karesiyle, K-2 ve K-3 ayrıca K-1'i mekân referansı alarak üretildi. Dosyalar Higgsfield
-hesabında; aşağıdakiler iş kimlikleridir. Üçü de yerleşik tarayıcıda yakından denetlendi.
+Model `nano_banana_2_1`, 9:16, 1k (768×1376), kare başına 1,5 kredi. Dosyalar Higgsfield hesabında; aşağıdakiler
+iş kimlikleridir. Her kare yerleşik tarayıcıda yakından denetlendi.
+
+### 2. set · geçerli (İ-075)
+
+Uğur'un beyazsız kareleriyle; İlayda yetişkin olarak tarif edildi. K-1 iki denemede tuttu: ilk denemede
+(`54a6c475-cd3f-40ff-9877-6c44f60512bf`) Uğur doğruydu ama İlayda hâlâ çocuk boyunda ve çocuk yüzlüydü; yetişkin
+boy ve oran açıkça yazılınca düzeldi. Bu set 6 kredi (dört kare).
 
 | Kare | İş kimliği | Denetim |
 |---|---|---|
-| K-1 | `a158e543-fe86-45d9-a7ea-0aaa8f06ef2d` | Vosvos far gözlerini sıkmış kıkırdıyor, kaput köpüklü; Uğur süngerle ovuyor, İlayda baloncuk çubuğuyla gülüyor. Plaka doğru. Arka planda eski Türk evleri ve beyaz çit. |
-| K-2 | `b6a790df-4e62-47fe-ace5-9bf90b5cfc86` | Kocaman baloncuk iki gözün arasında; Vosvos şaşı bakıyor, İlayda ve Uğur meraklı. Kadraj K-1'le aynı (tarifte "yakın" istenmişti); yakınlaşma klip hareketiyle verilir. |
-| K-3 | `64921ced-7ebb-476d-89f9-21a69c383c65` | Uğur ve İlayda'nın başında köpük şapka, havada baloncuklar, Vosvos'un gözleri mutlu hilal. Sapma: köpük tepeden tırnağa değil, başta ve omuzlarda; kaputta biraz köpük ve Uğur'un eli kaputta kalmış. |
+| K-1 | `ab8a1c18-a0f7-4abc-a3d6-b979f0d6a0d6` | Uğur solda süngerle ovuyor, İlayda sağda baloncuk çubuğuyla gülüyor; ikisi aynı boyda, aynı yaşta görünüyor. Uğur'da beyaz yok. Vosvos far gözlerini sıkmış kıkırdıyor, plaka doğru. Arkada cumbalı eski evler. |
+| K-2 | `bd33790a-40b1-466f-b79b-1192ee2ba7ee` | İlayda baloncuğu üflemiş, Vosvos ve Uğur şaşkın bakıyor. Sapma: baloncuk burnun üstünde değil, ön camın önünde havada; klip 2'de burna süzülüp patlar. |
+| K-3 | `ca87783d-49f9-4139-8a71-b79930c1ac27` | İkisinin başında köpük şapka, birbirine bakıp gülüyorlar; kaput temiz, Vosvos'un gözleri mutlu hilal, havada baloncuklar, sünger yerde. |
 
-Üç karede mekân, ışık, kadraj ve karakterler tutarlı. K-1 ile K-3 aynı kadrajda olduğu için klip 2'nin K-3'le
-bitmesi kesintisiz geçiş verir.
+### 1. set · iptal (İ-075)
 
-## Bütçe (ücretsiz tahmin, 8 Aralık 2026)
+İlayda'yı çocuk, Uğur'u kır saçlı gösterdiği için kullanılmıyor. 4,5 kredi.
 
-| Kalem | Adet | Birim | Toplam |
-|---|---|---|---|
-| Kare, `nano_banana_2_1` 9:16 1k, altı referansla | 3 | 1,5 | 4,5 |
-| Klip, `seedance_2_0_mini` 720p 9:16 5 sn, yerleşik sesli | 3 | 5 | 15 |
-| **Toplam** | | | **19,5** |
+| Kare | İş kimliği |
+|---|---|
+| K-1 | `a158e543-fe86-45d9-a7ea-0aaa8f06ef2d` |
+| K-2 | `b6a790df-4e62-47fe-ace5-9bf90b5cfc86` |
+| K-3 | `64921ced-7ebb-476d-89f9-21a69c383c65` |
 
-Tavan video başına 80 kredi (KR-025). Bir kare ve bir klip yenilense bile toplam 26 kredi olur. Karşılaştırma:
-tek parça 15 sn klip 15 kredi tutar, ama bir anı düzeltmek için bütün klip yeniden üretilir; bu yüzden üç çekim
-seçildi. Kareler sonrası bakiye 678,85.
+## Bütçe
+
+| Kalem | Kredi |
+|---|---|
+| 1. set kareler (iptal) | 4,5 |
+| 2. set kareler (K-1 iki deneme dahil) | 6 |
+| **Bu filme harcanan** | **10,5** |
+| Üç klip, `seedance_2_0_mini` 720p 9:16 5 sn, yerleşik sesli (ücretsiz tahmin) | 15 |
+| **Klipler dahil toplam** | **25,5** |
+
+Tavan video başına 80 kredi (KR-025). Uğur'un beyazsız kareleri (3 kredi) karakter kaydına harcandı, bu filmin
+bütçesine yazılmadı. Tek parça 15 sn klip de 15 kredi tutar, ama bir anı düzeltmek için bütün klip yeniden
+üretilir; bu yüzden üç çekim seçildi. Bakiye 669,85.

@@ -1119,3 +1119,29 @@ Uygulama notu: üç kare `nano_banana_2_1` ile üretildi (K-1 `a158e543-fe86-45d
 678,85. K-1 önce üretildi, K-2 ve K-3 onu mekân referansı aldı. Üçü de denetlendi: karakterler ve mekân tutarlı.
 Sapmalar: K-2'nin kadrajı yakın değil; K-3'te köpük ikiliyi tepeden tırnağa kaplamıyor, başlarına şapka gibi
 konuyor. Klip 2 ve 3 tarifleri buna göre güncellendi. K2 soruldu.
+
+## İ-075 · 8 Aralık 2026 · Uğur ve İlayda aynı yaşta, beyazlar silinsin
+
+Hapşu! kareleri raporunun ardından yazıldı. Rapordaki soru: "Kareleri onaylayıp üç klibi üreteyim mi? (15 kredi)"
+
+> İLAYDA VE UĞUR AYNI YAŞTALAR. UĞUR KARAKTERİNİN SAÇI VE SAKALINDAKİ BEYAZLARI SİL. KARAKTERİ BEYAZ SAÇ VE SAKALDAN ARINDIRIP ÖYLE KAYDET . SONRAKİ VİDEOLARDA DA İLAYDA VE UĞURU AYNI YAŞTA OLARAK KURGULA.
+
+Bağlayıcı noktalar
+
+1. İlayda ve Uğur aynı yaştadır.
+2. Uğur karakterinin saçındaki ve sakalındaki beyazlar silinir.
+3. Karakter, beyaz saç ve sakaldan arındırılmış hâliyle kaydedilir.
+4. Sonraki videolarda da İlayda ve Uğur aynı yaşta kurgulanır.
+5. Claude'un çıkarımı: K2 verilmedi; Hapşu! kareleri İlayda'yı çocuk, Uğur'u kır saçlı gösterdiği için ("da"
+   ekiyle) bu filme de uygulanır, kareler yeniden üretilir. İlayda kaydındaki "kız çocuğu" tanımı yanlıştır,
+   düzeltilir. Beyaz silme işi onaylı kare modeliyle (`nano_banana_2_1`, KR-028) görsel düzenleme olarak
+   yapılır; yüz, giysi ve poz değişmez.
+
+Uygulama notu: Uğur'un iki Gemini karesinden yalnızca saç, sakal, bıyık ve kaş rengi değiştirildi
+(`nano_banana_2_1` düzenleme; karakter sayfası iş `389020d5-d0dd-4b06-bbf6-4feab881332b`, el sallama iş
+`06489206-2596-4ba4-bdd8-a3036df0aebf`; 3 kredi). Eskisiyle yan yana karşılaştırıldı: yüz, giysi ve poz aynı, beyaz
+yok. "Uğur Animasyon" elementine bu iki kare bağlandı; iki elementin tanımına "aynı yaşta yetişkin" yazıldı.
+İlayda kaydındaki "kız çocuğu" yanlıştı, düzeltildi. Hapşu! kareleri yenilendi: K-1'in ilk denemesinde İlayda
+hâlâ çocuk boyundaydı (`54a6c475-cd3f-40ff-9877-6c44f60512bf`), yetişkin boy ve oran açıkça yazılınca düzeldi
+(`ab8a1c18-a0f7-4abc-a3d6-b979f0d6a0d6`); K-2 `bd33790a-40b1-466f-b79b-1192ee2ba7ee`, K-3
+`ca87783d-49f9-4139-8a71-b79930c1ac27`. Bu turda toplam 9 kredi; bakiye 678,85 → 669,85. Karar KR-029. K2 soruldu.

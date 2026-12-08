@@ -6,7 +6,12 @@ penceresinden geldi (İ-072). **Durum:** Higgsfield'a kayıtlı. Kareleri kullan
 
 ## Görünüm
 
-- Stilize 3B animasyon filmi görünümünde bir kız çocuğu; Uğur Animasyon'la aynı üslup.
+- Stilize 3B animasyon filmi görünümünde yetişkin bir kadın; Uğur Animasyon'la aynı üslup.
+- **Yaş:** Uğur Animasyon'la aynı yaşta (İ-075). Bütün videolarda ikisi akran olarak kurgulanır. İlk kayıtta
+  "kız çocuğu" yazılmıştı; bu Claude'un yanlış okumasıydı, düzeltildi.
+- **Tarif notu:** kareleri tek başına referans verildiğinde model onu çocuk boyunda çizebiliyor (Hapşu! 1. set).
+  Tarifte açıkça yazılır: "a grown adult woman of exactly the same age as the man, mature adult face, adult body
+  proportions, only slightly shorter than him; absolutely no children".
 - Uzun, dalgalı, kızıla çalan kahverengi saç; yarım toplu, arkada inci süslü krem renkli mandal toka.
 - İri, sıcak kahverengi gözler; burnunda ve yanaklarında çiller; kapalı ağızla gülümseme.
 - Küçük altın halka küpeler, ince altın zincir bileklik.
@@ -24,6 +29,7 @@ Dosyalar depoya eklenmedi; Higgsfield hesabında durur. 8 Aralık 2026'da yerle�
 ## Higgsfield kaydı
 
 - Element: "İlayda Animasyon", çağrı adı `char_i-layda-animasyon` (Higgsfield adı kendisi türetti, "İ" harfini
-  böldü), kategori karakter, kimlik `b86485a0-2b84-4625-b366-c1d4bf82b202`; iki kare bağlı.
+  böldü), kategori karakter, kimlik `b86485a0-2b84-4625-b366-c1d4bf82b202`; iki kare bağlı. Element tanımı
+  8 Aralık 2026'da "Uğur Animasyon'la aynı yaşta yetişkin kadın, çocuk değil" olarak düzeltildi (İ-075).
 - Kullanım: destekleyen modellerde tarife `<<<kimlik>>>` yazılır (`referanslar/vosvos.md`). Desteklemeyen
   modellerde kareler medya kimliğiyle referans görsel olarak verilir.
