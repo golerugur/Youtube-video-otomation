@@ -12,7 +12,8 @@ Geçerli karar İ-088: klipte "çok yaşa vosvos" denen yerde, klibin kendi repl
 2") "Çok yaşa, Vosvos!" çalar; klibin kalan sesi olduğu gibi kalır. Klibin üzerinde dinleme önizlemesi yerel
 sayfada; kullanıcı 2. okumayı seçti (İ-089). Videonun tamamında erkek sesi kullanıcının sesidir (İ-084, KR-030).
 Film müziksiz kalır (İ-090). Faz 5: dört dosya indirildi ve kaba kurgu FFmpeg ile kuruldu (İ-093, KR-033;
-"Kaba kurgu" bölümü); kullanıcının izlemesi bekliyor. Sonra CapCut'ta son rötuş, kalite rubriği ve K3. 02 araştırma atlandı: film kurgu, bilgi iddiası içermiyor.
+"Kaba kurgu" bölümü) ve onaylandı (İ-094). Rötuş listesi hazır; CapCut'ta son rötuş kullanıcıda. Sonra kalite
+rubriği ve K3. 02 araştırma atlandı: film kurgu, bilgi iddiası içermiyor.
 
 ## Aşama 01 · Brif
 
@@ -256,6 +257,23 @@ Yol: bilgisayarda FFmpeg 9.0.2 (S4, KR-033). Dosyalar proje klasörünün, depon
   1→2 geçişi birebir aynı; 1,85–3,6 sn arasında özgün replik yok, yerinde okuma var. Geçiş kareleri görüldü:
   1→2 iki ayrı çekim arasında düz kesme, 2→3 aynı K-3 karesinden kesintisiz. Her parçada ses görüntüden 0,046 sn
   uzun olduğu için iki kesmede birer kare tekrar eder; senkron her parçada korunur.
+- **Onay:** kullanıcı kaba kurguyu uygun buldu (İ-094).
+
+## Son rötuş (CapCut, Faz 5)
+
+CapCut'ın API'si yok; rötuşu ve dışa aktarmayı kullanıcı yapar. Editör listesi `kurgu\capcut-rotus-listesi.txt`
+dosyasında, aynısı aşağıda. Sese dokunulmaz.
+
+| Sıra | Başlık | Zaman | Yapılacak |
+|---|---|---|---|
+| 1 | yazı | 0:07,1–0:07,6 | Hapşırık anında iri "HAPŞU!" yazı balonu; beyaz harf, Vosvos sarısı balon (önerilen) |
+| 2 | geçiş | 0:07,1 | İki karelik küçük yakınlaştırma darbesi, %108 → %100 (önerilen) |
+| 3 | altyazı | 0:12,1–0:14,0 | "Çok yaşa, Vosvos!" alt güvenli bölgede, beyaz yazı, koyu kontur ya da gölge (önerilen) |
+| 4 | yazı | 0:14,1–0:14,9 | Kornalarda küçük nota simgeleri (isteğe bağlı) |
+| 5 | yazı | 0:14,8–0:15,26 | Kapanışta yarım saniyelik "Vosvos" yazısı (isteğe bağlı) |
+| 6 | dışa aktarma | — | 1080×1920, 30 kare/sn, H.264; klipler 24 kare/sn, takılma görülürse 24 |
+| 7 | dışa aktarma | — | Müzik, şablon ya da CapCut bitiş kartı eklenmez |
+| 8 | dışa aktarma | — | `kurgu\hapsu-final.mp4` adıyla kaydedilir; kalite kontrol bu dosyayla yapılır |
 
 ## Bütçe
 

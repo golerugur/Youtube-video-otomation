@@ -1459,3 +1459,21 @@ bayt bayt aynı. Kaba kurgu FFmpeg 9.0.2 ile kuruldu (`kurgu\hapsu-kaba-kurgu.mp
 klip 3'ün sesi 1,85–3,6 sn arasında 30 ms geçişle kapatıldı, 2. okuma 1,87 sn'ye birim kazançla eklendi.
 Denetim: ses zarfı özgün kliplerle karşılaştırıldı (değişen yalnızca replik aralığı), geçiş kareleri görüldü (1→2
 düz kesme, 2→3 kesintisiz). Kaba kurgu kullanıcıya gönderildi. Kredi harcanmadı.
+
+## İ-094 · 8 Aralık 2026 · Kaba kurgu uygun
+
+"Kaba kurgu uygun mu?" sorusunun altındaki yanıt düğmesinden gönderildi.
+
+> Uygun
+
+Bağlayıcı noktalar
+
+1. Hapşu!'nun kaba kurgusu (`hapsu-kaba-kurgu.mp4`, 15,26 sn) onaylanmıştır.
+2. Claude'un çıkarımı: sıradaki iş CapCut'ta son rötuştur; CapCut'ın API'si olmadığı için rötuşu ve dışa aktarmayı
+   kullanıcı yapar (plan, Faz 5 "Senden gereken"). Claude rötuş listesini (Editör) hazırlar; dönen dosyayı kalite
+   rubriğiyle puanlar, ardından K3 sorulur.
+
+Uygulama notu: Editör talimatına (`ajanlar/promptlar/editor.md`) göre sekiz maddelik rötuş listesi hazırlandı: üç
+önerilen (HAPŞU! balonu, yakınlaştırma darbesi, altyazı), iki isteğe bağlı (nota simgeleri, kapanış yazısı), üç
+dışa aktarma maddesi. Liste kaba kurgunun yanına `kurgu\capcut-rotus-listesi.txt` olarak ve `referanslar/hapsu.md`
+içine yazıldı. Sese dokunulmaz. CapCut rötuşu ve dışa aktarma kullanıcıda.
