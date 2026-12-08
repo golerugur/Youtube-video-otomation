@@ -32,7 +32,8 @@ Elementten çıkarıldı, silinmedi; beyazsız kareler bunlardan türetildi.
 
 ## Ses
 
-Karakterin sesi kullanıcının kendi sesidir (İ-079). ElevenLabs hesabında iki klon var:
+Karakterin sesi kullanıcının kendi sesidir (İ-079). **Videoların tamamında erkek sesi budur** (İ-084, KR-030);
+kliplerin yerleşik sesindeki erkek sesleri bununla değiştirilir. ElevenLabs hesabında iki klon var:
 
 - **"uğur göler 2"** (`THPcPX0G9Z5P8JH59qDL`): anlık klon, Türkçe. **Kullanılan ses budur.** İlk kullanım: Hapşu!
   repliği, model `eleven_v4` (`referanslar/hapsu.md`).

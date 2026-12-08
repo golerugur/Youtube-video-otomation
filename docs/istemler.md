@@ -1282,3 +1282,18 @@ geçici klasörde açıldı, orada betik çalışmadı; `web/yerel/hapsu-replik-
 sunucusuna taşındı ve `web/yerel/` git dışına alındı (hesap kimliği ve imzalı adresler içerir). Kullanıcı ilk
 sürümü dinledi; klibin sesi %30'a kısıldığı için iki replik üst üste duyuldu (İ-083). Sayfada klibin sesi 1,8 sn'den
 okumanın sonuna kadar tamamen kapatıldı ve yeniden açıldı; ses düzeyleri tarayıcıda sınandı. Dosya indirilmedi.
+
+## İ-084 · 8 Aralık 2026 · Videonun tamamında erkek sesi Uğur Göler
+
+Replik önizlemesi düzeltilirken, tur ortasında gönderildi.
+
+> videonun tamamında erkek sesi olarak uğur göler i kullan.
+
+Bağlayıcı noktalar
+
+1. Videonun tamamında erkek sesi olarak "Uğur Göler" sesi kullanılır.
+2. Claude'un çıkarımı: erkek sesi Uğur Animasyon karakterinin sesidir; ElevenLabs'teki kullanıcının kendi ses
+   klonudur. Profesyonel klon "uğur göler" eğitilmediği için şimdilik "uğur göler 2" kullanılır; eğitim
+   tamamlanınca profesyonel klona geçilir. Karar sonraki videolar için de geçerli sayılır (KR-030). Hapşu!'da
+   replik bu sesle seslendirildi; kliplerin yerleşik seslerinde Uğur'a ait başka ses (gülüş vb.) varsa onların da
+   bu sesle yenilenmesi gerekir.

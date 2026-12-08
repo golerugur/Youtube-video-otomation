@@ -8,8 +8,9 @@
 (İ-075, KR-029); geçerli olan 2. settir. K2 verildi, üç klip üretildi (İ-076). Vosvos'ta beliren ağız bu
 film için kabul edildi, klipler yeniden üretilmeyecek (İ-077). Klip 3'teki replikte "Vosvos" tonlaması yanlış
 çıktı (İ-079); replik "Çok yaşa, Oynak!" oldu (İ-082) ve ElevenLabs'te Uğur'un sesiyle ("uğur göler 2") iki okuma
-olarak seslendirildi. Klibin üzerinde dinleme önizlemesi yerel sayfada (İ-081, İ-083). **Bekleyen:** okuma
-seçimi, müzik (S5). Birleştirme Faz 5 işidir. 02 araştırma atlandı: film kurgu, bilgi iddiası içermiyor.
+olarak seslendirildi. Klibin üzerinde dinleme önizlemesi yerel sayfada (İ-081, İ-083). Videonun tamamında erkek
+sesi kullanıcının sesidir (İ-084, KR-030). **Bekleyen:** okuma seçimi; kliplerin yerleşik sesinde replik dışında
+Uğur'a ait ses (gülüş vb.) olup olmadığı; müzik (S5). Birleştirme Faz 5 işidir. 02 araştırma atlandı: film kurgu, bilgi iddiası içermiyor.
 
 ## Aşama 01 · Brif
 
