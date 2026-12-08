@@ -1755,3 +1755,15 @@ dışındaki medya klasörüdür (`%USERPROFILE%\Videos\video-otomasyon`) ve yal
 açar, oradan kaydedilir). Tarayıcı bölmesinde sınandı: üç video yükleniyor (496×864 10,08 sn; 1080×1920 15,32 sn;
 834×1112 10,08 sn), beş yerel indirme bağlantısı 200 dönüyor, boyutlar dosyalarla aynı, yatay taşma yok. Sunucuda
 bölümlü istek (Range) desteği yok; küçük dosyalarda oynatma etkilenmedi. Kredi harcanmadı.
+
+## İ-110 · 8 Aralık 2026 · Zıplayan cüce indirilmesin
+
+Önizleme raporunun altındaki yanıt düğmesinden gönderildi. Soru: "Zıplayan cüce klibini de indirip ona indirme
+düğmesi ekleyeyim mi?"
+
+> Gerek yok
+
+Bağlayıcı noktalar
+
+1. Zıplayan cüce klibi bilgisayara indirilmez; önizlemede Higgsfield'dan akışla oynamaya devam eder.
+2. Claude'un çıkarımı: önizleme işi (İ-109) bu hâliyle tamamdır; ek iş yapılmaz, kredi harcanmaz.
