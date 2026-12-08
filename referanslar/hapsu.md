@@ -145,6 +145,23 @@ ElevenLabs'te yeniden seslendirildi ve kullanıcının isteğiyle "Çok yaşa, O
   klibin sesi konuşma ve efekt diye ayrıştırılır (ayrıca sorulur). Senaryoda replik ikisinin ağzındandı; yeni
   seste yalnızca Uğur söylüyor.
 
+### Uğur'un gülüşleri (İ-084, İ-085)
+
+Kliplerin yerleşik sesinde Uğur'un gülüşleri de var; KR-030 gereği kullanıcının sesiyle yenilenir. Ses karışık
+(Uğur, İlayda, araba, efektler) olduğu için iki yol var; ikisi de ElevenLabs akışında, dosya indirmeden yapılır
+(ses değiştirici, ses ayırıcı, konuşmadan metne, ses efekti ve ffmpeg'li çalışma alanı düğümleri mevcut).
+
+1. **Yalnızca Uğur'u çevir:** her klibin sesi konuşmadan metne aracıyla konuşmacılara ayrılır, Uğur'un gülüş
+   aralıkları bulunur; o aralıklarda ses ayırıcıyla çıkarılan ses, ses değiştiriciyle "uğur göler 2"ye çevrilir
+   ve klibin sesine geri konur. İlayda'nın sesi, efektler ve zamanlama kliptekiyle aynı kalır. Zayıf yanı: ikisi
+   aynı anda güldüğünde sesler ayrılamaz; o anlar ya ikisi birden çevrilir ya da olduğu gibi kalır.
+2. **Sesi baştan kur:** kliplerin sesi tamamen kaldırılır. Uğur'un gülüşleri "uğur göler 2" ile, efektler
+   (sünger, kıkırtı, baloncuk, hapşırık, köpük, korna, kuş) ElevenLabs ses efektiyle yeniden üretilir. Temiz ve
+   tam denetimli; ama İlayda için de bir ses seçilmesi gerekir ve gülüşler dudak hareketine elle oturtulur.
+
+İkisinde de Higgsfield kredisi harcanmaz; ElevenLabs maliyeti birkaç yüz kredi düzeyindedir (hesapta yaklaşık
+130.000). Kesin tutar yol seçilince ücretsiz tahminle çıkarılır. Yol kullanıcıya soruldu.
+
 ### Ses ve müzik brifi
 
 - **Ses:** kliplerin yerleşik sesi kullanılır (efektler, gülüşler, replik). Türkçe replik bozuk çıkarsa

@@ -1297,3 +1297,22 @@ Bağlayıcı noktalar
    tamamlanınca profesyonel klona geçilir. Karar sonraki videolar için de geçerli sayılır (KR-030). Hapşu!'da
    replik bu sesle seslendirildi; kliplerin yerleşik seslerinde Uğur'a ait başka ses (gülüş vb.) varsa onların da
    bu sesle yenilenmesi gerekir.
+
+## İ-085 · 8 Aralık 2026 · Uğur'un sesi gülüşlerde de var
+
+"Kliplerde replik dışında Uğur'un sesi (gülüş vb.) duyuluyor mu?" sorusuna, yanıt düğmesinden gönderildi.
+
+> Gülüşlerde de var
+
+Bağlayıcı noktalar
+
+1. Kliplerin yerleşik sesinde Uğur'un gülüşleri de var.
+2. Claude'un çıkarımı: KR-030 gereği bu gülüşler de kullanıcının sesiyle ("uğur göler 2") yenilenir. Kliplerin
+   sesi karışıktır (Uğur, İlayda, araba, efektler); önce yollar ve maliyet ücretsiz araştırılır, kredi harcayan
+   adım (özellikle Higgsfield) maliyetiyle onaya sunulur.
+
+Uygulama notu: ElevenLabs akışında kullanılabilen düğümler okundu (ses değiştirici `eleven_multilingual_sts_v2`,
+ses ayırıcı, konuşmacı ayrımlı konuşmadan metne, ses efekti, ffmpeg'li çalışma alanı, zaman çizelgesi). Higgsfield'da
+`voice_change` var ama videodaki bütün konuşmayı çevirir, İlayda'nın sesi de değişir; `separate_stems` için ücretsiz
+fiyat tahmini yok. İki yol `referanslar/hapsu.md` içine yazıldı ("Yalnızca Uğur'u çevir", "Sesi baştan kur") ve
+kullanıcıya soruldu. Kredi harcanmadı.
