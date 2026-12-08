@@ -5,7 +5,7 @@ görünümlü görseli (arkasında sarı, port bagajlı klasik araba) ve İ-101'
 (`referanslar/ziplayan-cuce.md`). Görseller depoya eklenmedi.
 
 **Durum:** K2 verildi (İ-105). Klip üretildi ve denetlendi. Türkçe seslendirme eklendi (İ-106, İ-107):
-`%USERPROFILE%\Videos\video-otomasyon\cuce-bogusma\kurgu\cuce-bogusma-sesli.mp4`. Kullanıcının görüşü bekleniyor.
+`%USERPROFILE%\Videos\video-otomasyon\cuce-bogusma\kurgu\cuce-bogusma-sesli.mp4`. Kullanıcı uygun buldu (İ-108).
 Karakterlerin adları: kadın Başak, adam Doğukan (İ-106).
 
 ## Kararlar
