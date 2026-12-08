@@ -1060,3 +1060,22 @@ Bağlayıcı noktalar
 1. Kullanıcı İlayda Animasyon görsellerini gönderecektir.
 2. Claude'un çıkarımı: bu iletiyle görsel gelmedi; görseller ayrı bir iletiyle beklenir, o zamana kadar kayıt
    yapılmaz.
+
+## İ-072 · 8 Aralık 2026 · İlayda görselleri yükleme penceresinden
+
+Higgsfield yükleme penceresinden (widget) gönderildi; kullanıcı iki görseli pencerede seçip yükledi. İleti
+İngilizceydi ve pencere tarafından oluşturulmuştu (Claude'un çıkarımı).
+
+> The Higgsfield uploads are complete. Use these 2 media_ids as uploaded media references for my previous request:
+> 1. media_id d258b7c0-fcf2-459b-8d7f-6b6ecd7ea40a (image, ilayda animasyon 360.jpg)
+> 2. media_id a9bb1320-53f2-4cbd-a696-fce3e99efc38 (image, ilayda animasyon.jpg)
+
+Bağlayıcı noktalar
+
+1. İ-070'teki iki görsel Higgsfield'a yüklenmiştir; medya kimlikleri bunlardır.
+2. Bu kimliklerle İ-070 isteği yerine getirilir: "İlayda Animasyon" karakter olarak kaydedilir.
+
+Uygulama notu: iki görsel yerleşik tarayıcıda açılıp denetlendi (karakter sayfası 1344×756, el sallama 864×1152).
+"İlayda Animasyon" adıyla karakter elementi olarak kaydedildi (kimlik `b86485a0-2b84-4625-b366-c1d4bf82b202`,
+çağrı adını Higgsfield `char_i-layda-animasyon` olarak türetti). Kredi harcanmadı; bakiye 683,35. Kayıt:
+`referanslar/ilayda-animasyon.md`.
