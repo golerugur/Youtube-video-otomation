@@ -4,8 +4,8 @@
 (`referanslar/vosvos.md`), Uğur Animasyon (`referanslar/kullanici-karakteri.md`), İlayda Animasyon
 (`referanslar/ilayda-animasyon.md`).
 
-**Durum:** 01 brif, 03 senaryo ve 04 sahne planı yazıldı; **K1 bekliyor**. Kare ve klip üretilmedi, kredi
-harcanmadı. 02 araştırma atlandı: film kurgu, bilgi iddiası içermiyor.
+**Durum:** K1 verildi (İ-074). Üç kare üretildi (4,5 kredi); **K2 bekliyor** (üç klip, 15 kredi). 02 araştırma
+atlandı: film kurgu, bilgi iddiası içermiyor.
 
 ## Aşama 01 · Brif
 
@@ -97,8 +97,11 @@ Tarifler İngilizcedir (model girdisi). Ortak satır her tarifin başına ekleni
 | Klip | Başlangıç / bitiş | Hareket ve ses tarifi |
 |---|---|---|
 | 1 | K-1 / — | The man scrubs the foamy hood in small circles. The ticklish car giggles: eyes squeezed shut, body wiggling side to side on its suspension, foam wobbling. The girl laughs and claps. Slow push-in. Sound: squeaky sponge, cute high-pitched wordless car giggles, girl's laughter, birdsong. No background music. |
-| 2 | K-2 / K-3 | The bubble touches the car between its eyes and pops. The car's eyes flutter, it leans back on its rear wheels, then a huge cartoon sneeze: the whole car jolts forward and bounces, and the foam on its hood blasts off in a big white cloud that covers the man and the girl completely. Static camera, small shake on the sneeze. Sound: bubble pop, "ah… ah…" build-up, big funny sneeze, foam whoosh. No background music. |
-| 3 | K-3 / — | The foam-covered man and girl wipe foam from their eyes, look at each other, burst out laughing and say together in Turkish: "Çok yaşa Vosvos!" The car blinks happily, bounces twice on its suspension and honks two short cheerful beeps. Bubbles drift upward. Gentle pull-back. Sound: laughter, the Turkish line, two cute horn beeps. No background music. |
+| 2 | K-2 / K-3 | The bubble on the car's nose pops. The car's eyes flutter, it leans back on its rear wheels, then a huge cartoon sneeze: the whole car jolts forward and bounces, the foam on its hood blasts up in a big white puff and lands on the man's and the girl's heads like fluffy hats, with flecks on their shoulders, and dozens of soap bubbles fly into the air. Static camera, small shake on the sneeze. Sound: bubble pop, "ah… ah…" build-up, big funny sneeze, foam whoosh. No background music. |
+| 3 | K-3 / — | The man and the girl, with fluffy foam hats on their heads, look at each other, burst out laughing and say together in Turkish: "Çok yaşa Vosvos!" The car blinks happily, bounces twice on its suspension and honks two short cheerful beeps. Bubbles drift upward. Gentle pull-back. Sound: laughter, the Turkish line, two cute horn beeps. No background music. |
+
+Klip 2 ve 3'ün tarifleri kareler üretildikten sonra K-3'e uyduruldu: köpük ikiliyi tepeden tırnağa kaplamıyor,
+başlarına şapka gibi konuyor.
 
 ### Ses ve müzik brifi
 
@@ -114,6 +117,21 @@ Tarifler İngilizcedir (model girdisi). Ortak satır her tarifin başına ekleni
 - 0:11 civarında "Çok yaşa Vosvos!" altyazısı; kornalarda küçük nota simgeleri isteğe bağlı.
 - Kapanışta yarım saniyelik "Vosvos" yazısı isteğe bağlı.
 
+## Kareler (8 Aralık 2026)
+
+Model `nano_banana_2_1`, 9:16, 1k (768×1376), kare başına 1,5 kredi; toplam 4,5 kredi, bakiye 683,35 → 678,85.
+K-1 altı karakter karesiyle, K-2 ve K-3 ayrıca K-1'i mekân referansı alarak üretildi. Dosyalar Higgsfield
+hesabında; aşağıdakiler iş kimlikleridir. Üçü de yerleşik tarayıcıda yakından denetlendi.
+
+| Kare | İş kimliği | Denetim |
+|---|---|---|
+| K-1 | `a158e543-fe86-45d9-a7ea-0aaa8f06ef2d` | Vosvos far gözlerini sıkmış kıkırdıyor, kaput köpüklü; Uğur süngerle ovuyor, İlayda baloncuk çubuğuyla gülüyor. Plaka doğru. Arka planda eski Türk evleri ve beyaz çit. |
+| K-2 | `b6a790df-4e62-47fe-ace5-9bf90b5cfc86` | Kocaman baloncuk iki gözün arasında; Vosvos şaşı bakıyor, İlayda ve Uğur meraklı. Kadraj K-1'le aynı (tarifte "yakın" istenmişti); yakınlaşma klip hareketiyle verilir. |
+| K-3 | `64921ced-7ebb-476d-89f9-21a69c383c65` | Uğur ve İlayda'nın başında köpük şapka, havada baloncuklar, Vosvos'un gözleri mutlu hilal. Sapma: köpük tepeden tırnağa değil, başta ve omuzlarda; kaputta biraz köpük ve Uğur'un eli kaputta kalmış. |
+
+Üç karede mekân, ışık, kadraj ve karakterler tutarlı. K-1 ile K-3 aynı kadrajda olduğu için klip 2'nin K-3'le
+bitmesi kesintisiz geçiş verir.
+
 ## Bütçe (ücretsiz tahmin, 8 Aralık 2026)
 
 | Kalem | Adet | Birim | Toplam |
@@ -124,4 +142,4 @@ Tarifler İngilizcedir (model girdisi). Ortak satır her tarifin başına ekleni
 
 Tavan video başına 80 kredi (KR-025). Bir kare ve bir klip yenilense bile toplam 26 kredi olur. Karşılaştırma:
 tek parça 15 sn klip 15 kredi tutar, ama bir anı düzeltmek için bütün klip yeniden üretilir; bu yüzden üç çekim
-seçildi. Bakiye 683,35.
+seçildi. Kareler sonrası bakiye 678,85.

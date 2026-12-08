@@ -1100,3 +1100,22 @@ Uygulama notu: 02 araştırma atlandı (kurgu, bilgi iddiası yok). Brif, senary
 89/100) ve sahne planı `referanslar/hapsu.md` içine yazıldı. Ücretsiz tahmin: kare (`nano_banana_2_1`, altı
 referansla) 1,5 kredi, klip (`seedance_2_0_mini` 720p 5 sn, yerleşik sesli) 5 kredi; toplam 19,5 kredi. Tek parça
 15 sn klip 15 kredi, ama düzeltmesi pahalı olduğu için üç çekim seçildi. Kredi harcanmadı; K1 soruldu.
+
+## İ-074 · 8 Aralık 2026 · K1 verildi, kareler
+
+Hapşu! senaryo raporunun altındaki yanıt düğmesinden gönderildi. Soru: "Senaryoyu onaylayıp üç kareyi üreteyim
+mi? (4,5 kredi)"
+
+> Onayla, kareleri üret
+
+Bağlayıcı noktalar
+
+1. Hapşu! senaryosu onaylanmıştır (K1).
+2. Üç kare `nano_banana_2_1` ile üretilir (4,5 kredi).
+3. Claude'un çıkarımı: onay yalnızca kareleri kapsar; klipler (15 kredi) K2 onayını bekler.
+
+Uygulama notu: üç kare `nano_banana_2_1` ile üretildi (K-1 `a158e543-fe86-45d9-a7ea-0aaa8f06ef2d`, K-2
+`b6a790df-4e62-47fe-ace5-9bf90b5cfc86`, K-3 `64921ced-7ebb-476d-89f9-21a69c383c65`); 4,5 kredi, bakiye 683,35 →
+678,85. K-1 önce üretildi, K-2 ve K-3 onu mekân referansı aldı. Üçü de denetlendi: karakterler ve mekân tutarlı.
+Sapmalar: K-2'nin kadrajı yakın değil; K-3'te köpük ikiliyi tepeden tırnağa kaplamıyor, başlarına şapka gibi
+konuyor. Klip 2 ve 3 tarifleri buna göre güncellendi. K2 soruldu.
