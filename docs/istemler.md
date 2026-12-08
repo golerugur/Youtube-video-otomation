@@ -1374,3 +1374,15 @@ biçime döndürüldü: "uğur göler 2" ile daha önce üretilmiş `[playfully]
 ses zarfına göre kendi repliği yaklaşık 1,95–3,45 sn, kornalar 3,9 sn'den sonra. Okuma 1,87 sn'de başlar ("Çok"
 1,95 sn'ye denk gelir); klibin sesi 1,85–3,6 sn arasında kapalı, kalanı olduğu gibi. Tarayıcıda sınandı: okuma
 klibe oturuyor, iki okuma da yükleniyor. Yeni üretim yapılmadı, kredi harcanmadı. Okuma seçimi soruldu.
+
+## İ-089 · 8 Aralık 2026 · 2. okuma
+
+"Hangi okuma kalsın?" sorusunun altındaki yanıt düğmesinden gönderildi.
+
+> 2. okuma
+
+Bağlayıcı noktalar
+
+1. Hapşu! klip 3'te "Çok yaşa, Vosvos!" için 2. okuma kullanılır (`4JFcCiE05NQ9wDWlc56w`, "uğur göler 2", 2,32 sn).
+2. Claude'un çıkarımı: yerleşim İ-088'deki gibidir (okuma 1,87 sn'de başlar, klibin sesi 1,85–3,6 sn arasında
+   kapalı). Birleştirme Faz 5 işidir; yeni üretim yok, kredi harcanmaz.

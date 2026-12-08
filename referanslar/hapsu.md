@@ -10,8 +10,8 @@ film için kabul edildi, klipler yeniden üretilmeyecek (İ-077). Klip 3'teki re
 çıktı (İ-079). Arada denenen "Oynak" adı, gülüşmeler ve klibin sonuna eklenen replik bırakıldı (İ-082…İ-087).
 Geçerli karar İ-088: klipte "çok yaşa vosvos" denen yerde, klibin kendi repliği yerine Uğur'un sesiyle ("uğur göler
 2") "Çok yaşa, Vosvos!" çalar; klibin kalan sesi olduğu gibi kalır. Klibin üzerinde dinleme önizlemesi yerel
-sayfada. Videonun tamamında erkek sesi kullanıcının sesidir (İ-084, KR-030). **Bekleyen:** iki okumadan birinin
-seçimi; müzik (S5). Birleştirme Faz 5 işidir. 02 araştırma atlandı: film kurgu, bilgi iddiası içermiyor.
+sayfada; kullanıcı 2. okumayı seçti (İ-089). Videonun tamamında erkek sesi kullanıcının sesidir (İ-084, KR-030).
+**Bekleyen:** müzik (S5). Birleştirme Faz 5 işidir. 02 araştırma atlandı: film kurgu, bilgi iddiası içermiyor.
 
 ## Aşama 01 · Brif
 
@@ -131,7 +131,8 @@ sonuna eklenen replik (İ-087) denendi; kullanıcı ilk biçime döndürdü (İ-
 - **Metin:** `[playfully] Çok yaşa, [excited] Vosvos!`. Model `eleven_v4`.
 - **Ses:** "uğur göler 2" (kullanıcının anlık ses klonu, `THPcPX0G9Z5P8JH59qDL`). Profesyonel klon "uğur göler"
   (`0W8jK0KRsSzIp9qlFx4t`) eğitimi tamamlanmadığı için kullanılamıyor (ElevenLabs: "not fine-tuned").
-- **Geçerli okumalar:** ElevenLabs akışı `NljuBIVWYBOml4ACxmRo`, düğüm `IhgSVNyTWjlfH07k4ef2`. 1. okuma
+- **Seçilen okuma (İ-089):** 2. okuma, `4JFcCiE05NQ9wDWlc56w`.
+- **Okumalar:** ElevenLabs akışı `NljuBIVWYBOml4ACxmRo`, düğüm `IhgSVNyTWjlfH07k4ef2`. 1. okuma
   `wl55HJpkKWfAwHe4LZq1`, 2,40 sn; 2. okuma `4JFcCiE05NQ9wDWlc56w`, 2,32 sn. İkisinde de "Çok" 0,08 sn'de,
   "Vosvos!" yaklaşık 1,27 sn'de başlar. İkisi 78 ElevenLabs kredisi; İ-080'in yanlış yorumundan üretilmişti,
   İ-088 ile kullanıma girdi. 8 Aralık'ta yeniden denetlendi: ikisi de tamamlanmış.
@@ -153,7 +154,7 @@ sonuna eklenen replik (İ-087) denendi; kullanıcı ilk biçime döndürdü (İ-
   Hesap kimliği ve imzalı adresler içerdiği için git dışındadır (`.gitignore`: `web/yerel/`); ElevenLabs
   adresleri birkaç saat geçerlidir. İki okuma ve klibin özgün sesi seçilebilir; okumanın başlangıcı sürgüyle
   1,5–2,3 sn arasında kaydırılabilir.
-- **Kurgu (Faz 5):** seçilen okuma klip 3'e 1,87 sn'de yerleştirilir; klibin sesi 1,85–3,6 sn arasında kesilir,
+- **Kurgu (Faz 5):** seçilen 2. okuma klip 3'e 1,87 sn'de yerleştirilir; klibin sesi 1,85–3,6 sn arasında kesilir,
   kalanına dokunulmaz. Senaryoda replik ikisinin ağzındandı; yeni seste yalnızca Uğur söylüyor.
 
 ### Uğur'un gülüşleri (İ-084, İ-085)
