@@ -11,7 +11,8 @@ film için kabul edildi, klipler yeniden üretilmeyecek (İ-077). Klip 3'teki re
 Geçerli karar İ-088: klipte "çok yaşa vosvos" denen yerde, klibin kendi repliği yerine Uğur'un sesiyle ("uğur göler
 2") "Çok yaşa, Vosvos!" çalar; klibin kalan sesi olduğu gibi kalır. Klibin üzerinde dinleme önizlemesi yerel
 sayfada; kullanıcı 2. okumayı seçti (İ-089). Videonun tamamında erkek sesi kullanıcının sesidir (İ-084, KR-030).
-Film müziksiz kalır (İ-090). Filmin Faz 4 işi bitti; birleştirme Faz 5 işidir. 02 araştırma atlandı: film kurgu, bilgi iddiası içermiyor.
+Film müziksiz kalır (İ-090). Faz 5: dört dosya indirildi ve kaba kurgu FFmpeg ile kuruldu (İ-093, KR-033;
+"Kaba kurgu" bölümü); kullanıcının izlemesi bekliyor. Sonra CapCut'ta son rötuş, kalite rubriği ve K3. 02 araştırma atlandı: film kurgu, bilgi iddiası içermiyor.
 
 ## Aşama 01 · Brif
 
@@ -184,8 +185,12 @@ seçmedi (İ-087, İ-088). Bu filmde kliplerin yerleşik sesi, replik aralığı
 
 ### Kurgu notu (Faz 5)
 
-- Hapşırık anında iki karelik yakınlaştırma darbesi ve "HAPŞU!" yazı balonu (CapCut).
-- 0:11 civarında "Çok yaşa Vosvos!" altyazısı; kornalarda küçük nota simgeleri isteğe bağlı.
+Zamanlar kaba kurgudaki (`hapsu-kaba-kurgu.mp4`) konumlardır.
+
+- Hapşırık yaklaşık 7,1–7,6 sn (klip 2'de ~2,0–2,5 sn): iki karelik yakınlaştırma darbesi ve "HAPŞU!" yazı
+  balonu (CapCut).
+- "Çok yaşa, Vosvos!" altyazısı yaklaşık 12,1–14,0 sn; kornalar 14,1–14,9 sn, üstlerinde küçük nota simgeleri
+  isteğe bağlı.
 - Kapanışta yarım saniyelik "Vosvos" yazısı isteğe bağlı.
 
 ## Kareler
@@ -231,6 +236,26 @@ kare kare ve ses zarfıyla (çeyrek saniyelik dB ölçümü) denetlendi; sesleri
 Ağız sapmasının nedeni: tarifte "no mouth" yazıyor, ama model gülme ve hapşırma eylemlerini ağızla canlandırıyor.
 **Karar (İ-077):** klipler böyle kalır, yeniden üretilmez. Sonraki üretimlerde tarif şöyle güçlendirilir: "the car has no mouth at all; its bumper and hood never form a
 mouth or a smile; all expression comes only from the headlight eyes, eyelids and body movement".
+
+## Kaba kurgu (Faz 5, İ-093)
+
+Yol: bilgisayarda FFmpeg 9.0.2 (S4, KR-033). Dosyalar proje klasörünün, deponun ve yedeklerin dışındadır:
+`%USERPROFILE%\Videos\video-otomasyon\hapsu\`.
+
+- **İndirilenler** (`indirilen\`, 8 Aralık 2026, kullanıcı izniyle): `klip-1.mp4` 2.873.371 bayt, `klip-2.mp4`
+  2.460.993, `klip-3.mp4` 2.751.037 (Higgsfield; 720×1280, 24 fps, H.264, her biri 121 kare / 5,04 sn görüntü,
+  AAC 32 kHz stereo / 5,088 sn ses); `replik-okuma-2.mp3` 55.203 bayt (ElevenLabs; 44,1 kHz mono, 2,32 sn).
+  Boyutlar izin sorusundakiyle bayt bayt aynı.
+- **Çıktı** (`kurgu\hapsu-kaba-kurgu.mp4`): 15,26 sn, 720×1280, 24 fps, H.264 CRF 18, AAC 48 kHz 192 kb/sn,
+  7.677.964 bayt. Klip 3 çıktıda 10,176 sn'de başlar; okuma 12,046 sn'de, "Çok" 12,126 sn'de.
+- **Ses işlemi:** klip 3'ün sesi 1,85–3,6 sn arasında kapalı, kenarlarda 30 ms geçişli
+  (`volume='clip((abs(t-2.725)-0.875)/0.03,0,1)'`, 64 örneklik çerçevelerle); okuma 32 kHz stereoya çevrilip
+  1.870 ms geciktirilir ve birim kazançla karıştırılır (`amix normalize=0`), yani önizlemede dinlenen düzeyde.
+  Üç parça `concat` süzgeciyle birleşir.
+- **Denetim:** 50 ms'lik ses zarfı özgün kliplerle karşılaştırıldı: klip 3'ün ilk 1,8 sn'si, kornalar ve klip
+  1→2 geçişi birebir aynı; 1,85–3,6 sn arasında özgün replik yok, yerinde okuma var. Geçiş kareleri görüldü:
+  1→2 iki ayrı çekim arasında düz kesme, 2→3 aynı K-3 karesinden kesintisiz. Her parçada ses görüntüden 0,046 sn
+  uzun olduğu için iki kesmede birer kare tekrar eder; senkron her parçada korunur.
 
 ## Bütçe
 

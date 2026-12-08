@@ -1436,3 +1436,26 @@ Uygulama notu: KR-031 (Faz 4 kapandı, iki sapmayla; KR-030'un Hapşu! istisnas�
 (kaba kurgu motoru) istiyor. Dosya boyutları yalnızca yanıt başlıkları okunarak alındı, indirme yapılmadı: klip 1
 2.873.371, klip 2 2.460.993, klip 3 2.751.037 bayt (Higgsfield, `video/mp4`); seçilen okuma 55.203 bayt
 (ElevenLabs, `audio/mpeg`). S4 ve indirme izni soruldu.
+
+## İ-093 · 8 Aralık 2026 · S4: FFmpeg, dosyaları indir
+
+"Kaba kurguyu FFmpeg ile yapıp dört dosyayı indireyim mi?" sorusunun altındaki yanıt düğmesinden gönderildi. Soruda
+dört dosyanın adı, kaynağı ve boyutu (klip 1 2,87 MB, klip 2 2,46 MB, klip 3 2,75 MB, okuma 55 KB; toplam yaklaşık
+8,1 MB) ve indirme yeri (`%USERPROFILE%\Videos\video-otomasyon\hapsu\`) yazılıydı.
+
+> Evet, FFmpeg ile indir
+
+Bağlayıcı noktalar
+
+1. S4 karara bağlanır: kaba kurgu bilgisayarda FFmpeg ile yapılır (plandaki C yolu).
+2. Dört dosya önerilen yere indirilir (kural 6 izni).
+3. Claude'un çıkarımı: kaba kurgu üç klibi birleştirir; klip 3'te 1,85–3,6 sn arasındaki ses kesilir, 2. okuma
+   1,87 sn'ye konur, kalan sese dokunulmaz (İ-088, İ-089). Yazı balonu ve altyazı CapCut'taki son rötuşa kalır.
+   Dosyalar proje klasörünün, deponun ve yedeklerin dışında durur.
+
+Uygulama notu: KR-033 yazıldı, `web/ortak/kararlar.js` yeniden türetildi (33 karar). Dört dosya kullanıcının
+izniyle `%USERPROFILE%\Videos\video-otomasyon\hapsu\indirilen\` altına indirildi; boyutlar izin sorusundakiyle
+bayt bayt aynı. Kaba kurgu FFmpeg 9.0.2 ile kuruldu (`kurgu\hapsu-kaba-kurgu.mp4`, 15,26 sn, 720×1280, 24 fps):
+klip 3'ün sesi 1,85–3,6 sn arasında 30 ms geçişle kapatıldı, 2. okuma 1,87 sn'ye birim kazançla eklendi.
+Denetim: ses zarfı özgün kliplerle karşılaştırıldı (değişen yalnızca replik aralığı), geçiş kareleri görüldü (1→2
+düz kesme, 2→3 kesintisiz). Kaba kurgu kullanıcıya gönderildi. Kredi harcanmadı.
