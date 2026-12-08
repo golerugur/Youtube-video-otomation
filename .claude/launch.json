@@ -13,6 +13,20 @@
         "4173"
       ],
       "port": 4173
+    },
+    {
+      "name": "videolar",
+      "runtimeExecutable": "powershell.exe",
+      "runtimeArgs": [
+        "-NoProfile",
+        "-NonInteractive",
+        "-File",
+        "betikler/onizleme-sunucu.ps1",
+        "-Videolar",
+        "-Port",
+        "4174"
+      ],
+      "port": 4174
     }
   ]
 }

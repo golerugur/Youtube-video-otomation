@@ -7,13 +7,17 @@
   Kullanım:
     powershell -File betikler\onizleme-sunucu.ps1              -> http://localhost:4173/
     powershell -File betikler\onizleme-sunucu.ps1 -Port 5000
+    powershell -File betikler\onizleme-sunucu.ps1 -Videolar -Port 4174
+                                                               -> medya klasörü (%USERPROFILE%\Videos\video-otomasyon),
+                                                                  depo dışındaki bitmiş videolar; sayfa: /onizleme/
   Durdurmak için pencereyi kapat ya da Ctrl+C.
   Claude uygulamasının önizleme bölmesi bu betiği .claude\launch.json üzerinden başlatır.
 #>
 [CmdletBinding()]
 param(
   [int]$Port = 4173,
-  [string]$Kok = ''
+  [string]$Kok = '',
+  [switch]$Videolar
 )
 
 # ==================== AYARLAR (istersen değiştir) ====================
@@ -30,6 +34,12 @@ function Write-Satir([string]$Metin) {
   [Console]::Out.Flush()
 }
 
+if ($Videolar) {
+  # Medya klasörü depo dışındadır (KR-033); her film klasörü ve onizleme\ sunulur.
+  $Kok = Join-Path $env:USERPROFILE 'Videos\video-otomasyon'
+  $IzinliKlasorler = @(Get-ChildItem -LiteralPath $Kok -Directory | Where-Object { -not $_.Name.StartsWith('.') } | ForEach-Object { $_.Name })
+  $SayfaBasligi = 'Video Otomasyon - Videolar'
+}
 if (-not $Kok) { $Kok = Split-Path -Parent $PSScriptRoot }
 $KokTam = [IO.Path]::GetFullPath($Kok).TrimEnd('\')
 

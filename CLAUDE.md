@@ -50,9 +50,9 @@ yeniden yüklenir: burada yazanlar sohbet geçmişinden daha güvenilirdir.
 | `n8n/` | n8n workflow kaynak kodları ve kurulum notları |
 | `referanslar/` | İzlenen YouTube / Instagram / TikTok videolarının analiz notları |
 | `betikler/yedekle.ps1` | Anlık yedek betiği (ayarları dosyanın başında) |
-| `betikler/onizleme-sunucu.ps1` | Kurulumsuz yerel önizleme sunucusu: yalnızca `docs/`, `web/`, `referanslar/` klasörlerini `localhost:4173` üzerinden sunar |
+| `betikler/onizleme-sunucu.ps1` | Kurulumsuz yerel önizleme sunucusu: yalnızca `docs/`, `web/`, `referanslar/` klasörlerini `localhost:4173` üzerinden sunar. `-Videolar` kipinde depo dışındaki medya klasörünü `localhost:4174` üzerinden sunar; izleme ve indirme sayfası `/onizleme/` (İ-109) |
 | `.claude/settings.json` | PreCompact kancası: her sıkıştırmadan önce yedek betiğini çağırır |
-| `.claude/launch.json` | Önizleme bölmesinin sunucu tanımı (`onizleme`) |
+| `.claude/launch.json` | Önizleme bölmesinin sunucu tanımları (`onizleme`; bitmiş videolar için `videolar`) |
 
 ## Ortam (2026-12-07 itibarıyla doğrulandı)
 

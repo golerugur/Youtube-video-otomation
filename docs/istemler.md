@@ -1730,3 +1730,28 @@ Bağlayıcı noktalar
 
 1. Cüce boğuşma klibinin seslendirmeli sürümü (`kurgu\cuce-bogusma-sesli.mp4`) kabul edilmiştir; ek iş yapılmaz.
 2. Claude'un çıkarımı: yayın istenmedi. Paylaşılacaksa önce Başak ve Doğukan'ın onayı alınır.
+
+## İ-109 · 8 Aralık 2026 · Önizleme ve indirme
+
+Seslendirmeli boğuşma klibinin kabulü kayda geçtikten sonra yazıldı.
+
+> önizleme yap ve o şekilde de indirebileyim
+
+Bağlayıcı noktalar
+
+1. Videolar bir önizlemede izlenebilir olur.
+2. Kullanıcı videoları aynı önizlemeden indirebilir.
+3. Claude'un çıkarımı: önizleme, bu oturumda biten videoları (cüce boğuşma seslendirmeli, Hapşu!, zıplayan cüce)
+   oynatan ve her birine indirme bağlantısı veren yerel bir sayfadır; uygulamanın tarayıcı bölmesinde açılır. Sayfa
+   ve videolar depo ve yedek dışında, `%USERPROFILE%\Videos\video-otomasyon\` altında durur (KR-033). İndirilmemiş
+   olan zıplayan cüce klibi Higgsfield'dan akışla oynatılır; indirmeyi kullanıcı sayfadan kendisi yapar.
+
+Uygulama notu: önizleme sunucusuna `-Videolar` kipi eklendi (`betikler/onizleme-sunucu.ps1`): bu kipte kök, depo
+dışındaki medya klasörüdür (`%USERPROFILE%\Videos\video-otomasyon`) ve yalnızca oradaki klasörler sunulur.
+`.claude/launch.json` içine `videolar` adıyla 4174 bağlantı noktasında ikinci tanım eklendi. Sayfa
+`%USERPROFILE%\Videos\video-otomasyon\onizleme\index.html` olarak yazıldı (depo dışında); adres
+`http://localhost:4174/onizleme/`. Üç kart: cüce boğuşma (seslendirmeli; ayrıca seslendirmesiz klip), Hapşu!
+(1080p son sürüm; ayrıca iki kapak), zıplayan cüce (Higgsfield'dan akışla; "Videoyu aç" bağlantısı yeni sekmede
+açar, oradan kaydedilir). Tarayıcı bölmesinde sınandı: üç video yükleniyor (496×864 10,08 sn; 1080×1920 15,32 sn;
+834×1112 10,08 sn), beş yerel indirme bağlantısı 200 dönüyor, boyutlar dosyalarla aynı, yatay taşma yok. Sunucuda
+bölümlü istek (Range) desteği yok; küçük dosyalarda oynatma etkilenmedi. Kredi harcanmadı.
