@@ -14,7 +14,8 @@ sayfada; kullanıcı 2. okumayı seçti (İ-089). Videonun tamamında erkek sesi
 Film müziksiz kalır (İ-090). Faz 5: dört dosya indirildi ve kaba kurgu FFmpeg ile kuruldu (İ-093, KR-033;
 "Kaba kurgu" bölümü) ve onaylandı (İ-094). Rötuş listesi onaylandı (İ-095). Kullanıcı CapCut'tan yazısız dışa aktardı
 (`kurgu\hapsu-final.mp4`, İ-096); kalite kontrolde 81/100, sınırda geçti. Düzeltmeler yapıldı (İ-097): `kurgu\hapsu-final-1080.mp4`,
-1080×1920, −14 LUFS; yeniden puan 88/100. **K3 verildi (İ-098; KR-034).** Sırada Faz 6: yayın paketi. 02 araştırma atlandı: film kurgu, bilgi iddiası içermiyor.
+1080×1920, −14 LUFS; yeniden puan 88/100. **K3 verildi (İ-098; KR-034).** Faz 6: S6 1. basamak (KR-037); yayın paketi hazır, yüklemeyi kullanıcı yapar
+("Aşama 09"). 02 araştırma atlandı: film kurgu, bilgi iddiası içermiyor.
 
 ## Aşama 01 · Brif
 
@@ -347,6 +348,85 @@ Kullanıcının dışa aktardığı `hapsu-final.mp4` değiştirilmedi; düzelti
 | 10 | Etiket ve lisans kayıtları | 8 | Yapay zekâ etiketi notu yazıldı; gerçek plaka ve gerçek kişilere dayanan karakterler kalıyor, İlayda'nın onayı kayıtlı değil (7 → 8) |
 
 **Toplam:** 9 ölçütte 79 / 90; 100 üzerinden 88. **Geçti.** K3'e sunulan dosya `kurgu\hapsu-final-1080.mp4`.
+
+## Aşama 09 · Yayın paketi (Yayıncı, Faz 6, İ-100)
+
+Basamak 1 (S6; KR-037): paketi Claude hazırlar, videoyu kullanıcı kendi hesabından yükler. K3 kayıtlı (KR-034).
+Dosyalar depo dışında, `%USERPROFILE%\Videos\video-otomasyon\hapsu\` altında:
+
+- `kurgu\hapsu-final-1080.mp4`: yüklenecek video (1080×1920, 30 kare/sn, 15,32 sn, −14 LUFS).
+- `yayin\kapak.jpg` ve `yayin\kapak-yazili.jpg`: 1080×1920, videonun 11,3 saniyesindeki kare; yazılı sürümde
+  üstte "HAPŞU!" (FFmpeg, kredisiz).
+
+**Yayından önce:** İlayda gerçek bir kişiye dayanıyorsa onayı alınır ve kayda geçer (İ-100'de yanıtsız kaldı).
+Platform sorusu da yanıtsız kaldı; paket üç platform için yazıldı, hangisinde yayınlanacağına kullanıcı karar verir.
+
+### Başlık (en çok 60 karakter)
+
+1. **Hapşu! Gıdıklanan araba hapşırınca ne olur?** (43) · öneri: vaadi merak sorusuyla verir, cevap videoda.
+2. Hapşu! Köpüklü yıkamada kocaman bir hapşırık (44)
+3. Vosvos hapşırdı, herkes köpüğe bulandı! (39)
+
+Uğur ve İlayda adları başlıkta ve etiketlerde yok (gerçek kişilere dayanırlar). "Vosvos" karakterin adıdır;
+arabanın marka ve model adı hiçbir yerde kullanılmadı.
+
+### Açıklama
+
+```
+Köpüklü yıkamada gıdıklanan sarı araba kendini tutamıyor: HAPŞU!
+15 saniyelik neşeli bir çocuk animasyonu; ailece izlemelik.
+
+Bu video yapay zekâ araçlarıyla üretildi. Karakterler ve hikâye özgündür, müzik kullanılmadı.
+```
+
+Kaynak yok: film kurgudur, bilgi iddiası içermez.
+
+### Etiketler
+
+| Platform | Etiketler |
+|---|---|
+| YouTube (etiket alanı) | çocuk animasyonu, komik araba, hapşırık, araba yıkama, kısa animasyon |
+| Instagram | #çocukanimasyonu #animasyon #komikvideo #arabayıkama #hapşu |
+| TikTok | #çocukanimasyonu #animasyon #komik #arabayıkama #hapşu |
+
+### Kapak
+
+11,3 sn karesi: başları köpüklü ikili gülüyor, Vosvos gözleri açık, kameraya bakıyor, havada baloncuklar.
+Yazı tek kelime: "HAPŞU!". Kapak videoda olan anı gösterir, fazlasını vaat etmez. Platform kapak görseli
+yüklemeye izin veriyorsa `kapak-yazili.jpg` yüklenir; vermiyorsa videodan 11,3 sn karesi seçilir.
+
+### Ayarlar
+
+- **Yapay zekâ etiketi:** her platformda açık (Yayıncı kuralı). YouTube Studio'da "Değiştirilmiş veya yapay
+  içerik" sorusuna "Evet"; Instagram ve TikTok'ta paylaşım ekranındaki yapay zekâ etiketi açılır. Açıklamada da
+  yazılı.
+- **Çocuklara yönelik:** YouTube'da kitle "Evet, çocuklara yönelik" (brif; K3). Bu seçim yorumları ve bazı
+  özellikleri kapatır. Instagram ve TikTok'ta böyle bir işaret yok; açıklama ailelere hitap eder.
+- **Yayın saati:** öğrenme notu yok; veri olmadan saat önerilmedi. Kullanıcının seçtiği saat kayda geçer,
+  sonraki videolarla karşılaştırmanın ilk verisi olur.
+- **Müzik lisansı:** müzik yok, kayıt gerekmez. Kliplerin sesi Higgsfield üretimi, replik kullanıcının ses klonu.
+
+### Platform farkları
+
+- **YouTube Shorts:** başlık alanına öneri başlık, açıklama tam metin. 15 sn dikey olduğu için Shorts olarak
+  yayınlanır.
+- **Instagram Reels:** başlık alanı yok; açıklamanın ilk satırı öneri başlık olur, ardından açıklama ve etiketler.
+- **TikTok:** kısa açıklama: "Hapşu! Gıdıklanan araba hapşırınca ne olur? Yapay zekâ ile üretildi." ve etiketler.
+
+### Ölçüm planı (Faz 6 çıkış koşulu)
+
+Yayından 48 saat ve 7 gün sonra: görüntülenme, ortalama izlenme süresi ve izlenme oranı, Shorts'ta izlemeye
+devam eden ile kaydırıp geçen oranı, beğeni, paylaşım. Değerleri kullanıcı platform ekranından okur ya da ekran
+görüntüsü verir; Analist öğrenme notunu yazar ve sonraki videonun brifine taşır.
+
+### Yükleme
+
+| Alan | Değer |
+|---|---|
+| Basamak | 1 (kullanıcı yükler) |
+| Durum | bekliyor |
+| Adım anahtarı | `hapsu:09` |
+| Yayın bağlantısı | (yüklenince yazılır) |
 
 ## Bütçe
 

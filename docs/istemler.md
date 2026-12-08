@@ -1564,3 +1564,24 @@ yeniden türetildi (36 karar). `CLAUDE.md` "Durum" güncellendi: Faz 5 kalıcı 
 açıldı. Yayıncı talimatı ve plan okundu. S6'nın üç seçeneği var: 1) paketi Claude hazırlar, kullanıcı yükler;
 2) n8n YouTube'a özel ve zamanlı yükler (n8n'de YouTube kimliği yok); 3) Instagram ve TikTok için ücretli aracı
 servis. Plan 1 ile başlamayı öneriyor. S6, platformlar ve İlayda'nın yayın onayı kullanıcıya soruldu.
+
+## İ-100 · 8 Aralık 2026 · S6: paketi Claude hazırlar, kullanıcı yükler
+
+Üç soruluk soru formundan gönderildi. Yalnızca ilk soru yanıtlandı; "Hapşu! hangi platformlarda yayınlansın?" ve
+"İlayda Animasyon gerçek bir kişiye mi dayanıyor? Dayanıyorsa videonun yayınlanmasına onay verdi mi?" soruları
+atlandı. Soru: "Hapşu!'yu kim yayınlasın? (S6, yayın basamağı)"
+
+> Paketi sen hazırla, ben yüklerim (Recommended)
+
+Bağlayıcı noktalar
+
+1. S6 karara bağlanır: 1. basamak. Yayın paketini Claude hazırlar, videoyu kullanıcı kendisi yükler.
+2. Claude'un çıkarımı: atlanan sorular onay sayılmaz. Platform seçilmediği için paket Yayıncı talimatındaki üç
+   platform için yazılır. İlayda'nın yayın onayı açık kalır; paket hazırlanır ama yayından önce bu sorulur.
+
+Uygulama notu: KR-037 yazıldı. Yayın paketi Yayıncı talimatına göre `referanslar/hapsu.md` içine "Aşama 09"
+olarak yazıldı: üç başlık adayı (öneri "Hapşu! Gıdıklanan araba hapşırınca ne olur?", 43 karakter), açıklama,
+platform başına beş etiket, kapak, yapay zekâ etiketi, çocuklara yönelik ayarı, platform farkları, ölçüm planı.
+Yayın saati verisi olmadığı için önerilmedi. Kapak videonun 11,3 saniyesinden FFmpeg ile alındı:
+`%USERPROFILE%\Videos\video-otomasyon\hapsu\yayin\kapak.jpg` ve "HAPŞU!" yazılı `kapak-yazili.jpg` (1080×1920).
+Kredi harcanmadı.
