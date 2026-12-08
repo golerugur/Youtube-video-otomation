@@ -1416,3 +1416,23 @@ Uygulama notu: rapor `docs/faz-4-kapanis.md` olarak yazıldı. Bakiyeler aynı t
 654,85; ElevenLabs kullanımı 879 / 131.000). Çıkış koşulu Hapşu! ile karşılandı; teslimatta iki sapma (n8n akışları
 yok, varlıklar Drive'da değil). Faz 4 harcaması 53 Higgsfield (24,5'i kullanılmıyor) ve 278 ElevenLabs kredisi.
 Kapanış onayı soruldu.
+
+## İ-092 · 8 Aralık 2026 · Faz 4 kapanışı, Faz 5'e geçiş
+
+Faz 4 kapanış raporunun altındaki yanıt düğmesinden gönderildi. Soru: "Faz 4'ü kapatıp Faz 5'e geçeyim mi?"
+
+> Kapat, Faz 5'e geç
+
+Bağlayıcı noktalar
+
+1. Faz 4 kapanır; kapanış raporu (`docs/faz-4-kapanis.md`) sapmalarıyla birlikte onaylanmıştır.
+2. Faz 5'e (kurgu, son rötuş, kalite kontrol) geçilir.
+3. Claude'un çıkarımı: raporun kapanış önerileri de onaylanmış sayılır: KR-030'un Hapşu! istisnası kayda geçer,
+   S11 KR-030 ile karara bağlanmış sayılır. Faz 5'in ilk işi dosyaların indirilmesidir; indirme kural 6 gereği
+   dosya adı, kaynak ve boyut belirtilerek ayrıca izne tabidir.
+
+Uygulama notu: KR-031 (Faz 4 kapandı, iki sapmayla; KR-030'un Hapşu! istisnası; S11 karara bağlandı) ve KR-032
+(Faz 5 başladı) yazıldı, `web/ortak/kararlar.js` yeniden türetildi (32 karar). Faz 5'in ilk işi için plan S4'ü
+(kaba kurgu motoru) istiyor. Dosya boyutları yalnızca yanıt başlıkları okunarak alındı, indirme yapılmadı: klip 1
+2.873.371, klip 2 2.460.993, klip 3 2.751.037 bayt (Higgsfield, `video/mp4`); seçilen okuma 55.203 bayt
+(ElevenLabs, `audio/mpeg`). S4 ve indirme izni soruldu.
