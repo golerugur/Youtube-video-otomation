@@ -1079,3 +1079,24 @@ Uygulama notu: iki görsel yerleşik tarayıcıda açılıp denetlendi (karakter
 "İlayda Animasyon" adıyla karakter elementi olarak kaydedildi (kimlik `b86485a0-2b84-4625-b366-c1d4bf82b202`,
 çağrı adını Higgsfield `char_i-layda-animasyon` olarak türetti). Kredi harcanmadı; bakiye 683,35. Kayıt:
 `referanslar/ilayda-animasyon.md`.
+
+## İ-073 · 8 Aralık 2026 · 15 saniyelik çocuk animasyonu
+
+İlayda Animasyon kayıt raporunun ardından yazıldı.
+
+> 15 SANİYELİK BİR ANİMASYON OLUŞTURACAĞIZ . SENARYO VE YÖNETMENLİK GİBİ KISIMLAR SENDE.SENARİST VE YÖNETMEN KONUSUNDA UZMAN OLAN SENSİN. ÇOCUKLARIN İZLEYEBİLECEĞİ , EĞLENDİREN NEŞELİ BİR İÇERİK OLABİLİR. BU KISA FİLMDE VOSVOS U KULLAN VE UĞUR ANİMASYON VE İLAYDA ANİMASYON KARAKTERLERİNİ DE FİLME DAHİL ET .
+
+Bağlayıcı noktalar
+
+1. 15 saniyelik bir animasyon kısa film üretilir.
+2. Senaryo ve yönetmenlik Claude'a bırakılmıştır.
+3. İçerik çocukların izleyebileceği, eğlendiren, neşeli bir içeriktir.
+4. Filmde Vosvos kullanılır; Uğur Animasyon ve İlayda Animasyon da filme dahil edilir.
+5. Claude'un çıkarımı: bu, `CLAUDE.md` içinde bekleyen "videonun konusu"dur. Hat sırası korunur: brif → senaryo →
+   K1. Kare ve klip üretimi kredi harcar; onaylı modellerle (KR-024, KR-028) ve tavan içinde (KR-025) yapılır.
+   Yaratıcı kararlar Claude'dadır, ama kredi harcayan ilk çağrıdan önce senaryo ve maliyet K1 olarak sorulur.
+
+Uygulama notu: 02 araştırma atlandı (kurgu, bilgi iddiası yok). Brif, senaryo ("Hapşu!", 3 çekim × 5 sn, rubrik
+89/100) ve sahne planı `referanslar/hapsu.md` içine yazıldı. Ücretsiz tahmin: kare (`nano_banana_2_1`, altı
+referansla) 1,5 kredi, klip (`seedance_2_0_mini` 720p 5 sn, yerleşik sesli) 5 kredi; toplam 19,5 kredi. Tek parça
+15 sn klip 15 kredi, ama düzeltmesi pahalı olduğu için üç çekim seçildi. Kredi harcanmadı; K1 soruldu.
