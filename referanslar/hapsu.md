@@ -12,7 +12,7 @@ Geçerli karar İ-088: klipte "çok yaşa vosvos" denen yerde, klibin kendi repl
 2") "Çok yaşa, Vosvos!" çalar; klibin kalan sesi olduğu gibi kalır. Klibin üzerinde dinleme önizlemesi yerel
 sayfada; kullanıcı 2. okumayı seçti (İ-089). Videonun tamamında erkek sesi kullanıcının sesidir (İ-084, KR-030).
 Film müziksiz kalır (İ-090). Faz 5: dört dosya indirildi ve kaba kurgu FFmpeg ile kuruldu (İ-093, KR-033;
-"Kaba kurgu" bölümü) ve onaylandı (İ-094). Rötuş listesi hazır; CapCut'ta son rötuş kullanıcıda. Sonra kalite
+"Kaba kurgu" bölümü) ve onaylandı (İ-094). Rötuş listesi onaylandı (İ-095); CapCut'ta son rötuş kullanıcıda. Sonra kalite
 rubriği ve K3. 02 araştırma atlandı: film kurgu, bilgi iddiası içermiyor.
 
 ## Aşama 01 · Brif

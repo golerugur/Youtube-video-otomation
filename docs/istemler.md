@@ -1477,3 +1477,16 @@ Uygulama notu: Editör talimatına (`ajanlar/promptlar/editor.md`) göre sekiz m
 önerilen (HAPŞU! balonu, yakınlaştırma darbesi, altyazı), iki isteğe bağlı (nota simgeleri, kapanış yazısı), üç
 dışa aktarma maddesi. Liste kaba kurgunun yanına `kurgu\capcut-rotus-listesi.txt` olarak ve `referanslar/hapsu.md`
 içine yazıldı. Sese dokunulmaz. CapCut rötuşu ve dışa aktarma kullanıcıda.
+
+## İ-095 · 8 Aralık 2026 · Rötuş listesi uygun, CapCut
+
+"Rötuş listesi uygun mu?" sorusunun altındaki yanıt düğmesinden gönderildi.
+
+> Uygun, CapCut'a geçiyorum
+
+Bağlayıcı noktalar
+
+1. Hapşu! rötuş listesi onaylanmıştır.
+2. Kullanıcı son rötuşu ve dışa aktarmayı CapCut'ta yapar.
+3. Claude'un çıkarımı: bitmiş dosya `kurgu\hapsu-final.mp4` olarak beklenir; gelince Editör kaydı açılır, Kalite
+   Kontrol rubriğiyle puanlanır ve K3 sorulur. O zamana kadar Hapşu! için Claude'un yapacağı iş yoktur.
