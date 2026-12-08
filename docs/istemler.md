@@ -1633,3 +1633,44 @@ Uygulama notu (İ-101…İ-103): yalnızca stilize görsel Higgsfield'a yüklend
 3:4, 10 sn, sesli olarak üretildi (iş `8d37a42a-5ef6-440b-901c-4b92279d1d89`); 10 kredi, bakiye 654,85 → 644,85
 (doğrulandı). Yerleşik tarayıcıda on kare ve ses zarfıyla denetlendi: karakter taburede olduğu yerde zıplıyor, yüz
 ve kıyafet tutarlı, iniş tıkırtıları var, konuşma ve müzik yok. Dosya indirilmedi. Kayıt: `referanslar/ziplayan-cuce.md`.
+
+## İ-104 · 8 Aralık 2026 · Cüce kadın ve uzun adam, boğuşma
+
+İki görselle birlikte gönderildi. Birincisi kısa saçlı, sakallı, beyaz gömlekli bir adamın gerçekçi görünümlü
+görselidir; arkasında sarı, port bagajlı bir klasik araba var. İkincisi İ-101'deki stilize cüce kadın karakteridir.
+Görseller depoya eklenmedi.
+
+> kadını cüce olarak yine tabure üstünde olacak şekilde oluştur. erkek ondan uzun olsun tabureyle yetişebilsin. sinirli bir ifadeyle erkeğin boynuna uzanıp boğmaya çalışıyo olarak göster. animasyon olarak üret fakat görüntü kalitesi çok önemli değil. az krediyle herhangi bir yerde üret.10 saniyelik olması yeterli. önce yerde adama bakarak tartışıp sonra tabureye çıkıp boynunu sukmaya boğuşmaya başlasın.
+
+Bağlayıcı noktalar
+
+1. Kadın cüce olarak kalır; tabure sahnededir.
+2. Adam ondan uzundur; kadın ancak tabureye çıkınca boynuna yetişir.
+3. Akış: kadın önce yerde, adama bakarak tartışır; sonra tabureye çıkar, sinirli bir ifadeyle adamın boynuna uzanır,
+   sıkmaya ve boğuşmaya başlar.
+4. Animasyon olarak üretilir; görüntü kalitesi çok önemli değildir.
+5. Az krediyle, herhangi bir serviste üretilir. Süre 10 saniyedir.
+6. Claude'un çıkarımı: sahne çizgi film şakası (slapstick) olarak, kimse incinmeden kurgulanır. Adamın görseli
+   referans olarak yüklenir, ikisi aynı animasyon görünümünde çizilir. En ucuz yol ücretsiz tahminle bulunur, maliyet
+   onaya sunulur (kural 3). İki kişi gerçek kişilere dayanıyorsa yayından önce onayları sorulur.
+
+## İ-105 · 8 Aralık 2026 · K2: boğuşma klibi, 5 kredi
+
+Soru formundan gönderildi. Soru: "Boğuşma klibini üreteyim mi? seedance_2_0_mini 480p, 10 sn, sesli, dikey 9:16;
+iki görsel referans. 5 kredi (bakiye 644,85). Akış: 0–4 sn yerde adama bakarak tartışır, 4–6 sn tabureye çıkar,
+6–10 sn sinirle boynuna uzanıp çizgi film şakası gibi sıkar ve boğuşurlar."
+
+> Evet, 5 krediyle üret (Recommended)
+
+Bağlayıcı noktalar
+
+1. Klip `seedance_2_0_mini` 480p, 10 sn, sesli, 9:16 oranında, iki görsel referansla üretilir (5 kredi).
+2. Başlangıç karesi üretilmez.
+
+Uygulama notu (İ-104, İ-105): adamın görseli Higgsfield'a referans olarak yüklendi (medya
+`30cd50cb-028b-407f-8446-3b6d27195dc5`); cüce kadın görseli İ-101'de yüklenmişti. Ücretsiz tahmin (10 sn, 480p,
+iki referans): `seedance_2_0_mini` 5, `minimax_h3_max` 15, `grok_video_v15` 25 kredi; en ucuz olan seçildi. Klip
+üretildi (iş `3e2fa893-2e65-4a4b-8aba-da4bb6374053`, 496×864, 10,08 sn, sesli); 5 kredi, bakiye 644,85 → 639,85
+(doğrulandı). Yerleşik tarayıcıda on kare ve ses zarfıyla denetlendi: akış tarife uyuyor (yerde tartışma, tabureye
+çıkma, boynuna yapışıp boğuşma). Adam yarı gerçekçi, kadın stilize çizildi. Dosya indirilmedi. Kayıt:
+`referanslar/cuce-bogusma.md`.
