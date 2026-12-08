@@ -1213,3 +1213,21 @@ Uygulama notu: ElevenLabs'te iki ses bulundu: "uğur göler" (profesyonel klon) 
 birebir tutan birincisi kullanıldı. Metin `[excited] Çok yaşa, Vosvos!`, model `eleven_v4`, iki okuma (akış
 `NljuBIVWYBOml4ACxmRo`). Tahmin 54 kredi, harcanan 54 ElevenLabs kredisi (okuma başına 27); hesapta 130.399 kredi
 vardı. Okumalar ElevenLabs görünümünde kullanıcıya sunuldu; dosyalar indirilmedi. Seçim kullanıcıya soruldu.
+
+## İ-080 · 8 Aralık 2026 · "Çok yaşa" oynak
+
+İ-079'un iki okuması sunulduktan sonra yazıldı. Rapordaki soru: "İki okumadan hangisinde "Vosvos" tonlaması doğru?"
+
+> çok yaşa oynak olarak güncelle
+
+Bağlayıcı noktalar
+
+1. Replikteki "çok yaşa" kısmı oynak bir tonla söylenir.
+2. Claude'un çıkarımı: kelimeler, ses ("uğur göler") ve model (`eleven_v4`) değişmez; yalnızca "Çok yaşa"nın
+   önündeki ton etiketi oynak olur, "Vosvos" önceki neşeli tonda kalır. Aynı ElevenLabs akışında iki yeni okuma
+   üretilir (yaklaşık 54 ElevenLabs kredisi). Okuma seçimi sorulmadan yeniden yapıldığı için önceki iki okumadan
+   hiçbiri seçilmiş sayılmaz.
+
+Uygulama notu: aynı akışta (`NljuBIVWYBOml4ACxmRo`) `[playfully] Çok yaşa, [excited] Vosvos!` metniyle iki okuma
+üretildi (`eleven_v4`, "uğur göler"); 78 ElevenLabs kredisi (okuma başına 39; etiketler karakter sayısını artırdı).
+Okumalar ElevenLabs görünümünde sunuldu; seçim kullanıcıya soruldu.

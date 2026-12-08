@@ -123,6 +123,9 @@ ElevenLabs'te yeniden seslendirildi:
 - **Metin:** `[excited] Çok yaşa, Vosvos!` (virgül hitap duraksaması için; kelimeler senaryodaki gibi).
 - **Okumalar:** iki okuma, ElevenLabs akışı `NljuBIVWYBOml4ACxmRo`, üretim kimlikleri `MyJa7aZHUzNhx5JAJWeB` ve
   `tw9tHniMPOfptc8d8k1y`. 54 ElevenLabs kredisi (okuma başına 27); Higgsfield kredisi harcanmadı.
+- **Oynak sürüm (İ-080):** "Çok yaşa" oynak tonla: `[playfully] Çok yaşa, [excited] Vosvos!`. Aynı akışta iki
+  okuma, üretim kimlikleri `pnp5fDGjH9klaRpDj2fh` ve `TQHmZ6qzcc9OG9YjIMxj`; 78 ElevenLabs kredisi (okuma başına
+  39). Seslendirmeye toplam 132 ElevenLabs kredisi harcandı. Dört okumadan seçim bekliyor.
 - **Kurgu (Faz 5):** seçilen okuma klip 3'te repliğin yerine konur; yerleşik sesteki replik o aralıkta kısılır,
   gülüşler ve kornalar kalır. Senaryoda replik ikisinin ağzından çıkıyordu; yeni seste yalnızca Uğur söylüyor.
 
