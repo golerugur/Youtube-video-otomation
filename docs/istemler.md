@@ -1335,3 +1335,42 @@ Uygulama notu: `[cheerfully] Çok yaşa, Oynak! [laughs] [laughs harder]` metniy
 kullanım 771 → 879, seslendirmede toplam 278. Sonuç bu kez üretimden sonra denetlendi: iki okuma da tamamlandı.
 Önizleme sayfasına eklendi ve varsayılan yapıldı; tarayıcıda beş seçeneğin hepsi yükleniyor. Okumalar klipten uzun
 olduğu için gülüşmelerin sonu klip bitince kesiliyor.
+
+## İ-087 · 8 Aralık 2026 · Klibin kendi sesi, sonda "Çok yaşa Oynak"
+
+"Kliplerdeki Uğur gülüşleri için hangi yolla gidelim?" sorusuna yanıt olarak yazıldı.
+
+> klibin kendi repliği ve sesini kullan sadece çok yaşa oynak diyerek bitir
+
+Bağlayıcı noktalar
+
+1. Klip 3'te klibin kendi repliği ve sesi olduğu gibi kullanılır; kısılmaz, değiştirilmez.
+2. Klip yalnızca "Çok yaşa, Oynak!" denerek biter; gülüşmeler eklenmez.
+3. Claude'un çıkarımı: Uğur'un gülüşleri için sorulan iki yoldan hiçbiri uygulanmaz; bu filmde kliplerin yerleşik
+   sesi kalır. Son replik, İ-086'nın neşeli okumasının yalnızca replik kısmıdır (gülüşmelerden önce kesilir); yeni
+   üretim gerekmez, kredi harcanmaz. Replik klibin son ~1,6 saniyesine yerleşir.
+
+## İ-088 · 8 Aralık 2026 · İlk biçime dön, "Çok yaşa Vosvos"
+
+İ-087 önizlemesi kurulup kayıtlar güncellenirken, tur ortasında gönderildi.
+
+> düzelt. extra birşey ekleme ilk yaptığın şekle getir çok yaşa vosvos dedikleri yerde çok yaşa vosvos demelerini sağla .
+
+Bağlayıcı noktalar
+
+1. Düzeltilir; fazladan bir şey eklenmez.
+2. İlk yapılan biçime dönülür.
+3. Klipte "çok yaşa vosvos" denen yerde "Çok yaşa, Vosvos!" denir.
+4. Claude'un çıkarımı: "Oynak" adı (İ-082), gülüşmeler (İ-086) ve klibin sonuna eklenen replik (İ-087) bırakılır.
+   Replik yeniden "Çok yaşa, Vosvos!" olur ve klip 3'te klibin kendi repliğinin yerine, aynı anda konur; o aralıkta
+   klibin sesi kapatılır, kalan sesi olduğu gibi kalır (İ-081 ve İ-083'teki ilk önizleme biçimi). Okuma olarak
+   "uğur göler 2" ile daha önce üretilmiş `[playfully] Çok yaşa, [excited] Vosvos!` okumaları kullanılır; yeni
+   üretim yapılmaz, kredi harcanmaz.
+
+Uygulama notu (İ-087, İ-088): İ-087 için önizleme kuruldu (klibin sesi tam, İ-086 okumasının yalnızca replik kısmı
+klibin sonunda 3,40–5,02 sn) ve tarayıcıda sınandı; kayıtlar güncellenmeden İ-088 geldi. İ-088 ile önizleme ilk
+biçime döndürüldü: "uğur göler 2" ile daha önce üretilmiş `[playfully] Çok yaşa, [excited] Vosvos!` okumaları
+(`wl55HJpkKWfAwHe4LZq1` 2,40 sn, `4JFcCiE05NQ9wDWlc56w` 2,32 sn) yeniden denetlendi, ikisi de tamamlanmış. Klibin
+ses zarfına göre kendi repliği yaklaşık 1,95–3,45 sn, kornalar 3,9 sn'den sonra. Okuma 1,87 sn'de başlar ("Çok"
+1,95 sn'ye denk gelir); klibin sesi 1,85–3,6 sn arasında kapalı, kalanı olduğu gibi. Tarayıcıda sınandı: okuma
+klibe oturuyor, iki okuma da yükleniyor. Yeni üretim yapılmadı, kredi harcanmadı. Okuma seçimi soruldu.

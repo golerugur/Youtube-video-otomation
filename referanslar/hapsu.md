@@ -7,10 +7,11 @@
 **Durum:** K1 verildi (İ-074). İlk kare seti İlayda'yı çocuk, Uğur'u kır saçlı gösterdiği için yenilendi
 (İ-075, KR-029); geçerli olan 2. settir. K2 verildi, üç klip üretildi (İ-076). Vosvos'ta beliren ağız bu
 film için kabul edildi, klipler yeniden üretilmeyecek (İ-077). Klip 3'teki replikte "Vosvos" tonlaması yanlış
-çıktı (İ-079); replik "Çok yaşa, Oynak!" oldu (İ-082) ve ElevenLabs'te Uğur'un sesiyle ("uğur göler 2") iki okuma
-olarak seslendirildi. Klibin üzerinde dinleme önizlemesi yerel sayfada (İ-081, İ-083). Videonun tamamında erkek
-sesi kullanıcının sesidir (İ-084, KR-030). **Bekleyen:** okuma seçimi; kliplerin yerleşik sesinde replik dışında
-Uğur'a ait ses (gülüş vb.) olup olmadığı; müzik (S5). Birleştirme Faz 5 işidir. 02 araştırma atlandı: film kurgu, bilgi iddiası içermiyor.
+çıktı (İ-079). Arada denenen "Oynak" adı, gülüşmeler ve klibin sonuna eklenen replik bırakıldı (İ-082…İ-087).
+Geçerli karar İ-088: klipte "çok yaşa vosvos" denen yerde, klibin kendi repliği yerine Uğur'un sesiyle ("uğur göler
+2") "Çok yaşa, Vosvos!" çalar; klibin kalan sesi olduğu gibi kalır. Klibin üzerinde dinleme önizlemesi yerel
+sayfada. Videonun tamamında erkek sesi kullanıcının sesidir (İ-084, KR-030). **Bekleyen:** iki okumadan birinin
+seçimi; müzik (S5). Birleştirme Faz 5 işidir. 02 araştırma atlandı: film kurgu, bilgi iddiası içermiyor.
 
 ## Aşama 01 · Brif
 
@@ -37,8 +38,8 @@ Başlık: **Hapşu!** Süre 15 sn, 3 çekim. Konuşma: 3 kelime ("Çok yaşa Vos
 K1'de onaylanan metinde köpük ikiliyi "tepeden tırnağa" kaplıyordu; kareler üretilirken başlarına şapka gibi
 konan köpük daha okunaklı çıktı ve senaryo buna uyduruldu.
 
-Replik kullanıcının isteğiyle "Çok yaşa, Oynak!" oldu (İ-082): bu replikte araba "Oynak" diye çağrılır ve "Oynak"
-neşeyle, gülerek söylenir. Replik yalnızca Uğur'un sesiyle seslendirildi. Karakterin kayıtlı adı Vosvos'tur.
+Replik bir ara "Çok yaşa, Oynak!" yapıldı (İ-082); kullanıcı sonra ilk biçime döndürdü (İ-088): replik "Çok yaşa
+Vosvos!" olarak kalır. Yeniden seslendirilen replik yalnızca Uğur'un sesindedir.
 
 ### Rubrik (89/100, yeniden yazım 0)
 
@@ -119,36 +120,41 @@ image 1 is the established scene" cümlesiyle K-1 mekân referansı olarak tanı
 | 2 | K-2 / K-3 | The big bubble drifts down onto the car's nose between its headlight eyes and pops. The car's eyes flutter, it leans back on its rear wheels, then a huge cartoon sneeze: the whole car jolts forward and bounces, the foam on its hood blasts up in a big white puff and lands on the man's and the woman's heads like fluffy hats, with flecks on their shoulders, and dozens of soap bubbles fly into the air. Static camera, small shake on the sneeze. Sound: bubble pop, "ah… ah…" build-up, big funny sneeze, foam whoosh. No background music. |
 | 3 | K-3 / — | The man and the woman, with fluffy foam hats on their heads, look at each other, burst out laughing and say together in Turkish: "Çok yaşa Vosvos!" The car blinks happily, bounces twice on its suspension and honks two short cheerful beeps. Bubbles drift upward. Gentle pull-back. Sound: laughter, the Turkish line, two cute horn beeps. No background music. |
 
-### Seslendirme (İ-079…İ-086)
+### Seslendirme (İ-079…İ-088)
 
 Klip 3'ün yerleşik sesinde replik duyuluyor, ama kullanıcıya göre "Vosvos" tonlaması yanlış (İ-079). Replik
-ElevenLabs'te yeniden seslendirildi ve kullanıcının isteğiyle "Çok yaşa, Oynak!" oldu (İ-082); sonra bütünüyle
-neşeli söylenip ardına gülüşmeler eklendi (İ-086).
+ElevenLabs'te Uğur'un sesiyle yeniden seslendirildi. Arada "Oynak" adı (İ-082), gülüşmeler (İ-086) ve klibin
+sonuna eklenen replik (İ-087) denendi; kullanıcı ilk biçime döndürdü (İ-088).
 
-- **Geçerli metin (İ-086):** `[cheerfully] Çok yaşa, Oynak! [laughs] [laughs harder]`. Model `eleven_v4`.
+- **Geçerli karar (İ-088):** klipte "çok yaşa vosvos" denen yerde, klibin kendi repliği yerine "Çok yaşa,
+  Vosvos!" çalar. Fazladan bir şey eklenmez.
+- **Metin:** `[playfully] Çok yaşa, [excited] Vosvos!`. Model `eleven_v4`.
 - **Ses:** "uğur göler 2" (kullanıcının anlık ses klonu, `THPcPX0G9Z5P8JH59qDL`). Profesyonel klon "uğur göler"
   (`0W8jK0KRsSzIp9qlFx4t`) eğitimi tamamlanmadığı için kullanılamıyor (ElevenLabs: "not fine-tuned").
-- **Geçerli okumalar:** ElevenLabs akışı `NljuBIVWYBOml4ACxmRo`. 1. okuma `Jgo1MVS0drqd09OryhQe`, 5,52 sn (replik
-  0,16–1,52, gülüşmeler 1,76–5,6). 2. okuma `5a3S7WltqgvJggaa80Cz`, 5,76 sn (replik 0,15–1,76, gülüşmeler
-  1,8–5,84). İkisi 108 ElevenLabs kredisi. Okuma 1,9 sn'de başlarsa replik klipte ~3,5 sn'de biter; gülüşmeler
-  klibin sonuna (5,09 sn) kadar sürer, fazlası kurguda yumuşakça kısılır.
-- **Önceki okumalar (İ-082, arada gülüşlü):** `[happy] Çok yaşa, [laughs] [cheerfully] Oynak!`; 1. okuma
-  `tviJxRazPveZyENLPUSX`, 2,96 sn; 2. okuma `cgaeeBCSqvLo5ldF2nWr`, 2,88 sn; 92 ElevenLabs kredisi. Önizlemede
-  karşılaştırma için duruyor.
-- **Kullanılmayanlar:** "uğur göler" ile istenen dört okuma (İ-079, İ-080: `MyJa7aZHUzNhx5JAJWeB`,
-  `tw9tHniMPOfptc8d8k1y`, `pnp5fDGjH9klaRpDj2fh`, `TQHmZ6qzcc9OG9YjIMxj`) başarısız oldu, kredi düşmedi; Claude
-  bunları denetlemeden hazır sanıp kullanıcıya yanlış bildirdi. "uğur göler 2" ile `[playfully] Çok yaşa,
-  [excited] Vosvos!` iki okuma (`wl55HJpkKWfAwHe4LZq1`, `4JFcCiE05NQ9wDWlc56w`; 78 kredi) İ-080'in yanlış
-  yorumundan çıktı, kullanılmıyor.
-- **Toplam:** 278 ElevenLabs kredisi (hesap kullanımı 601 → 879); Higgsfield kredisi harcanmadı.
+- **Geçerli okumalar:** ElevenLabs akışı `NljuBIVWYBOml4ACxmRo`, düğüm `IhgSVNyTWjlfH07k4ef2`. 1. okuma
+  `wl55HJpkKWfAwHe4LZq1`, 2,40 sn; 2. okuma `4JFcCiE05NQ9wDWlc56w`, 2,32 sn. İkisinde de "Çok" 0,08 sn'de,
+  "Vosvos!" yaklaşık 1,27 sn'de başlar. İkisi 78 ElevenLabs kredisi; İ-080'in yanlış yorumundan üretilmişti,
+  İ-088 ile kullanıma girdi. 8 Aralık'ta yeniden denetlendi: ikisi de tamamlanmış.
+- **Klipteki yeri:** ses zarfına göre klibin kendi repliği yaklaşık 1,95–3,45 sn arasında; kornalar 3,9 sn'den
+  sonra. Okuma 1,87 sn'de başlar, böylece "Çok" 1,95 sn'ye denk gelir. Klibin sesi 1,85–3,6 sn arasında
+  kapatılır; öncesi (kıkırtılar, gülüşler) ve sonrası (kornalar) olduğu gibi kalır. "Vosvos!"un sonu ilk kornayla
+  az biraz üst üste gelebilir.
+- **Kullanılmayanlar:**
+  - "uğur göler" ile istenen dört okuma (İ-079, İ-080: `MyJa7aZHUzNhx5JAJWeB`, `tw9tHniMPOfptc8d8k1y`,
+    `pnp5fDGjH9klaRpDj2fh`, `TQHmZ6qzcc9OG9YjIMxj`) başarısız oldu, kredi düşmedi; Claude bunları denetlemeden
+    hazır sanıp kullanıcıya yanlış bildirdi.
+  - "Çok yaşa, Oynak!" okumaları İ-088 ile bırakıldı: arada gülüşlü `[happy] Çok yaşa, [laughs] [cheerfully]
+    Oynak!` (`tviJxRazPveZyENLPUSX`, `cgaeeBCSqvLo5ldF2nWr`; 92 kredi; İ-082) ve neşeli, ardından gülüşmeli
+    `[cheerfully] Çok yaşa, Oynak! [laughs] [laughs harder]` (`Jgo1MVS0drqd09OryhQe`, `5a3S7WltqgvJggaa80Cz`;
+    108 kredi; İ-086). İ-087'de bu son okumaların yalnızca replik kısmı klibin sonuna konmuştu.
+- **Toplam:** 278 ElevenLabs kredisi (hesap kullanımı 601 → 879); Higgsfield kredisi harcanmadı. İ-087 ve İ-088
+  yeni üretim gerektirmedi.
 - **Önizleme:** `web/yerel/hapsu-replik-onizleme.html`, yerel önizleme sunucusunda (`onizleme`, port 4173).
   Hesap kimliği ve imzalı adresler içerdiği için git dışındadır (`.gitignore`: `web/yerel/`); ElevenLabs
-  adresleri birkaç saat geçerlidir. Okuma klipte 1,9 sn'de başlar; 1,8 sn'den okumanın sonuna kadar klibin sesi
-  kapalıdır (İ-083: %30'a kısıldığında iki replik üst üste duyuluyordu).
-- **Kurgu (Faz 5):** seçilen okuma klip 3'e yaklaşık 1,9 sn'de yerleştirilir; klibin yerleşik repliği tamamen
-  çıkarılır. Bu aralıkta klibin gülüşleri ve kornaları da kaybolur; kornalar ses efekti olarak eklenir ya da
-  klibin sesi konuşma ve efekt diye ayrıştırılır (ayrıca sorulur). Senaryoda replik ikisinin ağzındandı; yeni
-  seste yalnızca Uğur söylüyor.
+  adresleri birkaç saat geçerlidir. İki okuma ve klibin özgün sesi seçilebilir; okumanın başlangıcı sürgüyle
+  1,5–2,3 sn arasında kaydırılabilir.
+- **Kurgu (Faz 5):** seçilen okuma klip 3'e 1,87 sn'de yerleştirilir; klibin sesi 1,85–3,6 sn arasında kesilir,
+  kalanına dokunulmaz. Senaryoda replik ikisinin ağzındandı; yeni seste yalnızca Uğur söylüyor.
 
 ### Uğur'un gülüşleri (İ-084, İ-085)
 
@@ -165,7 +171,8 @@ Kliplerin yerleşik sesinde Uğur'un gülüşleri de var; KR-030 gereği kullan�
    tam denetimli; ama İlayda için de bir ses seçilmesi gerekir ve gülüşler dudak hareketine elle oturtulur.
 
 İkisinde de Higgsfield kredisi harcanmaz; ElevenLabs maliyeti birkaç yüz kredi düzeyindedir (hesapta yaklaşık
-130.000). Kesin tutar yol seçilince ücretsiz tahminle çıkarılır. Yol kullanıcıya soruldu.
+130.000). Kesin tutar yol seçilince ücretsiz tahminle çıkarılır. Yol kullanıcıya soruldu; kullanıcı ikisini de
+seçmedi (İ-087, İ-088). Bu filmde kliplerin yerleşik sesi, replik aralığı dışında olduğu gibi kalır.
 
 ### Ses ve müzik brifi
 
