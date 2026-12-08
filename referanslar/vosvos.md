@@ -1,7 +1,7 @@
 # Vosvos — karakter kaydı
 
 Kullanıcının sarı, alçaltılmış klasik arabasının animasyon karakteri. Ad ve kayıt: İ-055; görünüm onayı: İ-052;
-kararlar: KR-027, KR-028. Durum: karakter onaylı ve kayıtlı; videonun konusu henüz belirlenmedi.
+kararlar: KR-027, KR-028. Durum: karakter onaylı ve kayıtlı. İlk filmi: Hapşu! (`referanslar/hapsu.md`).
 
 ## Görünüm
 
@@ -37,6 +37,13 @@ Toplam 6 kredi (4 kare). `seedream_5_5` ile yapılan üç deneme telif gerekçes
 - Yüklenen referans fotoğraflar (medya kimlikleri): ön çapraz `859c11b6-7fa6-4e0d-a69b-3843d80924a1`,
   ön çapraz çimde `bd444811-b495-4b39-9acf-c93a3b00ac61`, arka çapraz `a987e196-78ba-4493-9ce4-4b01cc0272f1`.
   Fotoğraflar depoya eklenmedi.
+
+## Klip üretimi notu
+
+`seedance_2_0_mini`, tarifte "no mouth" yazmasına rağmen Vosvos'a gülme ve hapşırma anlarında ağız çizdi (Hapşu!,
+İ-076). Kullanıcı bu film için kabul etti (İ-077); karakterin tanımı değişmedi, ağzı yok. Sonraki kliplerde tarife
+şu cümle eklenir: "the car has no mouth at all; its bumper and hood never form a mouth or a smile; all expression
+comes only from the headlight eyes, eyelids and body movement".
 
 ## Kodla kurulan taslak
 

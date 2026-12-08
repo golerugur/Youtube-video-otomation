@@ -5,9 +5,9 @@
 (`referanslar/ilayda-animasyon.md`).
 
 **Durum:** K1 verildi (İ-074). İlk kare seti İlayda'yı çocuk, Uğur'u kır saçlı gösterdiği için yenilendi
-(İ-075, KR-029); geçerli olan 2. settir. K2 verildi, üç klip üretildi (İ-076). Üç klipte de Vosvos'ta
-senaryoda olmayan bir ağız beliriyor; yeniden üretim kararı ve Türkçe repliğin dinlenmesi bekliyor. 02 araştırma
-atlandı: film kurgu, bilgi iddiası içermiyor.
+(İ-075, KR-029); geçerli olan 2. settir. K2 verildi, üç klip üretildi (İ-076). Vosvos'ta beliren ağız bu
+film için kabul edildi, klipler yeniden üretilmeyecek (İ-077). **Bekleyen:** Türkçe repliğin dinlenmesi, müzik
+(S5). Birleştirme Faz 5 işidir. 02 araştırma atlandı: film kurgu, bilgi iddiası içermiyor.
 
 ## Aşama 01 · Brif
 
@@ -168,7 +168,7 @@ kare kare ve ses zarfıyla (çeyrek saniyelik dB ölçümü) denetlendi; sesleri
 | 3 | `9f22e4d2-0db4-41e3-afff-6411802ea6bc` | K-3 / — | Köpük şapkalı ikili gülüyor (0–1 sn), arabaya dönüyor (~1,5–1,9 sn); ~2,6 sn'den sonra Uğur eğilip Vosvos'un önünü okşuyor. **Sapmalar:** ~2,6 sn'den sona dek Vosvos'ta gülümseyen ağız var (4,2 sn'de açık); kamera geri çekilmiyor; zıplama karelerde seçilmiyor. Replik ve kornalar ses zarfından ayırt edilemiyor, dinlenerek denetlenmeli. |
 
 Ağız sapmasının nedeni: tarifte "no mouth" yazıyor, ama model gülme ve hapşırma eylemlerini ağızla canlandırıyor.
-Yeniden üretilecekse tarif şöyle güçlendirilir: "the car has no mouth at all; its bumper and hood never form a
+**Karar (İ-077):** klipler böyle kalır, yeniden üretilmez. Sonraki üretimlerde tarif şöyle güçlendirilir: "the car has no mouth at all; its bumper and hood never form a
 mouth or a smile; all expression comes only from the headlight eyes, eyelids and body movement".
 
 ## Bütçe

@@ -1164,3 +1164,16 @@ Uygulama notu: üç klip tek toplu çağrıyla üretildi (`seedance_2_0_mini`, 7
 tarayıcıda kare kare ve ses zarfıyla denetlendi. Akış senaryoya uyuyor, İlayda yetişkin, Uğur'da beyaz yok.
 Sapma: tarifte "no mouth" yazmasına rağmen Vosvos'ta ağız beliriyor (klip 1 ve 3'te belirgin, klip 2'de kısa
 süreli). Türkçe replik dinlenerek denetlenemedi. Yeniden üretim kullanıcıya soruldu; dosyalar indirilmedi.
+
+## İ-077 · 8 Aralık 2026 · Klipler böyle kalsın
+
+Hapşu! klip raporunun altındaki yanıt düğmesinden gönderildi. Soru: "Ağız beliren klip 1 ve 3'ü yeniden üreteyim
+mi? (10 kredi)"
+
+> Böyle kalsın
+
+Bağlayıcı noktalar
+
+1. Hapşu!'nun üç klibi olduğu gibi kabul edilir; yeniden üretim yapılmaz, kredi harcanmaz.
+2. Claude'un çıkarımı: Vosvos'ta beliren ağız bu film için kabul edilmiştir. Karakter kaydı (ağzı yok) değişmez;
+   sonraki üretimlerde tarif yine ağızsız yazılır.
