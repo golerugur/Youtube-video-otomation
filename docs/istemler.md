@@ -1231,3 +1231,54 @@ Bağlayıcı noktalar
 Uygulama notu: aynı akışta (`NljuBIVWYBOml4ACxmRo`) `[playfully] Çok yaşa, [excited] Vosvos!` metniyle iki okuma
 üretildi (`eleven_v4`, "uğur göler"); 78 ElevenLabs kredisi (okuma başına 39; etiketler karakter sayısını artırdı).
 Okumalar ElevenLabs görünümünde sunuldu; seçim kullanıcıya soruldu.
+
+## İ-081 · 8 Aralık 2026 · Video üzerinde gösterme
+
+Oynak okumalar sunulduktan sonra yazıldı. Rapordaki soru: "Oynak okumalardan hangisini kullanalım?"
+
+> video üzerinde göster
+
+Bağlayıcı noktalar
+
+1. Yeni okumalar klip 3'ün üzerinde, videoyla birlikte gösterilir.
+2. Claude'un çıkarımı: bu, okuma seçimi için bir dinleme önizlemesidir; kurgu (Faz 5) ve dışa aktarma değildir.
+   Dosyalar diske indirilmez: klip ve okumalar tarayıcıda akışla oynatılır, klibin sesi replik aralığında kısılır,
+   seçilen okuma o anda çalınır. Önizleme sayfası hesap adresleri içerdiği için depoya değil geçici klasöre yazılır.
+
+## İ-082 · 8 Aralık 2026 · "Vosvos" yerine "Oynak"
+
+İ-081 işlenirken, tur ortasında gönderildi.
+
+> vosvos yerine oynak ismini kullan oynak ismini neşeli gülerek söyle
+
+Bağlayıcı noktalar
+
+1. Replikte "Vosvos" yerine "Oynak" adı kullanılır: "Çok yaşa, Oynak!"
+2. "Oynak" adı neşeyle, gülerek söylenir.
+3. Claude'un çıkarımı: İ-080'deki "çok yaşa oynak olarak güncelle" büyük olasılıkla "Çok yaşa Oynak" anlamındaydı;
+   Claude onu ton ("oynak tonla") olarak yorumlamıştı (İ-080'in kaydı değiştirilmedi). Değişiklik repliğe uygulanır;
+   karakterin kayıtlı adı (Vosvos) kullanıcı ayrıca söylemedikçe değişmez.
+
+## İ-083 · 8 Aralık 2026 · İki ses üst üste
+
+Klip 3 önizleme sayfası tarayıcı bölmesinde açıldıktan sonra, kullanıcı klibi dinlerken tur ortasında gönderildi.
+
+> iki ses üst üste gelmiş
+
+Bağlayıcı noktalar
+
+1. Önizlemede yeni okuma ile klibin kendi repliği aynı anda duyuluyor.
+2. Claude'un çıkarımı: klibin sesi replik aralığında %30'a kısılıyordu, tamamen kapatılmıyordu. Önizlemede
+   klibin sesi replik boyunca sıfırlanır; kurguda (Faz 5) da klibin yerleşik repliği tamamen çıkarılır.
+
+Uygulama notu (İ-081…İ-083): okumaların adresleri alınırken İ-079 ve İ-080'de "uğur göler" sesiyle istenen dört
+okumanın hepsinin başarısız olduğu görüldü (ElevenLabs: "Voice … is not fine-tuned and cannot be used"; profesyonel
+klonun eğitimi tamamlanmamış). Kredi düşmedi. İ-079 ve İ-080'in uygulama notlarındaki "54 / 78 kredi harcandı",
+"okumalar sunuldu" bilgileri yanlıştır: Claude üretim sonucunu denetlemeden yazmıştı (kayıtlar kural gereği
+değiştirilmedi). Okumalar "uğur göler 2" (anlık klon) ile yeniden üretildi: önce `[playfully] Çok yaşa, [excited]
+Vosvos!` (iki okuma, 78 kredi; İ-082 gelince kullanılmadı), sonra `[happy] Çok yaşa, [laughs] [cheerfully] Oynak!`
+(iki okuma, 92 kredi; 2,96 ve 2,88 sn). ElevenLabs kullanımı 601 → 771 (toplam 170 kredi). Önizleme sayfası önce
+geçici klasörde açıldı, orada betik çalışmadı; `web/yerel/hapsu-replik-onizleme.html` olarak yerel önizleme
+sunucusuna taşındı ve `web/yerel/` git dışına alındı (hesap kimliği ve imzalı adresler içerir). Kullanıcı ilk
+sürümü dinledi; klibin sesi %30'a kısıldığı için iki replik üst üste duyuldu (İ-083). Sayfada klibin sesi 1,8 sn'den
+okumanın sonuna kadar tamamen kapatıldı ve yeniden açıldı; ses düzeyleri tarayıcıda sınandı. Dosya indirilmedi.

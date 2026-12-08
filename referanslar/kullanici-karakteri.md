@@ -32,9 +32,13 @@ Elementten çıkarıldı, silinmedi; beyazsız kareler bunlardan türetildi.
 
 ## Ses
 
-Karakterin sesi ElevenLabs'teki **"uğur göler"** sesidir: kullanıcının profesyonel ses klonu, Türkçe, İstanbul
-aksanı, kimlik `0W8jK0KRsSzIp9qlFx4t` (İ-079). Hesapta ayrıca anlık klon "uğur göler 2" (`THPcPX0G9Z5P8JH59qDL`)
-var; kullanılmadı. İlk kullanım: Hapşu! repliği, model `eleven_v4` (`referanslar/hapsu.md`).
+Karakterin sesi kullanıcının kendi sesidir (İ-079). ElevenLabs hesabında iki klon var:
+
+- **"uğur göler 2"** (`THPcPX0G9Z5P8JH59qDL`): anlık klon, Türkçe. **Kullanılan ses budur.** İlk kullanım: Hapşu!
+  repliği, model `eleven_v4` (`referanslar/hapsu.md`).
+- "uğur göler" (`0W8jK0KRsSzIp9qlFx4t`): profesyonel klon, Türkçe, İstanbul aksanı. 8 Aralık 2026'da eğitimi
+  tamamlanmamıştı, ElevenLabs "not fine-tuned" hatasıyla reddetti. Eğitimi kullanıcı ElevenLabs'te tamamlarsa
+  tercih edilir.
 
 ## Higgsfield kaydı
 

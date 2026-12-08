@@ -35,3 +35,6 @@ desktop.ini
 
 # Claude hesabına elle yüklenecek skill ZIP dosyaları (kaynakları .claude/skills/ altında)
 teslim/
+
+# Yerel önizleme sayfaları (hesap kimliği ve imzalı adres içerir; depoya ve GitHub Pages'e girmez)
+web/yerel/
