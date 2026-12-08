@@ -6,8 +6,9 @@
 
 **Durum:** K1 verildi (İ-074). İlk kare seti İlayda'yı çocuk, Uğur'u kır saçlı gösterdiği için yenilendi
 (İ-075, KR-029); geçerli olan 2. settir. K2 verildi, üç klip üretildi (İ-076). Vosvos'ta beliren ağız bu
-film için kabul edildi, klipler yeniden üretilmeyecek (İ-077). **Bekleyen:** Türkçe repliğin dinlenmesi, müzik
-(S5). Birleştirme Faz 5 işidir. 02 araştırma atlandı: film kurgu, bilgi iddiası içermiyor.
+film için kabul edildi, klipler yeniden üretilmeyecek (İ-077). Klip 3'teki replikte "Vosvos" tonlaması yanlış
+çıktı; replik ElevenLabs'te "uğur göler" sesiyle yeniden seslendirildi (İ-079), kullanıcının iki okumadan birini
+seçmesi bekliyor. **Bekleyen:** okuma seçimi, müzik (S5). Birleştirme Faz 5 işidir. 02 araştırma atlandı: film kurgu, bilgi iddiası içermiyor.
 
 ## Aşama 01 · Brif
 
@@ -112,6 +113,18 @@ image 1 is the established scene" cümlesiyle K-1 mekân referansı olarak tanı
 | 1 | K-1 / — | The man scrubs the foamy hood in small circles. The ticklish car giggles: eyes squeezed shut, body wiggling side to side on its suspension, foam wobbling. The woman laughs and blows a few small bubbles. Slow push-in. Sound: squeaky sponge, cute high-pitched wordless car giggles, the woman's laughter, birdsong. No background music. |
 | 2 | K-2 / K-3 | The big bubble drifts down onto the car's nose between its headlight eyes and pops. The car's eyes flutter, it leans back on its rear wheels, then a huge cartoon sneeze: the whole car jolts forward and bounces, the foam on its hood blasts up in a big white puff and lands on the man's and the woman's heads like fluffy hats, with flecks on their shoulders, and dozens of soap bubbles fly into the air. Static camera, small shake on the sneeze. Sound: bubble pop, "ah… ah…" build-up, big funny sneeze, foam whoosh. No background music. |
 | 3 | K-3 / — | The man and the woman, with fluffy foam hats on their heads, look at each other, burst out laughing and say together in Turkish: "Çok yaşa Vosvos!" The car blinks happily, bounces twice on its suspension and honks two short cheerful beeps. Bubbles drift upward. Gentle pull-back. Sound: laughter, the Turkish line, two cute horn beeps. No background music. |
+
+### Seslendirme (İ-079)
+
+Klip 3'ün yerleşik sesinde "Çok yaşa Vosvos!" duyuluyor, ama kullanıcıya göre "Vosvos" tonlaması yanlış. Replik
+ElevenLabs'te yeniden seslendirildi:
+
+- **Ses:** "uğur göler" (kullanıcının profesyonel ses klonu, `0W8jK0KRsSzIp9qlFx4t`). Model `eleven_v4`.
+- **Metin:** `[excited] Çok yaşa, Vosvos!` (virgül hitap duraksaması için; kelimeler senaryodaki gibi).
+- **Okumalar:** iki okuma, ElevenLabs akışı `NljuBIVWYBOml4ACxmRo`, üretim kimlikleri `MyJa7aZHUzNhx5JAJWeB` ve
+  `tw9tHniMPOfptc8d8k1y`. 54 ElevenLabs kredisi (okuma başına 27); Higgsfield kredisi harcanmadı.
+- **Kurgu (Faz 5):** seçilen okuma klip 3'te repliğin yerine konur; yerleşik sesteki replik o aralıkta kısılır,
+  gülüşler ve kornalar kalır. Senaryoda replik ikisinin ağzından çıkıyordu; yeni seste yalnızca Uğur söylüyor.
 
 ### Ses ve müzik brifi
 

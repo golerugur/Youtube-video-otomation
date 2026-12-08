@@ -30,6 +30,12 @@ karşılaştırılarak denetlendi. Dosyalar depoya eklenmedi; Higgsfield hesabı
 `21b6ebd0-0e22-417a-95ef-020c4193cc95`, el sallama 864×1152 medya `844be041-1dc4-4adc-a13e-558edcc30aa8`.
 Elementten çıkarıldı, silinmedi; beyazsız kareler bunlardan türetildi.
 
+## Ses
+
+Karakterin sesi ElevenLabs'teki **"uğur göler"** sesidir: kullanıcının profesyonel ses klonu, Türkçe, İstanbul
+aksanı, kimlik `0W8jK0KRsSzIp9qlFx4t` (İ-079). Hesapta ayrıca anlık klon "uğur göler 2" (`THPcPX0G9Z5P8JH59qDL`)
+var; kullanılmadı. İlk kullanım: Hapşu! repliği, model `eleven_v4` (`referanslar/hapsu.md`).
+
 ## Higgsfield kaydı
 
 - Element: "Uğur Animasyon", çağrı adı `char_u-ur-animasyon` (Higgsfield adı kendisi türetti, "ğ" harfini düşürdü),

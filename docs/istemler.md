@@ -1194,3 +1194,22 @@ Uygulama notu: üç klibin dosyasında da stereo ses izi var ve ses düzeyi norm
 −21…−23 dBFS); yani ses üretilmiş, sorun oynatıcıda. Denetim sırasında yerleşik tarayıcı sekmesinde video sessize
 alınmış ve üstü kare şeridiyle örtülmüştü. Klip 3 aynı sekmede temiz açıldı (sessiz değil, ses 1, oynatma
 denetimleri açık) ve tarayıcı bölmesi kullanıcıya gösterildi. Kredi harcanmadı.
+
+## İ-079 · 8 Aralık 2026 · Replik ElevenLabs'te Uğur Göler sesiyle
+
+"Tarayıcı bölmesinde klip 3'ün sesi geliyor mu?" sorusuna yanıt olarak yazıldı.
+
+> SES VAR FAKAT VOSVOS DERKEN TONLAMA YANLIŞ ELEVENLABS DE UĞUR GÖLER SESİNİ KULANARAK YENİDEN OLUŞTUR
+
+Bağlayıcı noktalar
+
+1. Kliplerde ses var; klip 3'teki replikte "Vosvos" kelimesinin tonlaması yanlış.
+2. Replik ElevenLabs'te "Uğur Göler" sesi kullanılarak yeniden oluşturulur.
+3. Claude'un çıkarımı: yeniden oluşturulan, "Çok yaşa Vosvos!" repliğidir; klip yeniden üretilmez, Higgsfield
+   kredisi harcanmaz. Seslendirme ElevenLabs kredisinden düşer; istek onay sayılır. Yeni ses kurguda klip 3'ün
+   yerleşik repliğinin yerine konur (Faz 5); bu turda yalnızca ses dosyası üretilir.
+
+Uygulama notu: ElevenLabs'te iki ses bulundu: "uğur göler" (profesyonel klon) ve "uğur göler 2" (anlık klon); adı
+birebir tutan birincisi kullanıldı. Metin `[excited] Çok yaşa, Vosvos!`, model `eleven_v4`, iki okuma (akış
+`NljuBIVWYBOml4ACxmRo`). Tahmin 54 kredi, harcanan 54 ElevenLabs kredisi (okuma başına 27); hesapta 130.399 kredi
+vardı. Okumalar ElevenLabs görünümünde kullanıcıya sunuldu; dosyalar indirilmedi. Seçim kullanıcıya soruldu.
