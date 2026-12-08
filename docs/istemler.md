@@ -1386,3 +1386,15 @@ Bağlayıcı noktalar
 1. Hapşu! klip 3'te "Çok yaşa, Vosvos!" için 2. okuma kullanılır (`4JFcCiE05NQ9wDWlc56w`, "uğur göler 2", 2,32 sn).
 2. Claude'un çıkarımı: yerleşim İ-088'deki gibidir (okuma 1,87 sn'de başlar, klibin sesi 1,85–3,6 sn arasında
    kapalı). Birleştirme Faz 5 işidir; yeni üretim yok, kredi harcanmaz.
+
+## İ-090 · 8 Aralık 2026 · Hapşu! müziksiz
+
+"Hapşu! müzikli mi olsun?" sorusunun altındaki yanıt düğmesinden gönderildi.
+
+> Müziksiz kalsın
+
+Bağlayıcı noktalar
+
+1. Hapşu!'ya müzik eklenmez; kliplerin yerleşik sesi ve yeni replik yeterlidir.
+2. Claude'un çıkarımı: karar bu filme özgüdür; S5 (Suno planı ve bağlayıcısı) genel soru olarak açık kalır.
+   Hapşu!'nun Faz 4 işi bununla tamamlanır; birleştirme Faz 5'tedir ve Faz 4 kapanış onayını bekler.

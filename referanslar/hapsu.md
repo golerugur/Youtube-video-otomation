@@ -11,7 +11,7 @@ film için kabul edildi, klipler yeniden üretilmeyecek (İ-077). Klip 3'teki re
 Geçerli karar İ-088: klipte "çok yaşa vosvos" denen yerde, klibin kendi repliği yerine Uğur'un sesiyle ("uğur göler
 2") "Çok yaşa, Vosvos!" çalar; klibin kalan sesi olduğu gibi kalır. Klibin üzerinde dinleme önizlemesi yerel
 sayfada; kullanıcı 2. okumayı seçti (İ-089). Videonun tamamında erkek sesi kullanıcının sesidir (İ-084, KR-030).
-**Bekleyen:** müzik (S5). Birleştirme Faz 5 işidir. 02 araştırma atlandı: film kurgu, bilgi iddiası içermiyor.
+Film müziksiz kalır (İ-090). Filmin Faz 4 işi bitti; birleştirme Faz 5 işidir. 02 araştırma atlandı: film kurgu, bilgi iddiası içermiyor.
 
 ## Aşama 01 · Brif
 
@@ -177,11 +177,10 @@ seçmedi (İ-087, İ-088). Bu filmde kliplerin yerleşik sesi, replik aralığı
 
 ### Ses ve müzik brifi
 
-- **Ses:** kliplerin yerleşik sesi kullanılır (efektler, gülüşler, replik). Türkçe replik bozuk çıkarsa
-  ElevenLabs ile seslendirilip kurguda eklenir (S11).
-- **Müzik:** neşeli ukulele, çan (glockenspiel) ve el çırpma; 120–130 BPM, majör. Seslerin altında yaklaşık
-  −18 dB. Hapşırıktan hemen önce müzik bir an durur, "HAPŞU!" ile geri döner. Kaynak açık (S5): kliplere müzik
-  üretilmez, tek parça kurguda eklenir.
+- **Ses:** kliplerin yerleşik sesi kullanılır (efektler, gülüşler). Klip 3'teki replik ElevenLabs ile Uğur'un
+  sesiyle yeniden seslendirildi ve kurguda klibin kendi repliğinin yerine konur (İ-088, İ-089).
+- **Müzik:** yok (İ-090). Brifteki öneri (neşeli ukulele, çan ve el çırpma; 120–130 BPM, majör; seslerin altında
+  yaklaşık −18 dB) kullanılmadı. S5 genel soru olarak açık kalır.
 
 ### Kurgu notu (Faz 5)
 
@@ -245,3 +244,6 @@ mouth or a smile; all expression comes only from the headlight eyes, eyelids and
 Tavan video başına 80 kredi (KR-025); kalan pay 54,5. Uğur'un beyazsız kareleri (3 kredi) karakter kaydına
 harcandı, bu filmin bütçesine yazılmadı. Tek parça 15 sn klip de 15 kredi tutar, ama bir anı düzeltmek için bütün
 klip yeniden üretilir; bu yüzden üç çekim seçildi. Bakiye 654,85 (doğrulandı).
+
+Seslendirmeye ayrıca 278 ElevenLabs kredisi gitti (ayrı hesap, Higgsfield tavanına sayılmaz); ayrıntı
+"Seslendirme" bölümünde. Müzik için harcama yok.
