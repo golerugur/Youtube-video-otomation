@@ -1674,3 +1674,48 @@ iki referans): `seedance_2_0_mini` 5, `minimax_h3_max` 15, `grok_video_v15` 25 k
 (doğrulandı). Yerleşik tarayıcıda on kare ve ses zarfıyla denetlendi: akış tarife uyuyor (yerde tartışma, tabureye
 çıkma, boynuna yapışıp boğuşma). Adam yarı gerçekçi, kadın stilize çizildi. Dosya indirilmedi. Kayıt:
 `referanslar/cuce-bogusma.md`.
+
+## İ-106 · 8 Aralık 2026 · Boğuşma klibine Türkçe seslendirme
+
+Boğuşma klibi raporunun ardından yazıldı. Rapordaki soru: "Klip uygun mu?"
+
+> türkçe seslendirme kullan kadın doğukan bıktım senden desin . doğukan da ben ne yaptım başak desin .  kadın boşanacağım senden desin saldırsın.
+
+Bağlayıcı noktalar
+
+1. Boğuşma klibine Türkçe seslendirme eklenir.
+2. Replikler sırasıyla: kadın "Doğukan, bıktım senden!"; adam (Doğukan) "Ben ne yaptım, Başak?"; kadın
+   "Boşanacağım senden!" der ve saldırır.
+3. Claude'un çıkarımı: adamın adı Doğukan, kadının adı Başak'tır. Replikler ElevenLabs ile seslendirilir (istek
+   onay sayılır, İ-079'daki gibi). Erkek sesi KR-030 gereği kullanıcının ses klonudur ("uğur göler 2"); kadın sesi
+   ElevenLabs kütüphanesinden Türkçeye uygun bir sestir. Klip yeniden üretilmez, Higgsfield kredisi harcanmaz. İlk
+   iki replik yerdeki tartışmaya (0–4 sn), üçüncüsü saldırıdan hemen önceye (5–6,5 sn) yerleşir; klibin kendi
+   mırıltısı kısılır. Klibi ve okumaları bilgisayara indirmek kural 6 gereği ayrıca izne tabidir.
+
+Uygulama notu (İ-106): ElevenLabs akışı `Ymdjdi0pWNw4C9llLSQ0` ("Cüce boğuşma seslendirme") açıldı; `eleven_v4` ile her
+replik için iki okuma üretildi. Kadın sesi kütüphaneden "Sevimino - Best Turkish Female" (Türkçe, duygulu), erkek
+sesi KR-030 gereği "uğur göler 2". Metinler: `[angry] Doğukan, bıktım senden!` (1,92 / 2,00 sn), `[confused] Ben ne
+yaptım, Başak?` (1,84 / 1,92 sn), `[shouting] Boşanacağım senden!` (1,68 / 1,60 sn). Altı okumanın hepsi tamamlandı
+(üretimden sonra denetlendi); yaklaşık 186 ElevenLabs kredisi. Her replikte ilk okuma kullanıldı. Dört dosyanın
+boyutu yalnızca yanıt başlıklarından okunup indirme izni soruldu.
+
+## İ-107 · 8 Aralık 2026 · Boğuşma: indir ve birleştir
+
+Soru formundan gönderildi. Soru: "Seslendirmeyi klişe eklemek için dört dosyayı indirip FFmpeg ile birleştireyim
+mi? Klip: Higgsfield, video/mp4, 3,42 MB. Replikler: ElevenLabs, audio/mpeg; "Doğukan, bıktım senden!" 49 KB, "Ben
+ne yaptım, Başak?" 48 KB, "Boşanacağım senden!" 45 KB. Toplam yaklaşık 3,6 MB. Yer:
+%USERPROFILE%\Videos\video-otomasyon\cuce-bogusma\. Kredi harcanmaz." (Sorudaki "klişe" Claude'un yazım hatasıdır,
+"klibe" olacaktı.)
+
+> Evet, indir ve birleştir (Recommended)
+
+Bağlayıcı noktalar
+
+1. Dört dosya önerilen yere indirilir (kural 6 izni).
+2. Replikler 0,3 sn, 2,3 sn ve 5,4 sn'de klibe eklenir; klibin kendi sesi %20'ye kısılır. FFmpeg ile, kredisiz.
+
+Uygulama notu: dört dosya `%USERPROFILE%\Videos\video-otomasyon\cuce-bogusma\indirilen\` altına indirildi; boyutlar
+sorudakiyle bayt bayt aynı. `kurgu\cuce-bogusma-sesli.mp4` FFmpeg ile yazıldı (görüntü kopyalandı, 496×864, 10,08
+sn; ses AAC 192k, tepe −5,4 dBFS). Yarım saniyelik ses zarfı replikleri doğru yerde gösteriyor: 0–2 sn birinci,
+2,5–4 sn ikinci, 5,5–6,5 sn üçüncü replik; aralarda klibin kısık sesi. Dosya kullanıcıya gönderildi. Kredi
+harcanmadı (Higgsfield).

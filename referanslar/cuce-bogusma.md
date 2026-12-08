@@ -4,8 +4,9 @@
 görünümlü görseli (arkasında sarı, port bagajlı klasik araba) ve İ-101'deki stilize cüce kadın karakteri
 (`referanslar/ziplayan-cuce.md`). Görseller depoya eklenmedi.
 
-**Durum:** K2 verildi (İ-105). Klip üretildi ve denetlendi; kullanıcının görüşü bekleniyor. Dosya Higgsfield
-hesabında, indirilmedi.
+**Durum:** K2 verildi (İ-105). Klip üretildi ve denetlendi. Türkçe seslendirme eklendi (İ-106, İ-107):
+`%USERPROFILE%\Videos\video-otomasyon\cuce-bogusma\kurgu\cuce-bogusma-sesli.mp4`. Kullanıcının görüşü bekleniyor.
+Karakterlerin adları: kadın Başak, adam Doğukan (İ-106).
 
 ## Kararlar
 
@@ -51,3 +52,21 @@ Harcama doğrulandı: bakiye 644,85 → 639,85.
 - Görünüm: kadın stilize, adam yarı gerçekçi çizildi; adamın yüzü referansa benziyor. Kadın bu klipte çocuk gibi
   ufak duruyor (referanstaki iri baş oranları). Görüntü 480p, kullanıcının istediği gibi düşük kalite.
 - Ses: baştan sona konuşma benzeri mırıltı ve efekt (−20…−27 dB), 4 sn civarında kısa düşüş; müzik yok.
+
+## Seslendirme (İ-106, İ-107)
+
+ElevenLabs akışı `Ymdjdi0pWNw4C9llLSQ0`, model `eleven_v4`, replik başına iki okuma; ilk okumalar kullanıldı.
+
+| Sn | Kim | Ses | Metin | Süre |
+|---|---|---|---|---|
+| 0,3 | Başak | "Sevimino - Best Turkish Female" (kütüphane) | `[angry] Doğukan, bıktım senden!` | 1,92 sn |
+| 2,3 | Doğukan | "uğur göler 2" (KR-030) | `[confused] Ben ne yaptım, Başak?` | 1,84 sn |
+| 5,4 | Başak | "Sevimino - Best Turkish Female" | `[shouting] Boşanacağım senden!` | 1,68 sn |
+
+Üçüncü replik kadın tabureye çıktığında başlar, "senden!" boynuna uzandığı ana (6,5 sn) denk gelir. Seslendirme
+yaklaşık 186 ElevenLabs kredisi. Dudak eşlemesi yok: klipteki ağız hareketleri modelin kendi mırıltısına göre.
+
+Kurgu (FFmpeg, kredisiz): dört dosya `indirilen\` altına indirildi (klip 3.417.115, replikler 48.933 / 47.680 /
+45.172 bayt). Görüntü kopyalandı; klibin sesi %20'ye kısıldı, replikler tam düzeyde eklendi, sınırlayıcı 0,95.
+Çıktı `kurgu\cuce-bogusma-sesli.mp4`: 496×864, 10,08 sn, AAC 192k, tepe −5,4 dBFS. Yarım saniyelik ses zarfı
+replikleri doğru aralıklarda gösteriyor.
