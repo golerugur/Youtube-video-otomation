@@ -1508,3 +1508,23 @@ kalite raporu `referanslar/hapsu.md` içine yazıldı. Videoda listedeki yazıla
 ses kaba kurguyla aynı, müzik ve bitiş kartı yok. Kalite rubriği sözsüz 15 sn filme uyarlanarak puanlandı: 9
 ölçütte 73/90, 100 üzerinden 81, sınırda geçti. Düzeltme önerileri: ses yüksekliği (−18,9 LUFS → −14),
 çözünürlük (1080×1920), yapay zekâ etiketi notu. Düzeltme ve K3 soruldu. Kredi harcanmadı.
+
+## İ-097 · 8 Aralık 2026 · Düzeltmeler
+
+"Ses ve çözünürlüğü FFmpeg ile düzelteyim mi?" sorusunun altındaki yanıt düğmesinden gönderildi.
+
+> Evet, düzelt
+
+Bağlayıcı noktalar
+
+1. Kalite kontrolün önerdiği düzeltmeler yapılır: ses yüksekliği −14 LUFS'a (tepe −1 dBTP), çözünürlük
+   1080×1920'ye çekilir; FFmpeg ile, kredisiz.
+2. Claude'un çıkarımı: kullanıcının dışa aktardığı `hapsu-final.mp4` değiştirilmez; düzeltilmiş dosya ayrı adla
+   kaydedilir. Üçüncü öneri (yapay zekâ etiketi notu) bir kayıt düzeltmesidir ve aynı turda yayın notuna yazılır;
+   İlayda'nın onayı kullanıcıya sorulacak bir bilgi olarak kalır. Ardından yeniden puanlanır ve K3 sorulur.
+
+Uygulama notu: `kurgu\hapsu-final-1080.mp4` FFmpeg ile yazıldı (1080×1920 lanczos, 30 kare/sn, H.264 High CRF 17;
+`loudnorm` iki geçiş, doğrusal kazanç tepeyi aşacağı için dinamik kip). Bağımsız ölçüm: −14,0 LUFS, tepe −0,9
+dBFS; ses biçimi korunmuş (ortalama +5,0 dB). `hapsu-final.mp4` değiştirilmedi. Yapay zekâ etiketi notu brifteki
+yayın notuna yazıldı; İlayda'nın onayı yayından önce sorulacak. Yeniden puan 88/100, geçti. K3 soruldu. Kredi
+harcanmadı.

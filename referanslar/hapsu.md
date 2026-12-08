@@ -13,7 +13,8 @@ Geçerli karar İ-088: klipte "çok yaşa vosvos" denen yerde, klibin kendi repl
 sayfada; kullanıcı 2. okumayı seçti (İ-089). Videonun tamamında erkek sesi kullanıcının sesidir (İ-084, KR-030).
 Film müziksiz kalır (İ-090). Faz 5: dört dosya indirildi ve kaba kurgu FFmpeg ile kuruldu (İ-093, KR-033;
 "Kaba kurgu" bölümü) ve onaylandı (İ-094). Rötuş listesi onaylandı (İ-095). Kullanıcı CapCut'tan yazısız dışa aktardı
-(`kurgu\hapsu-final.mp4`, İ-096); kalite kontrolde 81/100, sınırda geçti; üç düzeltme önerildi. K3 bekliyor. 02 araştırma atlandı: film kurgu, bilgi iddiası içermiyor.
+(`kurgu\hapsu-final.mp4`, İ-096); kalite kontrolde 81/100, sınırda geçti. Düzeltmeler yapıldı (İ-097): `kurgu\hapsu-final-1080.mp4`,
+1080×1920, −14 LUFS; yeniden puan 88/100. K3 bekliyor. 02 araştırma atlandı: film kurgu, bilgi iddiası içermiyor.
 
 ## Aşama 01 · Brif
 
@@ -25,7 +26,10 @@ Film müziksiz kalır (İ-090). Faz 5: dört dosya indirildi ve kaba kurgu FFmpe
 - **Karakterler:** Uğur ve İlayda aynı yaşta iki yetişkin (İ-075); Vosvos onların arabası.
 - **Ton:** neşeli, yumuşak, güvenli. Tehlike, korku ve alay yok; kimse incinmez, köpük oyunun parçasıdır.
 - **Dil:** Türkçe. Tek replik çocukların bildiği bir kalıptır, dili bilmeyen izleyici de şakayı anlar.
-- **Yayın notu (Faz 6):** yayında "çocuklara yönelik" işareti seçilir; karar K3'te verilir.
+- **Yayın notu (Faz 6):** yayında "çocuklara yönelik" işareti seçilir; karar K3'te verilir. Açıklamada ve
+  platformun yapay zekâ etiketinde "yapay zekâ ile üretildi" belirtilir (İ-097). Karakterler gerçek kişilere
+  dayanır: Uğur kullanıcının kendisidir; İlayda gerçek bir kişiye dayanıyorsa yayından önce onayı kayda geçer
+  (kullanıcıya sorulacak).
 
 ## Aşama 03 · Senaryo
 
@@ -316,6 +320,33 @@ değil.
 | tümü | Ses yüksekliği −18,9 LUFS | Sınırlayıcıyla −14 LUFS'a, tepe −1 dBTP'ye çek (FFmpeg `loudnorm`, kredisiz) | 06 Kurgu |
 | tümü | Çözünürlük 720×1280 | 1080×1920'ye büyüterek dışa aktar (ayrıntı eklemez, platformlar 1080p'ye daha yüksek bit hızı verir) | 07 Son rötuş |
 | kayıt | Yapay zekâ etiketi notu yok | Yayın notuna "yapay zekâ ile üretildi" etiketini ekle; İlayda gerçek bir kişiyse yayından önce onayını kayda geç | Faz 6 öncesi kayıt |
+
+### Düzeltilmiş sürüm ve yeniden puanlama (İ-097)
+
+Kullanıcının dışa aktardığı `hapsu-final.mp4` değiştirilmedi; düzeltilmiş dosya ayrı kaydedildi.
+
+- **Dosya:** `kurgu\hapsu-final-1080.mp4`, 15.549.244 bayt (15,5 MB), 15,32 sn; 1080×1920 (lanczos büyütme,
+  piksel oranı 1:1), 30 kare/sn, H.264 High CRF 17; AAC LC 48 kHz stereo 192 kb/sn.
+- **Ses:** FFmpeg `loudnorm` iki geçiş, hedef −14 LUFS, tepe −1 dBTP, LRA 11. Doğrusal kazanç tepeyi aşacağı için
+  dinamik kipe geçti. Bağımsız ölçüm (`ebur128`): −14,0 LUFS, tepe −0,9 dBFS. Zarf karşılaştırması: biçim aynı,
+  düzey ortalama +5,0 dB (ilk ~1,8 sn'de +7 dB).
+- **Görüntü:** 12,0 sn karesi yakından görüldü; büyütmede bozulma yok. Siyah kare yok.
+- **Etiket:** yapay zekâ etiketi notu brifteki yayın notuna yazıldı.
+
+| No | Ölçüt | Puan | Değişiklik |
+|---|---|---|---|
+| 1 | Çözünürlük ve biçim | 10 | 1080×1920, 30 kare/sn, H.264 (6 → 10) |
+| 2 | Süre | 10 | Değişmedi |
+| 3 | Ses seviyesi | 9 | −14,0 LUFS, replik net, kırpma yok; tepe −0,9 dBFS, hedefin 0,1 dB üstünde (8 → 9) |
+| 4 | Kanca | 8 | Değişmedi |
+| 5 | Tempo | 7 | Değişmedi |
+| 6 | Bilgi doğruluğu | 10 | Değişmedi |
+| 7 | Özgünlük | 9 | Değişmedi |
+| 8 | Altyazı doğruluğu | uygulanamaz | Değişmedi |
+| 9 | Görsel tutarlılık | 8 | Değişmedi |
+| 10 | Etiket ve lisans kayıtları | 8 | Yapay zekâ etiketi notu yazıldı; gerçek plaka ve gerçek kişilere dayanan karakterler kalıyor, İlayda'nın onayı kayıtlı değil (7 → 8) |
+
+**Toplam:** 9 ölçütte 79 / 90; 100 üzerinden 88. **Geçti.** K3'e sunulan dosya `kurgu\hapsu-final-1080.mp4`.
 
 ## Bütçe
 
