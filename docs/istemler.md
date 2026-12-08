@@ -1398,3 +1398,21 @@ Bağlayıcı noktalar
 1. Hapşu!'ya müzik eklenmez; kliplerin yerleşik sesi ve yeni replik yeterlidir.
 2. Claude'un çıkarımı: karar bu filme özgüdür; S5 (Suno planı ve bağlayıcısı) genel soru olarak açık kalır.
    Hapşu!'nun Faz 4 işi bununla tamamlanır; birleştirme Faz 5'tedir ve Faz 4 kapanış onayını bekler.
+
+## İ-091 · 8 Aralık 2026 · Faz 4 kapanış raporu
+
+"Faz 4 kapanış raporunu hazırlayayım mı?" sorusunun altındaki yanıt düğmesinden gönderildi.
+
+> Evet, raporu hazırla
+
+Bağlayıcı noktalar
+
+1. Faz 4 (üretim hattı) için kapanış raporu hazırlanır.
+2. Claude'un çıkarımı: rapor kapsamı, teslimatı ve çıkış koşulunu plan sayfasındaki Faz 4 tanımıyla karşılaştırır,
+   tahmin ile gerçek harcamayı (maliyet raporu) ve sapmaları içerir. Rapor Faz 4'ü kapatmaz; kapanış ve Faz 5'e
+   geçiş kullanıcının onayını bekler (kural 8).
+
+Uygulama notu: rapor `docs/faz-4-kapanis.md` olarak yazıldı. Bakiyeler aynı turda yeniden doğrulandı (Higgsfield
+654,85; ElevenLabs kullanımı 879 / 131.000). Çıkış koşulu Hapşu! ile karşılandı; teslimatta iki sapma (n8n akışları
+yok, varlıklar Drive'da değil). Faz 4 harcaması 53 Higgsfield (24,5'i kullanılmıyor) ve 278 ElevenLabs kredisi.
+Kapanış onayı soruldu.
