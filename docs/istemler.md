@@ -1009,3 +1009,41 @@ Bağlayıcı noktalar
 1. Kullanıcı karakter karesini verilen tarifle Gemini uygulamasında (Nano Banana) kendisi üretecek; kredi harcanmaz.
 2. Claude'un çıkarımı: beğenilen kare gönderilince Higgsfield'a yüklenip karakter olarak kaydedilmesi önerilir;
    o zamana kadar bu karakter için üretim yapılmaz.
+
+## İ-069 · 8 Aralık 2026 · "Uğur Animasyon" karakteri
+
+İki görselle birlikte gönderildi. Birincisi karakter sayfasıdır: beyaz fonda önden, üç çeyrek, yandan ve arkadan
+boydan görünüş. İkincisi önden boydan, el sallayan poz. Görseller depoya eklenmedi.
+
+> bunları uğur animasyon ismiyle karakter olarak kaydet
+
+Bağlayıcı noktalar
+
+1. İki görsel, kullanıcının animasyon karakteri olarak kaydedilir.
+2. Karakterin adı "Uğur Animasyon"dur.
+3. Claude'un çıkarımı: görseller İ-068'de söylendiği gibi Gemini'de üretilmiştir. Kaydetme isteği görünüm onayı
+   sayılır; İ-066'da onaylanmayan yedi Higgsfield karesi karakterin kaynağı değildir. Görseller Higgsfield'a
+   yüklenir (ücretsiz) ve Vosvos gibi karakter elementi olarak kaydedilir; kredi harcanmaz.
+
+Uygulama notu: iki görsel Higgsfield'a yüklendi (medya `21b6ebd0-0e22-417a-95ef-020c4193cc95` karakter sayfası 1344×756,
+`844be041-1dc4-4adc-a13e-558edcc30aa8` el sallama 864×1152) ve "Uğur Animasyon" adıyla karakter elementi olarak
+kaydedildi (kimlik `2f9319af-f4de-4b40-bb0a-39a94c55ed30`, çağrı adını Higgsfield `char_u-ur-animasyon` olarak türetti).
+Kredi harcanmadı; bakiye 683,35. Kayıt: `referanslar/kullanici-karakteri.md`.
+
+## İ-070 · 8 Aralık 2026 · "İlayda Animasyon" karakteri
+
+İ-069 işlenirken, tur ortasında iki görselle birlikte gönderildi. Birincisi karakter sayfasıdır: beyaz fonda önden,
+iki yandan ve arkadan boydan görünüş. İkincisi önden boydan, el sallayan poz. Görseller depoya eklenmedi.
+
+> bunları da ilayda animasyon ismiyle karakter olarak kaydet
+
+Bağlayıcı noktalar
+
+1. İki görsel ayrı bir animasyon karakteri olarak kaydedilir.
+2. Karakterin adı "İlayda Animasyon"dur.
+3. Claude'un çıkarımı: İ-069 ile aynı yol izlenir. Görseller Higgsfield'a yüklenir (ücretsiz) ve karakter
+   elementi olarak kaydedilir; kredi harcanmaz.
+
+Uygulama notu: bu iki görsel tur ortasında geldiği için oturumun görsel klasörüne kaydedilmedi; dosya baytlarına
+erişilemediğinden Higgsfield'a yüklenemedi. Kullanıcıdan görselleri yeni bir ileti olarak yeniden göndermesi istendi.
+Kredi harcanmadı.
