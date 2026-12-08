@@ -1585,3 +1585,51 @@ platform başına beş etiket, kapak, yapay zekâ etiketi, çocuklara yönelik a
 Yayın saati verisi olmadığı için önerilmedi. Kapak videonun 11,3 saniyesinden FFmpeg ile alındı:
 `%USERPROFILE%\Videos\video-otomasyon\hapsu\yayin\kapak.jpg` ve "HAPŞU!" yazılı `kapak-yazili.jpg` (1080×1920).
 Kredi harcanmadı.
+
+## İ-101 · 8 Aralık 2026 · Zıplayan cüce, 10 saniye
+
+Yayın paketi raporunun ardından iki görselle birlikte gönderildi. Birincisi stilize 3B bir karakterdir: topuz
+saçlı, krem-altın ortaçağ elbiseli, kahverengi kemerli ve çizmeli, elinde kadeh tutan iri başlı, kısa boylu bir
+kadın; bir handa tahta taburenin üstünde duruyor. İkincisi aynı kadının beyaz elbiseli, gerçekçi portresidir.
+Görseller depoya eklenmedi.
+
+> hareket eden olduğu yerde zıplayan cüce şeklinde 10 saniyelik animasyon yap.
+
+Bağlayıcı noktalar
+
+1. 10 saniyelik bir animasyon üretilir.
+2. Karakter cüce biçimindedir, hareket eder ve olduğu yerde zıplar.
+3. Claude'un çıkarımı: birinci görsel (stilize karakter) başlangıç karesi olarak kullanılır. Gerçekçi portre
+   yüklenmez, çünkü karakterin yüzü zaten birinci görselde var. Klip onaylı video modeliyle üretilir
+   (`seedance_2_0_mini` 720p, KR-024) ve video başına 80 kredi tavanına tabidir (KR-025). Kredi harcayan
+   çağrıdan önce maliyet onaya sunulur (kural 3, K2). Karakter gerçek bir kişiye dayanıyorsa yayından önce
+   onayı sorulur.
+
+## İ-102 · 8 Aralık 2026 · K2: zıplayan cüce klibi, 3:4
+
+Soru formundan gönderildi. Soru: "Zıplayan cüce klibini üreteyim mi? seedance_2_0_mini 720p, 10 sn, sesli; başlangıç
+karesi gönderdiğiniz stilize görsel. Maliyet 10 kredi (bakiye 654,85). Karakter taburenin üstünde, olduğu yerde
+ritimle zıplar, gülümser, kadehi kaldırır; yüzü ve kıyafeti değişmez."
+
+> Evet, 3:4 üret (Recommended)
+
+Bağlayıcı noktalar
+
+1. Klip `seedance_2_0_mini` 720p, 10 sn, sesli, 3:4 oranında üretilir (10 kredi).
+2. Başlangıç karesi kullanıcının gönderdiği stilize görseldir; oran görselinkiyle aynı kalır.
+
+## İ-103 · 8 Aralık 2026 · "yeterli"
+
+Zıplayan cüce klibi gösterilip kayıtlar yazılırken, tur ortasında gönderildi.
+
+> yeterli
+
+Bağlayıcı noktalar
+
+1. Claude'un çıkarımı: klip olduğu gibi yeterlidir; yeniden üretim ya da ek iş yapılmaz, kayıtlar kapatılır.
+
+Uygulama notu (İ-101…İ-103): yalnızca stilize görsel Higgsfield'a yüklendi (medya
+`97b1af45-86c2-4634-bdbe-a5c78a500609`); gerçekçi portre hiçbir servise yüklenmedi. Klip `seedance_2_0_mini` 720p,
+3:4, 10 sn, sesli olarak üretildi (iş `8d37a42a-5ef6-440b-901c-4b92279d1d89`); 10 kredi, bakiye 654,85 → 644,85
+(doğrulandı). Yerleşik tarayıcıda on kare ve ses zarfıyla denetlendi: karakter taburede olduğu yerde zıplıyor, yüz
+ve kıyafet tutarlı, iniş tıkırtıları var, konuşma ve müzik yok. Dosya indirilmedi. Kayıt: `referanslar/ziplayan-cuce.md`.
