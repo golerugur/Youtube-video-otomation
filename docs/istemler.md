@@ -1316,3 +1316,22 @@ ses ayırıcı, konuşmacı ayrımlı konuşmadan metne, ses efekti, ffmpeg'li �
 `voice_change` var ama videodaki bütün konuşmayı çevirir, İlayda'nın sesi de değişir; `separate_stems` için ücretsiz
 fiyat tahmini yok. İki yol `referanslar/hapsu.md` içine yazıldı ("Yalnızca Uğur'u çevir", "Sesi baştan kur") ve
 kullanıcıya soruldu. Kredi harcanmadı.
+
+## İ-086 · 8 Aralık 2026 · Önce neşeli replik, sonra gülüşmeler
+
+Uğur'un gülüşleri için yol sorusu hazırlanırken, tur ortasında gönderildi.
+
+> 'çok yaşa oynak' kısmını neşeli söyle . sonra gülüşmeler ekle
+
+Bağlayıcı noktalar
+
+1. "Çok yaşa, Oynak!" bütünüyle neşeli söylenir (arada gülüş yok).
+2. Repliğin ardından gülüşmeler eklenir.
+3. Claude'un çıkarımı: okuma "uğur göler 2" sesiyle, `eleven_v4` ile yeniden üretilir; gülüşmeler aynı okumanın
+   sonuna Uğur'un sesiyle eklenir. İlayda'nın gülüşü için ses seçilmediğinden bu okumada yalnızca Uğur güler.
+
+Uygulama notu: `[cheerfully] Çok yaşa, Oynak! [laughs] [laughs harder]` metniyle "uğur göler 2" sesinden iki okuma
+üretildi (`eleven_v4`; 5,52 ve 5,76 sn; replik ilk ~1,5–1,8 sn, ardından gülüşmeler). 108 ElevenLabs kredisi;
+kullanım 771 → 879, seslendirmede toplam 278. Sonuç bu kez üretimden sonra denetlendi: iki okuma da tamamlandı.
+Önizleme sayfasına eklendi ve varsayılan yapıldı; tarayıcıda beş seçeneğin hepsi yükleniyor. Okumalar klipten uzun
+olduğu için gülüşmelerin sonu klip bitince kesiliyor.

@@ -119,23 +119,28 @@ image 1 is the established scene" cümlesiyle K-1 mekân referansı olarak tanı
 | 2 | K-2 / K-3 | The big bubble drifts down onto the car's nose between its headlight eyes and pops. The car's eyes flutter, it leans back on its rear wheels, then a huge cartoon sneeze: the whole car jolts forward and bounces, the foam on its hood blasts up in a big white puff and lands on the man's and the woman's heads like fluffy hats, with flecks on their shoulders, and dozens of soap bubbles fly into the air. Static camera, small shake on the sneeze. Sound: bubble pop, "ah… ah…" build-up, big funny sneeze, foam whoosh. No background music. |
 | 3 | K-3 / — | The man and the woman, with fluffy foam hats on their heads, look at each other, burst out laughing and say together in Turkish: "Çok yaşa Vosvos!" The car blinks happily, bounces twice on its suspension and honks two short cheerful beeps. Bubbles drift upward. Gentle pull-back. Sound: laughter, the Turkish line, two cute horn beeps. No background music. |
 
-### Seslendirme (İ-079…İ-083)
+### Seslendirme (İ-079…İ-086)
 
 Klip 3'ün yerleşik sesinde replik duyuluyor, ama kullanıcıya göre "Vosvos" tonlaması yanlış (İ-079). Replik
-ElevenLabs'te yeniden seslendirildi ve kullanıcının isteğiyle "Çok yaşa, Oynak!" oldu (İ-082).
+ElevenLabs'te yeniden seslendirildi ve kullanıcının isteğiyle "Çok yaşa, Oynak!" oldu (İ-082); sonra bütünüyle
+neşeli söylenip ardına gülüşmeler eklendi (İ-086).
 
-- **Geçerli metin:** `[happy] Çok yaşa, [laughs] [cheerfully] Oynak!` ("Oynak" neşeyle, gülerek). Model `eleven_v4`.
+- **Geçerli metin (İ-086):** `[cheerfully] Çok yaşa, Oynak! [laughs] [laughs harder]`. Model `eleven_v4`.
 - **Ses:** "uğur göler 2" (kullanıcının anlık ses klonu, `THPcPX0G9Z5P8JH59qDL`). Profesyonel klon "uğur göler"
   (`0W8jK0KRsSzIp9qlFx4t`) eğitimi tamamlanmadığı için kullanılamıyor (ElevenLabs: "not fine-tuned").
-- **Geçerli okumalar:** ElevenLabs akışı `NljuBIVWYBOml4ACxmRo`. 1. okuma `tviJxRazPveZyENLPUSX`, 2,96 sn ("Çok
-  yaşa" 0,08–0,96, gülüş 1,04–1,88, "Oynak" 2,00–2,96). 2. okuma `cgaeeBCSqvLo5ldF2nWr`, 2,88 sn (gülüş
-  1,04–1,72, "Oynak" 2,00–2,88). İkisi 92 ElevenLabs kredisi.
+- **Geçerli okumalar:** ElevenLabs akışı `NljuBIVWYBOml4ACxmRo`. 1. okuma `Jgo1MVS0drqd09OryhQe`, 5,52 sn (replik
+  0,16–1,52, gülüşmeler 1,76–5,6). 2. okuma `5a3S7WltqgvJggaa80Cz`, 5,76 sn (replik 0,15–1,76, gülüşmeler
+  1,8–5,84). İkisi 108 ElevenLabs kredisi. Okuma 1,9 sn'de başlarsa replik klipte ~3,5 sn'de biter; gülüşmeler
+  klibin sonuna (5,09 sn) kadar sürer, fazlası kurguda yumuşakça kısılır.
+- **Önceki okumalar (İ-082, arada gülüşlü):** `[happy] Çok yaşa, [laughs] [cheerfully] Oynak!`; 1. okuma
+  `tviJxRazPveZyENLPUSX`, 2,96 sn; 2. okuma `cgaeeBCSqvLo5ldF2nWr`, 2,88 sn; 92 ElevenLabs kredisi. Önizlemede
+  karşılaştırma için duruyor.
 - **Kullanılmayanlar:** "uğur göler" ile istenen dört okuma (İ-079, İ-080: `MyJa7aZHUzNhx5JAJWeB`,
   `tw9tHniMPOfptc8d8k1y`, `pnp5fDGjH9klaRpDj2fh`, `TQHmZ6qzcc9OG9YjIMxj`) başarısız oldu, kredi düşmedi; Claude
   bunları denetlemeden hazır sanıp kullanıcıya yanlış bildirdi. "uğur göler 2" ile `[playfully] Çok yaşa,
   [excited] Vosvos!` iki okuma (`wl55HJpkKWfAwHe4LZq1`, `4JFcCiE05NQ9wDWlc56w`; 78 kredi) İ-080'in yanlış
   yorumundan çıktı, kullanılmıyor.
-- **Toplam:** 170 ElevenLabs kredisi (hesap kullanımı 601 → 771); Higgsfield kredisi harcanmadı.
+- **Toplam:** 278 ElevenLabs kredisi (hesap kullanımı 601 → 879); Higgsfield kredisi harcanmadı.
 - **Önizleme:** `web/yerel/hapsu-replik-onizleme.html`, yerel önizleme sunucusunda (`onizleme`, port 4173).
   Hesap kimliği ve imzalı adresler içerdiği için git dışındadır (`.gitignore`: `web/yerel/`); ElevenLabs
   adresleri birkaç saat geçerlidir. Okuma klipte 1,9 sn'de başlar; 1,8 sn'den okumanın sonuna kadar klibin sesi
