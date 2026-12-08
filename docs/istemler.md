@@ -1719,3 +1719,14 @@ sorudakiyle bayt bayt aynı. `kurgu\cuce-bogusma-sesli.mp4` FFmpeg ile yazıldı
 sn; ses AAC 192k, tepe −5,4 dBFS). Yarım saniyelik ses zarfı replikleri doğru yerde gösteriyor: 0–2 sn birinci,
 2,5–4 sn ikinci, 5,5–6,5 sn üçüncü replik; aralarda klibin kısık sesi. Dosya kullanıcıya gönderildi. Kredi
 harcanmadı (Higgsfield).
+
+## İ-108 · 8 Aralık 2026 · Seslendirmeli boğuşma klibi uygun
+
+"Seslendirmeli klip uygun mu?" sorusunun altındaki yanıt düğmesinden gönderildi.
+
+> Uygun
+
+Bağlayıcı noktalar
+
+1. Cüce boğuşma klibinin seslendirmeli sürümü (`kurgu\cuce-bogusma-sesli.mp4`) kabul edilmiştir; ek iş yapılmaz.
+2. Claude'un çıkarımı: yayın istenmedi. Paylaşılacaksa önce Başak ve Doğukan'ın onayı alınır.
