@@ -1793,3 +1793,19 @@ Bağlayıcı noktalar
    maliyeti onaya sunulur (kural 3); onaysız üretim yapılmaz. `negative_prompt`, `guidance_scale` ve `steps`
    Higgsfield'ın kare modellerinde ayrı alan değildir; olumsuz maddeler tarifin içine yazılır. Yüz gerçek bir
    kişiye aitse o kişinin onayı sorulur. Bu iş video hattının (Faz 6) parçası değildir, ek iştir.
+
+Uygulama notu: üretim yapılmadı. Ücretsiz tahmin (9:16, tek kare, referanssız): `nano_banana_2_1` 1,5 kredi,
+`nano_banana_pro` 2 kredi; bakiye 639,85. Görseller, model onayı ve kişinin onayı kullanıcıya soruldu.
+
+## İ-112 · 9 Aralık 2026 · Moda fotoğrafı: model onayı
+
+İ-111 raporunun altındaki yanıt düğmesinden gönderildi. Soru: "Görselleri yükleyince nano_banana_2_1 ile tek kare
+üreteyim mi? (1,5 kredi)"
+
+> Evet, 1,5 krediyle
+
+Bağlayıcı noktalar
+
+1. Moda fotoğrafı `nano_banana_2_1` ile tek kare olarak üretilir (1,5 kredi).
+2. Claude'un çıkarımı: onay tek kareyi kapsar. İki referans görsel henüz gelmedi; Higgsfield yükleme
+   penceresinden alınır. Yüzün gerçek bir kişiye ait olup olmadığı sorusu yanıtlanmadı, açık kalır.
