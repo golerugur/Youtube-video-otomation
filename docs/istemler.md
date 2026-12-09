@@ -1767,3 +1767,29 @@ Bağlayıcı noktalar
 
 1. Zıplayan cüce klibi bilgisayara indirilmez; önizlemede Higgsfield'dan akışla oynamaya devam eder.
 2. Claude'un çıkarımı: önizleme işi (İ-109) bu hâliyle tamamdır; ek iş yapılmaz, kredi harcanmaz.
+
+## İ-111 · 9 Aralık 2026 · Moda fotoğrafı tarifi (yüz ve kıyafet referanslı)
+
+Yeni oturumun ilk iletisi olarak, başka bir yerden yapıştırılmış metin hâlinde gönderildi; kullanıcının kendi
+cümlesi ve görsel eki yoktu. Metin, yapıştırmadan kalan `\` ve `&#x20;` işaretleriyle birlikte olduğu gibi aşağıdadır.
+
+```text
+{\
+&#x20; "prompt": "Create an ultra-realistic, high-end full-body fashion photograph using the FIRST reference image exclusively for facial identity and the SECOND reference image exclusively for the outfit. SUBJECT / FACE: Preserve the exact facial identity of the woman in the first reference. Young adult woman with light-to-medium warm skin tone, naturally defined oval face, soft facial contours, naturally full lips, straight delicate nose, expressive almond-shaped brown eyes, natural eyebrows, and subtle realistic skin texture. Preserve her original facial proportions, eye shape, nose, lips, and distinctive features without beautification or identity alteration. HAIR: Long, naturally thick, dark chestnut-brown hair, center-parted, with subtle natural waves and loose strands framing the face. Maintain the original hair color and hairstyle from the first reference. OUTFIT: Reproduce the complete clothing ensemble from the second reference: an elegant oversized ivory-cream long wool coat with wide lapels, relaxed shoulders, and a sophisticated ankle-length silhouette; a fitted ivory ribbed knit turtleneck sweater with a high neckline; high-waisted, wide-leg tailored dark chocolate-brown trousers with elegant pleats; a slim dark-brown leather belt with a rectangular gold buckle; and a long dark chocolate-brown scarf with delicate fringed ends draped naturally down the front. Preserve the exact color palette, luxurious fabric textures, garment proportions, and sophisticated minimalist styling. IMPORTANT: The face and hair must remain consistent with the first reference, while all clothing must match the second reference. Do not copy the second reference model's facial features or hairstyle. Create a sophisticated luxury fashion editorial aesthetic, realistic body proportions, natural fabric movement, exquisite textile detail, professional fashion photography, cinematic natural lighting, sharp facial focus, photorealistic skin, 8K resolution, shot on a 35mm lens, high fidelity.",\
+&#x20; "negative_prompt": "different face, altered identity, face swap artifacts, copied face from outfit reference, blonde hair, changed hair color, short hair, incorrect facial proportions, artificial beauty filter, plastic skin, incorrect outfit, black sweatshirt, wrong coat color, wrong trouser color, missing scarf, incorrect sweater neckline, tight trousers, distorted clothing, extra limbs, bad anatomy, deformed hands, blurry face, low resolution, CGI, cartoon, illustration, text, watermark",\
+&#x20; "config": {\
+&#x20;   "aspect_ratio": "9:16",\
+&#x20;   "guidance_scale": 7.5,\
+&#x20;   "steps": 30\
+&#x20; }\
+}
+```
+
+Bağlayıcı noktalar
+
+1. Claude'un çıkarımı: istenen, bu tarifle tek bir gerçekçi, boydan moda fotoğrafıdır (9:16). Yüz ve saç birinci
+   referans görselden, kıyafetin tamamı ikinci referans görselden alınır.
+2. Claude'un çıkarımı: iki referans görsel iletiyle gelmedi; onlar olmadan üretim yapılamaz. Model ve kredi
+   maliyeti onaya sunulur (kural 3); onaysız üretim yapılmaz. `negative_prompt`, `guidance_scale` ve `steps`
+   Higgsfield'ın kare modellerinde ayrı alan değildir; olumsuz maddeler tarifin içine yazılır. Yüz gerçek bir
+   kişiye aitse o kişinin onayı sorulur. Bu iş video hattının (Faz 6) parçası değildir, ek iştir.
