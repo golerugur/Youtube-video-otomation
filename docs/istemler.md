@@ -1921,3 +1921,25 @@ Bağlayıcı noktalar
 1. İkinci kare bu hâliyle onaylanmadı; düzeltme istenir.
 2. Claude'un çıkarımı: düzeltmenin ne olduğu söylenmedi. Tahminle yeniden üretmek kredi harcar; önce neyin
    değişeceği sorulur, üretim yapılmaz.
+
+## İ-116 · 9 Aralık 2026 · Yüz daha çok benzesin
+
+"İkinci karede neyi düzelteyim?" sorusunun altındaki yanıt düğmesinden gönderildi.
+
+> Yüz daha çok benzesin
+
+Bağlayıcı noktalar
+
+1. İkinci karede yüz, referanstaki kişiye daha çok benzetilir.
+2. Claude'un çıkarımı: kare `nano_banana_2_1` ile yeniden üretilir (1,5 kredi; fiyat soruda söylenmişti). Kıyafet,
+   poz, aksesuar ve arka plan korunur. Yüz için iki yüz fotoğrafı da (İ-113 ve İ-114) referans verilir, yüz
+   özellikleri tarifte madde madde kilitlenir, yüz kadrajda daha büyük tutulur.
+
+Uygulama notu: kare yeniden üretildi (`nano_banana_2_1`, 9:16, 768×1376; iş `d13a1ee7-61db-408e-b3aa-f3490b7778ed`;
+üç referans: iki yüz fotoğrafı ve kıyafet/poz görseli). Ücretsiz tahmin üç referansla da 1,5 kredi; harcanan 1,5
+kredi, bakiye 636,85 → 635,35 (doğrulandı). Tarifte yüz madde madde kilitlendi (dolgun yuvarlak yüz, yumuşak
+çene, kalın düz kaşlar, hafif düşük kapaklı koyu kahve gözler, yuvarlak uçlu düz burun, dolgun dudak, hafif
+çiller, makyajsız, gülümsemesiz) ve "inceltme, güzelleştirme yok" yazıldı; kadraj uyluk ortasından yukarı
+çekildi. Yerleşik tarayıcıda küçük önizlemeyle denetlendi: yüz kadrajda daha büyük, daha dolgun ve ciddi ifadeli;
+saç uzun ve omzun önünde; kıyafet, çanta, buket, poz ve yaya geçidi korunmuş. Kadraj değiştiği için pantolonun
+alt kısmı görünmüyor. Dosya indirilmedi.
