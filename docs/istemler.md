@@ -1833,3 +1833,79 @@ Uygulama notu (İ-111…İ-113): iki görsel Higgsfield'a referans olarak yükle
 boğazlı kazak, pantolon, kemer ve atkı ikinci görseldeki gibi; yazı ve filigran yok. Sapma: tarifte geçmeyen
 kahve bardağı, eldiven, çanta ve kafe önü mekânı kıyafet görselinden kareye taşındı. Dosya indirilmedi;
 Higgsfield hesabında duruyor.
+
+## İ-114 · 9 Aralık 2026 · Tüm referanslarla ikinci kare
+
+İlk kare raporunun ardından, iki görsel ve yapıştırılmış metinle gönderildi; kullanıcının kendi cümlesi yoktu.
+Birinci görsel aynı kadının balkonda çekilmiş, belden yukarı önden fotoğrafıdır (siyah tişört, altın halka küpe).
+İkincisi yüzü görünmeyen bir kıyafet fotoğrafıdır: yaya geçidinde yürüyen biri, bordo saç örgülü boğazlı kazak,
+beyaz bol paça pantolon, krem omuz çantası, kraft kâğıda sarılı beyaz zambak buketi. Görseller depoya eklenmedi.
+"Kare uygun mu?" sorusu ve kişinin onayı sorusu yanıtlanmadı.
+
+```text
+{
+"button_name": "Tüm Referanslarla Oluştur",
+"button_type": "advanced_generation",
+"description": "Yüz, kıyafet, poz ve arka plan referanslarını birlikte analiz ederek tek ve tutarlı bir görsel oluştur.",
+"workflow": {
+"face_reference": {
+"enabled": true,
+"priority": "highest",
+"instruction": "Preserve facial identity, ethnicity, age, skin tone, facial structure, eyes, nose, lips, and hairstyle with maximum accuracy."
+},
+"outfit_reference": {
+"enabled": true,
+"instruction": "Reproduce the exact outfit, garment design, fabric, colors, fit, textures, and visible details."
+},
+"pose_reference": {
+"enabled": true,
+"instruction": "Match the reference body posture, hand positioning, body orientation, and gaze direction."
+},
+"background_reference": {
+"enabled": true,
+"instruction": "Recreate the reference environment, composition, lighting, atmosphere, and background details."
+},
+"accessory_reference": {
+"enabled": true,
+"optional": true,
+"instruction": "Preserve visible jewelry, watches, handbags, and other accessories accurately."
+}
+},
+"synthesis": {
+"instruction": "Combine all uploaded references into one photorealistic, cohesive image. Maintain facial identity while accurately reproducing clothing, pose, and background. Ensure natural proportions, realistic textures, consistent lighting, and professional editorial photography quality.",
+"quality": "8K resolution, ultra photorealistic, high fidelity, cinematic lighting, professional fashion photography, 35mm lens."
+},
+"negative_prompt": "identity change, different face, inaccurate facial features, wrong outfit, incorrect colors, altered clothing design, wrong pose, incorrect background, inconsistent lighting, low quality, blurry, distorted face, extra limbs, extra fingers, bad anatomy, unrealistic skin, artificial texture, CGI, cartoon, text, watermark",
+"config": {
+"aspect_ratio": "9:16",
+"guidance_scale": 7.5,
+"steps": 30,
+"reference_priority": [
+"face",
+"outfit",
+"pose",
+"background",
+"accessories"
+],
+"mode": "all_references_combined"
+}
+}
+```
+
+Bağlayıcı noktalar
+
+1. Yüklenen referanslar tek, tutarlı, gerçekçi bir karede birleştirilir (9:16). Öncelik sırası: yüz, kıyafet, poz,
+   arka plan, aksesuar.
+2. Claude'un çıkarımı: birinci görsel yüz ve saç referansıdır; ikinci görsel kıyafet, poz, arka plan ve aksesuar
+   referansıdır. İstek yeni bir karedir; onaylı kare modeliyle (`nano_banana_2_1`, KR-028; İ-112'deki fiyat, 1,5
+   kredi) üretilir. İkinci görselde yüz görünmediği için bakış yönü alınamaz; yüz görünür tutulur. Metindeki
+   "button" alanları bir arayüz tanımıdır, bu projede düğme kurulmaz.
+
+Uygulama notu: iki görsel Higgsfield'a referans olarak yüklendi (yüz medya `d75d5f62-253f-41fd-9254-74dc2e67569f`,
+kıyafet/poz medya `4e212dc7-09c9-49e0-9e02-e7672fcffa70`). Tek kare üretildi (`nano_banana_2_1`, 9:16, 768×1376;
+iş `c8f3c3ef-5a06-4205-9d4c-fb07fe1f028f`); 1,5 kredi, bakiye 638,35 → 636,85 (doğrulandı). Tarif, metindeki beş
+referans talimatından ve görsellerin içeriğinden tek metin olarak yazıldı; olumsuz maddeler sonuna eklendi,
+`guidance_scale` ve `steps` uygulanamadı. Yerleşik tarayıcıda küçük önizlemeyle denetlendi: yüz birinci görseldeki
+gibi ve görünür; bordo örgü boğazlı kazak, beyaz bol pantolon, krem omuz çantası, kraft kâğıtlı zambak buketi,
+yürüyüş pozu ve yaya geçidi ikinci görseldeki gibi; yazı ve filigran yok. Sapma: saç arkaya düştüğü için birinci
+görseldekinden kısa görünüyor; bakış kameraya dönük (referansta yüz görünmüyordu). Dosya indirilmedi.
