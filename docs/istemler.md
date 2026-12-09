@@ -1809,3 +1809,27 @@ Bağlayıcı noktalar
 1. Moda fotoğrafı `nano_banana_2_1` ile tek kare olarak üretilir (1,5 kredi).
 2. Claude'un çıkarımı: onay tek kareyi kapsar. İki referans görsel henüz gelmedi; Higgsfield yükleme
    penceresinden alınır. Yüzün gerçek bir kişiye ait olup olmadığı sorusu yanıtlanmadı, açık kalır.
+
+## İ-113 · 9 Aralık 2026 · Moda fotoğrafı: iki referans görsel
+
+İki görselle birlikte, sohbetten gönderildi (yükleme penceresi kullanılmadı). Birincisi balkonda çekilmiş, uzun
+koyu kestane saçlı, siyah sweatshirt giyen genç bir kadının önden portresidir. İkincisi yüzü kapatılmış bir
+kıyafet fotoğrafıdır: krem uzun palto, krem boğazlı kazak, koyu kahve bol paça pantolon, kahve kemer ve atkı.
+Görseller depoya eklenmedi. "Yüz görselindeki kişi siz misiniz ya da onayını aldınız mı?" sorusu yanıtlanmadı.
+
+> KULLAN
+
+Bağlayıcı noktalar
+
+1. İki görsel İ-111 tarifinin referanslarıdır: birincisi yüz ve saç, ikincisi kıyafet.
+2. Claude'un çıkarımı: İ-112 onayıyla tek kare `nano_banana_2_1` ile üretilir (1,5 kredi). Kişinin onayı sorusu
+   yanıtlanmadığı için açık kalır; kare paylaşılmadan önce yeniden sorulur.
+
+Uygulama notu (İ-111…İ-113): iki görsel Higgsfield'a referans olarak yüklendi (yüz medya
+`24f43f1c-1e7f-4bc8-8c51-fd5034549bc6`, kıyafet medya `7283f2ff-dd8e-4fbd-b1be-fe83c7d5cb87`). Tek kare üretildi
+(`nano_banana_2_1`, 9:16, 768×1376; iş `432c3f1a-f04b-45dc-bceb-ca5dde1b986c`); 1,5 kredi, bakiye 639,85 → 638,35
+(doğrulandı). Tarif İ-111'deki metindir; olumsuz maddeler sonuna "AVOID" olarak eklendi, `guidance_scale` ve
+`steps` uygulanamadı. Yerleşik tarayıcıda denetlendi: yüz ve uzun koyu kestane saç birinci görseldeki gibi; palto,
+boğazlı kazak, pantolon, kemer ve atkı ikinci görseldeki gibi; yazı ve filigran yok. Sapma: tarifte geçmeyen
+kahve bardağı, eldiven, çanta ve kafe önü mekânı kıyafet görselinden kareye taşındı. Dosya indirilmedi;
+Higgsfield hesabında duruyor.
