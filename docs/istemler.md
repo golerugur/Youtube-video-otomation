@@ -1909,3 +1909,15 @@ referans talimatından ve görsellerin içeriğinden tek metin olarak yazıldı;
 gibi ve görünür; bordo örgü boğazlı kazak, beyaz bol pantolon, krem omuz çantası, kraft kâğıtlı zambak buketi,
 yürüyüş pozu ve yaya geçidi ikinci görseldeki gibi; yazı ve filigran yok. Sapma: saç arkaya düştüğü için birinci
 görseldekinden kısa görünüyor; bakış kameraya dönük (referansta yüz görünmüyordu). Dosya indirilmedi.
+
+## İ-115 · 9 Aralık 2026 · İkinci karede düzeltme var
+
+İkinci kare raporunun altındaki yanıt düğmesinden gönderildi. Soru: "İkinci kare uygun mu?"
+
+> Düzeltme var
+
+Bağlayıcı noktalar
+
+1. İkinci kare bu hâliyle onaylanmadı; düzeltme istenir.
+2. Claude'un çıkarımı: düzeltmenin ne olduğu söylenmedi. Tahminle yeniden üretmek kredi harcar; önce neyin
+   değişeceği sorulur, üretim yapılmaz.
