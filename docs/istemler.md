@@ -1987,3 +1987,16 @@ dosya `Videos` klasörüne değil geçici klasöre indi ve incelemeden sonra sil
 içinde: ilk 5 sn durgun giriş ve parça isteği, 5–6 sn'de müzikle ani dönüşüm, eli belinde çömelerek oynanan imza
 figür, gülen ve alkışlayan çevre, tek çekim elde kamera, yarım bitiş. Ücretsiz tahmin (`seedance_2_0_mini`, 9:16,
 15 sn): 720p 15 kredi, 480p 7,5 kredi; bakiye 635,35. Üretim yapılmadı; karakterler, görünüm ve müzik soruldu.
+
+## İ-119 · 10 Aralık 2026 · Başka karakterler
+
+Analiz raporunun altındaki yanıt düğmesinden gönderildi. Soru: "Oynayan kişi Uğur Animasyon, gülerek eşlik eden
+İlayda Animasyon mu olsun?"
+
+> Başka karakterler
+
+Bağlayıcı noktalar
+
+1. Videoda Uğur Animasyon ve İlayda Animasyon kullanılmaz; başka karakterler kullanılır.
+2. Claude'un çıkarımı: karakterlerin kim olduğu söylenmedi. Görsel ya da tarif gelene kadar üretim yapılmaz;
+   görünüm, müzik ve söz soruları da açık kalır.
