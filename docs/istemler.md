@@ -1967,3 +1967,23 @@ sürümü gibi görünüyor); `U8Awakm0t4s` "Bu İşin Mucidi Bu … Fenerbahçe
 16 Eylül 2026, 1,2 Mn izlenme, ~0,76 MB (futbol uyarlaması). Hiçbiri izlenmedi ve indirilmedi; içerik yorumları
 yalnızca başlıklara dayanır. Hangisinin kastedildiği, indirme izni ve karakterler kullanıcıya soruldu. Kredi
 harcanmadı.
+
+## İ-118 · 10 Aralık 2026 · Videonun bağlantısı
+
+Üç aday raporunun ardından yazıldı. Rapordaki soru: "İlk iki videoyu (toplam yaklaşık 1,7 MB) indirip inceleyeyim mi?"
+
+> https://www.youtube.com/shorts/zhIK0ZF4q0g?feature=share link bu
+
+Bağlayıcı noktalar
+
+1. Kastedilen video budur: `zhIK0ZF4q0g`, "Gömleği cekete dönüşen adam" (A23, 16 sn).
+2. Claude'un çıkarımı: yanıt, indirme sorusuna verildiği için bu tek videonun indirilip incelenmesine izin
+   sayılır (YouTube, ~0,86 MB; `%USERPROFILE%\Videos\video-otomasyon\mucit\indirilen\`). İkinci aday indirilmez.
+   Karakter ve müzik soruları yanıtlanmadı, açık kalır.
+
+Uygulama notu: video `watch` skill'iyle (yerel motor) incelendi: oturumun geçici klasörüne indirildi, saniyede iki
+kare (33 kare) çıkarıldı, otomatik Türkçe altyazı ve ses düzeyi zarfı okundu. Ses dinlenmedi. Skill kuralı gereği
+dosya `Videos` klasörüne değil geçici klasöre indi ve incelemeden sonra silindi. Analiz `referanslar/mucit.md`
+içinde: ilk 5 sn durgun giriş ve parça isteği, 5–6 sn'de müzikle ani dönüşüm, eli belinde çömelerek oynanan imza
+figür, gülen ve alkışlayan çevre, tek çekim elde kamera, yarım bitiş. Ücretsiz tahmin (`seedance_2_0_mini`, 9:16,
+15 sn): 720p 15 kredi, 480p 7,5 kredi; bakiye 635,35. Üretim yapılmadı; karakterler, görünüm ve müzik soruldu.
