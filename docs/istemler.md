@@ -2000,3 +2000,24 @@ Bağlayıcı noktalar
 1. Videoda Uğur Animasyon ve İlayda Animasyon kullanılmaz; başka karakterler kullanılır.
 2. Claude'un çıkarımı: karakterlerin kim olduğu söylenmedi. Görsel ya da tarif gelene kadar üretim yapılmaz;
    görünüm, müzik ve söz soruları da açık kalır.
+
+## İ-120 · 10 Aralık 2026 · Oynayan karakterin fotoğrafı
+
+"Karakterlerin görsellerini gönderir misiniz?" sorusuna, bir fotoğrafla birlikte yazıldı. Fotoğraf: siyah ceketli,
+beyaz gömlekli, kısa koyu saçlı, kısa sakallı, gülümseyen bir adamın belden yukarı karesi (bir salonda, davette
+çekilmiş görünüyor). Fotoğraf depoya eklenmedi.
+
+> kareli gömlekli olan bu fotoğraf
+
+Bağlayıcı noktalar
+
+1. Referans videodaki kareli gömlekli adamın (oynayan kişi) yerine bu fotoğraftaki kişi geçer.
+2. Claude'un çıkarımı: kişi fotoğraftaki yüzü ve görünümüyle kullanılır. Kıyafetin fotoğraftaki gibi mi (siyah
+   ceket, beyaz gömlek) yoksa kareli gömlek mi olacağı söylenmedi; fotoğraftaki kıyafet esas alınır. Diğer
+   karakterler (gülerek eşlik eden, davulcu, konuklar) için görsel gelmedi; özgün, kimseye benzemeyen kişiler
+   olarak tarif edilir. Görünüm (gerçekçi ya da animasyon), müzik ve söz kararı açık kalır. Fotoğraftaki kişi
+   gerçek bir kişidir; onayı sorulur. Kredi harcayan üretim model ve maliyet onayını bekler (kural 3).
+
+Uygulama notu: fotoğraf hiçbir servise yüklenmedi, üretim yapılmadı, kredi harcanmadı (bakiye 635,35). Öneri:
+önce `nano_banana_2_1` ile tek başlangıç karesi (1,5 kredi), benzerlik onayından sonra `seedance_2_0_mini` 720p
+15 sn klip (15 kredi). Kare onayı, görünüm ve kişinin onayı kullanıcıya soruldu.
