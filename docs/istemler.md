@@ -2021,3 +2021,22 @@ Bağlayıcı noktalar
 Uygulama notu: fotoğraf hiçbir servise yüklenmedi, üretim yapılmadı, kredi harcanmadı (bakiye 635,35). Öneri:
 önce `nano_banana_2_1` ile tek başlangıç karesi (1,5 kredi), benzerlik onayından sonra `seedance_2_0_mini` 720p
 15 sn klip (15 kredi). Kare onayı, görünüm ve kişinin onayı kullanıcıya soruldu.
+
+## İ-121 · 10 Aralık 2026 · Davulcunun fotoğrafı
+
+İ-120 raporunun ardından, bir fotoğrafla birlikte yazıldı. Fotoğraf: balkonda çekilmiş, önden, göğüsten yukarı;
+kıvırcık koyu saçlı, kırlı sakallı, siyah fermuarlı ceketli, lacivert tişörtlü bir adam. Fotoğraf depoya
+eklenmedi. "Başlangıç karesini üreteyim mi?" sorusu ve oynayan kişinin onayı sorusu yanıtlanmadı.
+
+> davulcu da bu
+
+Bağlayıcı noktalar
+
+1. Videodaki davulcu bu fotoğraftaki kişidir.
+2. Claude'un çıkarımı: fotoğrafın kıyafeti ve balkon arka planı, İ-056 ve İ-063'te kullanıcının kendi fotoğrafları
+   olarak kaydedilen setle aynıdır; kişi kullanıcının kendisi varsayılır (teyit istenir). Tişörtteki marka yazısı
+   kareye taşınmaz. Özgün videoda davulcu kameranın yanında, çoğunlukla eli ve tokmağıyla görünür; yüzünün
+   görünmesi için başlangıç karesinde davulcu kadrajın kenarında, yüzü dönük yer alır. Bu ileti üretim onayı
+   değildir; kare (1,5 kredi) onay bekler (kural 3). Görünüm, müzik, söz ve oynayan kişinin onayı açık kalır.
+
+Uygulama notu: fotoğraf hiçbir servise yüklenmedi, üretim yapılmadı, kredi harcanmadı (bakiye 635,35).
