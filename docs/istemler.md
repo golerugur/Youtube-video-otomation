@@ -1943,3 +1943,27 @@ kredi, bakiye 636,85 → 635,35 (doğrulandı). Tarifte yüz madde madde kilitle
 çekildi. Yerleşik tarayıcıda küçük önizlemeyle denetlendi: yüz kadrajda daha büyük, daha dolgun ve ciddi ifadeli;
 saç uzun ve omzun önünde; kıyafet, çanta, buket, poz ve yaya geçidi korunmuş. Kadraj değiştiği için pantolonun
 alt kısmı görünmüyor. Dosya indirilmedi.
+
+## İ-117 · 10 Aralık 2026 · "Bu işin mucidi bu" videosunun benzeri
+
+Üçüncü moda karesi raporunun ardından yazıldı. "Yeni karede yüz yeterince benziyor mu?" sorusu yanıtlanmadı.
+
+> viral olan bu işin mucidi bu diye bir video var onu bulup inceleyip aynısından oluşturacağız. ama karakterleri değiştireceğiz.
+
+Bağlayıcı noktalar
+
+1. "Bu işin mucidi bu" diye viral olan video bulunur ve incelenir.
+2. Aynısından bir video oluşturulur; karakterler değiştirilir.
+3. Claude'un çıkarımı: önce video web'de aranır; doğru video kullanıcıya teyit ettirilir. İnceleme `watch`
+   skill'iyle yapılır; videoyu indirmek kural 6 gereği ad, kaynak ve boyutla izne tabidir. "Aynısı" yapı, tempo ve
+   espri kalıbı olarak alınır; özgün videonun görüntüsü, sesi ve müziği kopyalanmaz. Hangi karakterlerin
+   kullanılacağı sorulur. Kredi harcayan üretim model ve maliyet onayını bekler (kural 3).
+
+Uygulama notu: web ve YouTube araması yapıldı; tek bir "özgün" video doğrulanamadı, ifade bir akımın etiketi
+çıktı. Üç aday (bilgiler yt-dlp ile indirmeden okundu): `zhIK0ZF4q0g` "Gömleği cekete dönüşen adam", A23, 16 sn,
+10 Ekim 2024, 858 B izlenme, ~0,86 MB (davul-zurna, "Bilsem Uzaklarda"; akımın kaynağı gibi görünüyor);
+`nwdg9xmu4cM` "Bu Oyunun Mucidi Bu", Dreams on Cue, 15 sn, 15 Kasım 2026, 877 B izlenme, ~0,84 MB (yapay zekâ
+sürümü gibi görünüyor); `U8Awakm0t4s` "Bu İşin Mucidi Bu … Fenerbahçe'den Eyüp Spora…", TraileriX, 13 sn,
+16 Eylül 2026, 1,2 Mn izlenme, ~0,76 MB (futbol uyarlaması). Hiçbiri izlenmedi ve indirilmedi; içerik yorumları
+yalnızca başlıklara dayanır. Hangisinin kastedildiği, indirme izni ve karakterler kullanıcıya soruldu. Kredi
+harcanmadı.
