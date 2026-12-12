@@ -2107,3 +2107,16 @@ Bağlayıcı noktalar
 Uygulama notu: Claude'un değerlendirmesi: kıyafet, poz ve mekân tam oturmuş; yüz tanınıyor ama fotoğraftakinden
 biraz ince ve uzun, sakal kenarı keskin. Karenin böyle kalıp kalmayacağı ya da yüz genişletilerek yeniden
 üretilip üretilmeyeceği (1,5 kredi) soruldu. Kredi harcanmadı.
+
+## İ-125 · 12 Aralık 2026 · Kare böyle kalsın
+
+Değerlendirme raporunun altındaki yanıt düğmesinden gönderildi. Soru: "Kare böyle kalsın mı?"
+
+> Böyle kalsın
+
+Bağlayıcı noktalar
+
+1. Sokak modası karesi (iş `5b61719e-aae9-4346-a1a1-50d3e5bf3bf0`) olduğu gibi kabul edilir; yeniden üretim
+   yapılmaz, kredi harcanmaz.
+2. Claude'un çıkarımı: yüzün biraz ince olması ve sakal kenarı bu kare için kabul edilmiştir. Dosya indirilmez;
+   Higgsfield hesabında durur. Kare kullanıcının kendi yüzüdür; paylaşım için başka birinin onayı gerekmez.
