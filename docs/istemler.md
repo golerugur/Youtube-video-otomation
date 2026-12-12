@@ -2040,3 +2040,21 @@ Bağlayıcı noktalar
    değildir; kare (1,5 kredi) onay bekler (kural 3). Görünüm, müzik, söz ve oynayan kişinin onayı açık kalır.
 
 Uygulama notu: fotoğraf hiçbir servise yüklenmedi, üretim yapılmadı, kredi harcanmadı (bakiye 635,35).
+
+## İ-122 · 12 Aralık 2026 · Yüz fotoğrafı ve kıyafet görseli (metinsiz)
+
+İki görselle gönderildi; iletide metin yoktu. Birinci görsel İ-121'deki fotoğrafın aynısıdır: balkonda, önden,
+göğüsten yukarı; kıvırcık koyu kırlı saç, kırlı sakal, siyah fermuarlı ceket, lacivert tişört. İkinci görsel yukarıdan
+çekilmiş, asfaltta yürüyen genç bir adamdır: krem petek örgü, düğmeli patlı uzun kollu triko; siyah ince çizgili,
+pileli, bol paça pantolon; omzunda siyah çanta; siyah çerçeveli gözlük, kablolu kulaklık, gümüş saat; krem spor
+ayakkabı. Görseller depoya eklenmedi. "Başlangıç karesini üreteyim mi?" sorusu ve İ-121'deki kimlik teyidi
+yanıtlanmadı.
+
+(İletide yazı yoktu.)
+
+Bağlayıcı noktalar
+
+1. Claude'un çıkarımı: ne istendiği yazılmadı. İki okuma mümkün: (a) İ-113 ve İ-114'teki gibi, yüz birinci
+   görselden, kıyafet, poz ve zemin ikinci görselden alınarak tek kare; (b) "Bu işin mucidi bu" videosunda
+   davulcunun bu kıyafetle görünmesi. Görsel ileti üretim onayı değildir; ne yapılacağı ve maliyet sorulur
+   (kural 3). Görseller onaydan önce hiçbir servise yüklenmez.
