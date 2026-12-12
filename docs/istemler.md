@@ -2058,3 +2058,21 @@ Bağlayıcı noktalar
    görselden, kıyafet, poz ve zemin ikinci görselden alınarak tek kare; (b) "Bu işin mucidi bu" videosunda
    davulcunun bu kıyafetle görünmesi. Görsel ileti üretim onayı değildir; ne yapılacağı ve maliyet sorulur
    (kural 3). Görseller onaydan önce hiçbir servise yüklenmez.
+
+## İ-123 · 12 Aralık 2026 · Gerçekçi kare, gözlüksüz
+
+İki soruluk soru formundan gönderildi. Birinci soru: "İki görselle (1: balkon fotoğrafınız, 2: krem triko ve siyah
+çizgili bol pantolonla yürüyen adam) ne yapayım? Higgsfield bakiyesi şu an 169,35." İkinci soru: "Kareye 2.
+görseldeki gözlük ve kablolu kulaklık da taşınsın mı?"
+
+> Gerçekçi kare, 1,5 kredi (Recommended)
+>
+> Hayır, yüz fotoğraftaki gibi (Recommended)
+
+Bağlayıcı noktalar
+
+1. İ-122'deki iki görselle tek bir gerçekçi kare üretilir: yüz ve saç birinci görselden; kıyafet, çanta, saat,
+   yürüyüş pozu ve asfalt zemin ikinci görselden. `nano_banana_2_1`, 9:16, 1,5 kredi.
+2. Gözlük ve kulaklık kareye taşınmaz; yüz fotoğraftaki gibi kalır.
+3. Claude'un çıkarımı: yüz özellikleri tarifte madde madde kilitlenir (İ-063, İ-116); saç ve sakaldaki kırlar
+   korunur, çünkü bu gerçekçi bir fotoğraftır, Uğur Animasyon karakteri değildir (KR-029 karaktere aittir).
