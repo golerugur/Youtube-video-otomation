@@ -2076,3 +2076,34 @@ Bağlayıcı noktalar
 2. Gözlük ve kulaklık kareye taşınmaz; yüz fotoğraftaki gibi kalır.
 3. Claude'un çıkarımı: yüz özellikleri tarifte madde madde kilitlenir (İ-063, İ-116); saç ve sakaldaki kırlar
    korunur, çünkü bu gerçekçi bir fotoğraftır, Uğur Animasyon karakteri değildir (KR-029 karaktere aittir).
+
+Uygulama notu (İ-122, İ-123): iki görsel Higgsfield'a referans olarak yüklendi (yüz medya
+`452c72ec-061a-46ac-b7a6-036eed4a8c77`, kıyafet/poz medya `502ab26d-9346-489f-8f81-6d974ef53122`). Tek kare
+üretildi (`nano_banana_2_1`, 9:16, 768×1376; iş `5b61719e-aae9-4346-a1a1-50d3e5bf3bf0`); 1,5 kredi, bakiye
+169,35 → 167,85 (doğrulandı). Tarifte yüz madde madde kilitlendi; gözlük, kulaklık ve kolye dışlandı. Yerleşik
+tarayıcıda tam boy ve iki kat büyütülmüş yüzle denetlendi: saç çizgisi, kırlı kıvırcık saç, kaşlar, gözler, burun
+ve kırlı sakal fotoğraftaki gibi; krem triko, çizgili bol pantolon, çanta, saat, ayakkabı, yürüyüş pozu, asfalt ve
+kaldırım ikinci görseldeki gibi; gözlük, kulaklık, yazı ve filigran yok. Sapmalar: yüz fotoğraftakinden biraz ince
+ve uzun; sakalın çene altındaki kenarı keskin, yüz sonradan yerleştirilmiş gibi duruyor; trikonun dokusu petek
+değil ince fitil gibi. Dosya indirilmedi; Higgsfield hesabında duruyor.
+
+Bakiye notu: bu turun başında Higgsfield bakiyesi 169,35 okundu; depodaki son kayıt 635,35 idi. Hesabın işlem
+kaydında 10 Aralık 2026, 09:12–11:40 UTC arasında, depodaki hiçbir kayıtta geçmeyen harcamalar var: yedi "Higgsfield
+Genjutsu - Motion Transfer" (50'şer, 350 kredi) ve üç "Seedance 2.5" (58 + 15 + 58 = 131 kredi); ayrıca iki
+"Seedance 2.5" (76'şar) harcanıp iade edilmiş. Kayıttaki net harcama 481 kredi, bakiyedeki düşüş 466 kredi; 15
+kredilik fark açıklanamadı. Bu harcamaları kimin yaptığı bilinmiyor (web arayüzü ya da başka bir oturum olabilir).
+
+## İ-124 · 12 Aralık 2026 · "sence olmuş mu"
+
+Kare denetlenip kayıtlar yazılırken, tur ortasında gönderildi.
+
+> sence olmuş mu
+
+Bağlayıcı noktalar
+
+1. Kullanıcı, üretilen kare için Claude'un görüşünü soruyor.
+2. Claude'un çıkarımı: bu bir değerlendirme sorusudur; onay ya da düzeltme isteği değildir, yeniden üretim yapılmaz.
+
+Uygulama notu: Claude'un değerlendirmesi: kıyafet, poz ve mekân tam oturmuş; yüz tanınıyor ama fotoğraftakinden
+biraz ince ve uzun, sakal kenarı keskin. Karenin böyle kalıp kalmayacağı ya da yüz genişletilerek yeniden
+üretilip üretilmeyeceği (1,5 kredi) soruldu. Kredi harcanmadı.
