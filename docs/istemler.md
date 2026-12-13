@@ -2120,3 +2120,21 @@ Bağlayıcı noktalar
    yapılmaz, kredi harcanmaz.
 2. Claude'un çıkarımı: yüzün biraz ince olması ve sakal kenarı bu kare için kabul edilmiştir. Dosya indirilmez;
    Higgsfield hesabında durur. Kare kullanıcının kendi yüzüdür; paylaşım için başka birinin onayı gerekmez.
+
+## İ-126 · 14 Aralık 2026 · Otomasyonsuz sade yeni sekme
+
+Yeni bir oturumun ilk iletisi olarak gönderildi.
+
+> OTOMASYONSUZ SADE BİR YENİ SEKME AÇMAK İÇİN NE YAPMAM LAZIM
+
+Bağlayıcı noktalar
+
+1. Kullanıcı, bu projenin kurallarını ve otomasyonunu taşımayan sade bir yeni oturum (sekme) açmanın yolunu soruyor.
+2. Claude'un çıkarımı: bu bir bilgi sorusudur; proje dosyalarında değişiklik ya da üretim istenmiyor. Proje
+   kuralları (`CLAUDE.md`, istem günlüğü, PreCompact kancası, `.claude/skills/`, proje hafızası) çalışma klasörüne
+   bağlıdır; başka bir klasörde açılan oturum bunları yüklemez. Hesap düzeyindeki bağlayıcılar (Higgsfield,
+   ElevenLabs, n8n, Notion, Google) her oturumda görünür; oturum içinden kapatılabilir.
+
+Uygulama notu: kullanıcı düzeyi ayarlar denetlendi: `%USERPROFILE%\.claude\CLAUDE.md` yok, `settings.json` içinde
+kanca yok (yalnızca üç eklenti pazarı tanımı ve model ayarı), kullanıcı düzeyi skill klasörü yok. Yani proje
+klasörü dışında açılan oturum proje kurallarından arınmış olarak başlar. Dosya ya da klasör oluşturulmadı.
