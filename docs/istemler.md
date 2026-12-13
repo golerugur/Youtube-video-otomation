@@ -2138,3 +2138,18 @@ Bağlayıcı noktalar
 Uygulama notu: kullanıcı düzeyi ayarlar denetlendi: `%USERPROFILE%\.claude\CLAUDE.md` yok, `settings.json` içinde
 kanca yok (yalnızca üç eklenti pazarı tanımı ve model ayarı), kullanıcı düzeyi skill klasörü yok. Yani proje
 klasörü dışında açılan oturum proje kurallarından arınmış olarak başlar. Dosya ya da klasör oluşturulmadı.
+
+## İ-127 · 14 Aralık 2026 · Masaüstündeki "CLAUDE YENİ" klasörü
+
+İ-126 yanıtının ardından yazıldı.
+
+> MASA ÜSTÜ CLAUDE YENİ KLASÖRÜNÜ KULLAN
+
+Bağlayıcı noktalar
+
+1. Sade oturum için masaüstündeki "CLAUDE YENİ" klasörü kullanılır.
+2. Claude'un çıkarımı: yeni bir klasör oluşturulmaz; sade oturum bu klasörde açılır. Klasör proje klasörünün
+   dışında olduğu için proje kuralları oraya taşınmaz; klasöre dosya yazılmaz.
+
+Uygulama notu: klasör `%USERPROFILE%\OneDrive\Desktop\CLAUDE YENİ` konumunda bulundu; boş, git deposu değil.
+Masaüstünde ve OneDrive kökünde `CLAUDE.md` ya da `.claude` yok.
