@@ -1767,3 +1767,33 @@ Bağlayıcı noktalar
 
 1. Zıplayan cüce klibi bilgisayara indirilmez; önizlemede Higgsfield'dan akışla oynamaya devam eder.
 2. Claude'un çıkarımı: önizleme işi (İ-109) bu hâliyle tamamdır; ek iş yapılmaz, kredi harcanmaz.
+
+## İ-111 · 16 Aralık 2026 · Yatak odası konsepti için JSON prompt
+
+Bir görselle birlikte gönderildi: kapı aralığından çekilmiş, açık tonlu, dar ve uzun bir yatak odası. Solda pudra
+çıtalı panel duvarın önünde bouclé başlıklı, meşe bazalı yatak ve pirinç aplikler; karşıda tavana kadar iki siyah
+çerçeveli pencere, tül ve keten perde; sağda çıtalı meşe konsol ve yuvarlak ayna; krem halı, açık meşe parke.
+Görsel depoya eklenmedi.
+
+> Hazırladığım yeni konsepti yazıyorum, görsel üretimi açıldığında bunu çizeceğim: yatak başı duvarı derin zeytin-orman yeşili mineral sıva olacak ve yatağın arkasında yüksek, kemerli bir niş yer alacak. Kemerin iki yanı tavana kadar koyu ceviz çıtalı panel olacak, panellerin içine gömülü raflar komodin görevi görecek. Yatak, altında hafif ışık yayan alçak ceviz platform üstünde duracak. Başlığı krem bouclé kumaş olacak ve kemerin biçimini takip edecek, yeşil duvarın önünde güçlü bir kontrast yapacak. Radyatör ince çıtalı bir ceviz kapakla örtülecek. Yatağın ayak ucunda konyak deri bank, karşı duvarda mermer-traverten tablalı, alçak ve çıtalı ceviz konsol ve üstünde kemerli ince siyah çerçeveli ayna olacak. Aydınlatmada yarım ay biçiminde sıva aplikler ve yatağın yanında heykelsi bir sarkıt lamba kullanacağım. Diğer duvarları sıcak greige-krem bırakıp sadece yatak başını koyu tutacağım, böylece oda dar görünmeyecek. Jason Prompt ver
+
+Bağlayıcı noktalar
+
+1. Yatak başı duvarı derin zeytin-orman yeşili mineral sıvadır; yatağın arkasında yüksek, kemerli bir niş vardır.
+2. Kemerin iki yanında tavana kadar koyu ceviz çıtalı panel; panellere gömülü raflar komodin işi görür.
+3. Yatak, altından hafif ışık yayan alçak ceviz platformdadır. Başlık krem bouclé, kemerin biçimini izler, yeşil
+   duvarla güçlü kontrast kurar.
+4. Radyatör ince çıtalı ceviz kapakla örtülür.
+5. Yatağın ayak ucunda konyak deri bank; karşı duvarda mermer-traverten tablalı, alçak, çıtalı ceviz konsol ve
+   üstünde kemerli, ince siyah çerçeveli ayna.
+6. Aydınlatma: yarım ay biçiminde sıva aplikler ve yatağın yanında heykelsi bir sarkıt lamba.
+7. Diğer duvarlar sıcak greige-krem; yalnızca yatak başı koyudur, oda dar görünmemelidir.
+8. Görseli kullanıcı kendisi üretecek; istenen, JSON biçiminde bir prompttur.
+9. Claude'un çıkarımı: "Jason Prompt" JSON prompt demektir. İş video hattının dışındadır, faz işi sayılmaz; görsel
+   üretilmez, kredi harcanmaz. Gönderilen görsel oda biçimi ve kamera açısı için referanstır (yatak başı duvarı
+   soldaki duvardır); konseptte geçmeyen parke, halı, pencereler, perdeler ve kapı korunur. Yeri söylenmeyenler
+   varsayımdır: radyatör iki pencere arasındaki duvarda, aplikler yatağın iki yanındaki ceviz panellerde, sarkıt
+   lamba pencere tarafında; nevresim krem ve yulaf tonlarında.
+
+Uygulama notu: İngilizce değerlerle JSON prompt sohbette verildi (görsel modelleri İngilizce tarifi daha iyi izler);
+dosyaya yazılmadı. Kredi harcanmadı.
