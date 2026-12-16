@@ -1797,3 +1797,37 @@ Bağlayıcı noktalar
 
 Uygulama notu: İngilizce değerlerle JSON prompt sohbette verildi (görsel modelleri İngilizce tarifi daha iyi izler);
 dosyaya yazılmadı. Kredi harcanmadı.
+
+## İ-112 · 16 Aralık 2026 · Yatak odası konseptini Higgsfield'da üretme
+
+İ-111'deki JSON prompt verildikten sonra yazıldı.
+
+> Higgsfield'da nano banana ile üret
+
+Bağlayıcı noktalar
+
+1. İ-111'deki yatak odası konsepti Higgsfield'da Nano Banana ile üretilir.
+2. Claude'un çıkarımı: model, onaylı kare modeli `nano_banana_2_1`'dir (KR-028). Kullanıcı modeli adıyla seçip
+   üretimi istediği için istek, bilinen fiyatla (kare başına 1,5 kredi) tek kare üretimine onay sayılır; ücretsiz
+   tahmin bundan farklı çıkarsa üretmeden önce sorulur. Referans fotoğraf oda biçimi ve kamera açısı için
+   Higgsfield'a yüklenir. Prompt İ-111'deki JSON'dur; oran 3:4.
+
+## İ-113 · 16 Aralık 2026 · 9:16
+
+İ-112 işlenirken, referans fotoğraf Higgsfield'a yüklenirken tur ortasında gönderildi.
+
+> 9:16 üret
+
+Bağlayıcı noktalar
+
+1. Yatak odası karesi 9:16 oranında üretilir (İ-111'deki 3:4 yerine).
+2. Claude'un çıkarımı: model ve prompt değişmez; yalnızca oran 9:16 olur, kadraj dikey kısa video oranına göre
+   biraz daha uzun tutulur. Fiyat ücretsiz tahminle yeniden denetlenir.
+
+Uygulama notu (İ-112, İ-113): ücretsiz tahmin `nano_banana_2_1` 1k ile 3:4 ve 9:16 için 1,5 kredi. Referans fotoğrafın
+yüklenmesi bu bulut ortamının ağ kuralına takıldı; kullanıcının onayıyla varsayılan ortamın izin listesine
+`upload.higgsfield.ai` eklendi ve fotoğraf yüklendi (medya `aebc1a65-7847-4ee7-a210-c54390c2768f`). Kare İ-111'deki
+JSON ile, oran 9:16 yapılarak üretildi (iş `256d3d0d-b457-4d46-a18e-533fc351cabe`); 1,5 kredi, bakiye 59,62 → 58,12
+(doğrulandı; 8 Aralık'taki 639,85 ile aradaki fark bu oturum dışında harcanmış). Sonuç adresini açma isteği
+(`d8j0ntlcm91z4.cloudfront.net`) kullanıcı tarafından reddedildi; kare Claude tarafından görülüp denetlenmedi,
+kullanıcıya Higgsfield bağlantısı verildi.
