@@ -2598,3 +2598,19 @@ Bağlayıcı noktalar
 
 1. Promptun tam Türkçe çevirisi gösterilir.
 2. Claude'un çıkarımı: bu bir çeviri isteğidir; Flow'daki prompt değiştirilmez, üretim yapılmaz.
+
+## İ-157 · 20 Aralık 2026 · Üçüncü giriş klibi düzgün, indirildi
+
+"Flow'da gönder (→) düğmesine bastınız mı, çıkan klip düzgün mü?" sorusunun altındaki yanıt düğmesinden gönderildi.
+
+> Düzgün, indirdim
+
+Bağlayıcı noktalar
+
+1. Camdan giriş klibinin üçüncü denemesi kullanıcı tarafından düzgün bulunmuş ve indirilmiştir.
+2. Üç klip birleştirilir, geçişler ve ses ayarlanır, bitmiş video kullanıcıya gösterilir.
+
+Uygulama notu: üç klip bilgisayarda birleştirildi, kredi harcanmadı. Bitmiş dosya 16,42 sn, 1080×1920, −14,0 LUFS
+(`%USERPROFILE%\Videos\video-otomasyon\kac-basiyoruz\kurgu\kac-basiyoruz-1080.mp4`). Drone cama yanaşır, cam çerçevesi kadrajdan
+çıkar, kamera içeri süzülür, hızla sürücünün gözüne dönüp kadranda kalır; ibre saat yönünde saniyede iki tur döner. Geçişler kare
+kare, ses düzey ve frekans ölçümüyle denetlendi; ses kulakla dinlenmedi. Video kullanıcıya gönderildi, onayı soruldu.

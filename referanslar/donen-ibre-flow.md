@@ -173,7 +173,7 @@ kendi Python'u (numpy onda hazır). Kredi harcanmadı.
 |---|---|---|---|
 | 1 | Klip A'nın 100. karesi (kapı kolu görünüyor) | Klip B'nin ilk karesi | Elendi (İ-149): bir el kapıyı açıyor, 4,8. saniyede iki görüntü üst üste eriyor. 10 kredi |
 | 2 | Aynı karenin cama yakın kırpımı, kapı kolu yok | 1. denemenin 4,10. saniyesi: ön koltuğun üstünden konsol | Elendi (İ-152, İ-153): cam inip kalkıyor, kapı yine açılıyor, camın önünde bir drone beliriyor. 10 kredi |
-| 3 | 2. denemeyle aynı | 2. denemenin 3,60. saniyesinin kırpımı: aynı açı, eller direksiyonda, araba dışı görünmüyor | Yeni promptla kuruldu (İ-154, İ-155), gönderilmesi bekleniyor. Son 10 kredi |
+| 3 | 2. denemeyle aynı | 2. denemenin 3,60. saniyesinin kırpımı: aynı açı, eller direksiyonda, araba dışı görünmüyor | **Kullanılıyor** (İ-157). Kamera açık camdan içeri süzülüyor; kapı kapalı, cam ve drone yok. Kullanıcı başını kırpıp 5,5 saniyesini indirdi. Son 10 kredi |
 
 Öğrenilenler: başlangıç karesinde kapı kolu varsa ve tarif "içeri girer" diyorsa model kapıyı açtırıyor; kolu kadrajdan çıkarmak
 ve "cam zaten inik, kapı kapalı kalır" yazmak gerekir. İki karenin kamera yeri çok farklıysa (dışarıdan sürücünün gözüne) model
@@ -199,12 +199,25 @@ dry grass stream past outside.
 SOUND: rushing wind that softens into a quiet cabin hum, steady old engine. Ambient sound only.
 ```
 
-**Yedek yol (kredisiz):** 3. deneme de tutmazsa yeni klip üretilmez. Klip A'daki kapalı kapı ön katman, 2. denemenin 2,5–3,6.
+**Yedek yol (kredisiz; gerek kalmadı):** 3. deneme de tutmazsa yeni klip üretilmez. Klip A'daki kapalı kapı ön katman, 2. denemenin 2,5–3,6.
 saniyeleri arasındaki iç mekân arka katman yapılır; kamera camdan bilgisayarda geçirilir.
 
-## Kurgu
+## Kurgu (20 Aralık 2026, kredisiz)
 
-Sıra: klip A (drone, cama varış) → klip C (camdan içeri) → klip B (kadran). A'dan C'ye aynı kareden, C'nin başlangıç kırpımına
-kadar kesintisiz yakınlaşarak geçilir; C'den B'ye kadrana doğru hızlı yakınlaşmayla, kadranın yeri ve boyu iki yanda eşlenerek
-geçilir. Parlaklık ve renk eşitlenir; rüzgâr cam geçişinde kabin uğultusuna döner. Sonra FFmpeg ile ses dengesi (−14 LUFS) ve
-1080×1920. Veo tarif yasaklasa da konuşma ekleyebiliyor; ses frekans görüntüsüyle denetlenir, konuşma varsa o aralık kesilir.
+Bitmiş video: `%USERPROFILE%\Videos\video-otomasyon\kac-basiyoruz\kurgu\kac-basiyoruz-1080.mp4` (16,42 sn, 1080×1920, 24 kare/sn,
+H.264, AAC; −14,0 LUFS, tepe −1,5 dBTP). Betikler aynı klasörde `betik\` altında.
+
+| Zaman | Görüntü | Kaynak |
+|---|---|---|
+| 0–5,3 sn | Drone arkadan gelir, açık yan cama yanaşır | Klip A; 3,3. saniyeden sonra dijital yakınlaşma, klibin kendi hızını sürdürür |
+| 5,3–5,8 sn | Cam çerçevesi kadrajdan çıkar | A'nın çerçevesi yukarı ve aşağı kayar, içerisi C'ye geçer (iki klibin iç mekânı üst üste hizalı) |
+| 5,8–8,4 sn | Kamera ön koltuğun üstünde ilerler | Klip C, 22–85. kareler |
+| 8,4–9,0 sn | Kamera hızla sürücünün gözüne döner | C ile B, ön konsol düzleminde eşlenir; kadran geçiş boyunca aynı yerde kalır |
+| 9,0–16,4 sn | Kadran; ibre saat yönünde, saniyede iki tur | Sabit ibreli klip B, düzgün yakınlaşma |
+
+Ses: klip A'nın 3,85. saniyesindeki tık çıkarıldı; rüzgâr cam geçişinde kabin uğultusuna döner, klip C'nin kalın uğultusu
+kısıldı. Frekans görüntüsünde konuşma ve müzik yok; ses kulakla dinlenmedi. Bitmiş dosyada siyah ya da donmuş kare yok.
+
+Öğrenilenler: iki klibi bağlarken düz çapraz geçiş, kenarlar üst üste gelmediğinde çift görüntü verir; hareket eden kenarı ayrı
+katman yapıp kaydırmak bunu önler. FFmpeg'in `amix` zinciri bu dosyada ikinci ve üçüncü sesi düşürdü; ses numpy ile karıştırıldı,
+sonuç yarım saniyelik düzey dökümüyle denetlendi.

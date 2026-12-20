@@ -1,7 +1,7 @@
 # Dönen ibre — referans reel analizi ve uyarlama önerisi
 
 İ-128 için hazırlandı (20 Aralık 2026). Amaç: paylaşımın yapısını ve espri kalıbını çıkarmak, aynı kalıpla yeni bir
-video üretmek. Özgün görüntü, ses ve müzik kopyalanmaz. Durum: analiz bitti; senaryo kullanıcının fikriyle yeniden yazıldı (İ-133), üretim Google Flow'da yapılacak (İ-134).
+video üretmek. Özgün görüntü, ses ve müzik kopyalanmaz. Durum: analiz bitti; senaryo kullanıcının fikriyle yeniden yazıldı (İ-133), klipler Google Flow'da üretildi (İ-134), kurgu bitti (İ-157); kullanıcı onayı bekleniyor.
 
 ## Kaynak
 
@@ -57,6 +57,10 @@ sn arası daha kısık. Hangi parça olduğu ve söz geçip geçmediği bilinmiy
 Fikir kullanıcının: dışarıdan drone çekimi, sağ camdan içeri giriş, kadran. Senaryo ve yönetmenlik Claude'un.
 16 sn, dikey 9:16, sesli, konuşmasız. Araba kullanıcının sarı vosvosu (`referanslar/vosvos-arac.md`). Üretim Google
 Flow'da, ücretsiz (İ-134); tarifler ve adımlar `referanslar/donen-ibre-flow.md` içinde.
+
+**Sonradan değişenler (geçerli olan budur):** konsola vuruş ve ibrenin durması yok (İ-145); kamera açık yan camdan kesintisiz girer,
+kapı hep kapalıdır (İ-148, İ-149); ibre baştan sona aynı hızda, saat yönünde döner (İ-150). İki klip yerine üç klip kullanıldı.
+Gerçekleşen zaman çizelgesi `referanslar/donen-ibre-flow.md`, "Kurgu" bölümündedir.
 
 **Tek cümle:** Görkemli bir otomobil reklamı gibi başlar; kamera camdan içeri dalınca hız ibresinin vantilatör gibi
 döndüğü görülür.
