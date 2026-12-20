@@ -45,6 +45,7 @@ değişen karar yeni satırla yazılır ve eskisine atıf yapar. Kodlar `KR-` il
 | KR-035 | 8 Aralık 2026 | Faz 5 kapandı, iki sapmayla: 06–08 aşamalarının n8n akışları kurulmadı (kurgu bilgisayarda FFmpeg ile, n8n başlatamaz) ve teslim betiği yazılmadı (indirme ve kurgu elle; ayrıntılar `referanslar/hapsu.md`). Çıkış koşulu Hapşu! ile karşılandı: kalite 88/100 (rubrik sözsüz 15 sn filme uyarlandı), K3 verildi (KR-034). Faz 5'te kredi harcanmadı (`docs/faz-5-kapanis.md`). | Kapanış raporu onaylandı | Kullanıcı (İ-098, İ-099) |
 | KR-036 | 8 Aralık 2026 | Faz 6 başladı. | Faz 5 kapandı (KR-035) | Kullanıcı (İ-099) |
 | KR-037 | 8 Aralık 2026 | S6: yayın 1. basamakta başlar. Yayın paketini Claude (Yayıncı) hazırlar, videoyu kullanıcı kendi platform hesabından yükler. 2. basamak (n8n'in YouTube'a özel ve zamanlı yüklemesi) n8n'de YouTube kimliği olmadığı için açılmadı; 3. basamak (ücretli aracı servis) seçilmedi. Yayın dosyaları depo dışında, filmin klasöründe `yayin\` altında durur. | Kurulumsuz ve ücretsiz; plan 1 ile başlamayı öneriyordu | Kullanıcı (İ-100) |
+| KR-038 | 20 Aralık 2026 | "Kaç basıyoruz?" (dönen ibre uyarlaması) videosunda araç kullanıcının kendi sarı vosvosudur; gerçek iç ve dış görünüş `referanslar/vosvos-arac.md` kaydından alınır. Video ve kareler depo dışında, `%USERPROFILE%\Videos\video-otomasyon\vosvos-arac\` altında durur. Üretim onayı ayrıca sorulur. | Kullanıcı aracın iç ve dış videolarını verdi | Kullanıcı (İ-129, İ-130) |
 
 ## Onay bekleyen kararlar
 

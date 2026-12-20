@@ -54,19 +54,20 @@ sn arası daha kısık. Hangi parça olduğu ve söz geçip geçmediği bilinmiy
 
 ## Uyarlama önerisi: "Kaç basıyoruz?"
 
-15 sn, dikey, tek çekim, telefonla yolcu koltuğundan çekilmiş gibi. Araba: klasik sarı bir vosvos. Vosvosun tek büyük
-yuvarlak göstergesi bu espriye özgün videodaki panelden daha uygundur, çünkü kadrajda dikkat dağıtan başka saat yoktur.
+15 sn, dikey, tek çekim, telefonla yolcu koltuğundan çekilmiş gibi. Araba: **kullanıcının kendi sarı vosvosu** (İ-129,
+KR-038); iç ve dış ayrıntısı `referanslar/vosvos-arac.md` içinde. Tek büyük yuvarlak hız göstergesi bu espriye özgün
+videodaki panelden daha uygundur: devir saati yok, yanındaki kare yakıt göstergesi küçük ve sakin.
 
 | Zaman | Görüntü | Ses |
 |---|---|---|
-| 0–2 sn | Yağmurlu köy yolu, sarı kaput, çalışan küçük silecekler. | Hava soğutmalı motor, yağmur, silecek gıcırtısı |
-| 2–3 sn | Kamera direksiyona kayar; aynadan sallanan küçük süs önden geçer. | Aynı |
-| 3–7 sn | Tek yuvarlak gösterge; ibre vantilatör gibi döner. Hafif yakınlaşma. | İbrenin hafif vızıltısı |
-| 7–11 sn | Kamera yan cama döner: **bisikletli yaşlı bir amca arabayı sakince sollar**, başıyla selam verir. | Bisiklet zili |
+| 0–2 sn | Yağmurlu köy yolu; üstte camın yeşil bandı, altta sarı konsol, çalışan küçük silecekler. | Hava soğutmalı motor, yağmur, silecek gıcırtısı |
+| 2–3 sn | Kamera sola, ince siyah çemberli direksiyona kayar; konsolun üstündeki küçük beyaz figürler titreyerek önden geçer. | Aynı |
+| 3–7 sn | Krom çerçeveli yuvarlak gösterge; ibre vantilatör gibi döner, yanındaki kare yakıt göstergesi kıpırdamaz. Hafif yakınlaşma. | İbrenin hafif vızıltısı |
+| 7–11 sn | Kamera sürücü camına döner: **bisikletli yaşlı bir amca arabayı sakince sollar**, başıyla selam verir. | Bisiklet zili |
 | 11–14 sn | Göstergeye dönüş; ibre daha da hızlı döner. | Vızıltı artar |
 | 14–15 sn | Yola dönüş; ilk kareyle aynı görüntü, döngü kapanır. | Motor, yağmur |
 
-Özgün videodan farkı bisikletlidir: ibre 200'ü turlarken bisiklet solluyor, yani araba aslında çok yavaş. Espri
+Özgün videodan farkı bisikletlidir: ibre 160'ı turlarken bisiklet solluyor, yani araba aslında çok yavaş. Espri
 büyür ve video kopya olmaktan çıkar.
 
 Alınmayacak olan: özgün görüntü, şarkı, arabanın markası ve amblemi, konsoldaki ürün. Müzik istenirse kullanıcı
@@ -87,11 +88,15 @@ yayınlarken platformun kendi kütüphanesinden ekler.
 - İbrenin hızlı ve tek yönde dönmesi video modeli için zor bir harekettir; ibre titreyebilir, çoğalabilir ya da
   rakamlar bozulabilir. Bozulursa klip bir kez daha üretilir (15 kredi) ya da ibre FFmpeg ile kısa bir yakın plana
   ayrıca işlenir (kredisiz).
+- Gerçek araba tanınır bir modeldir; kare ya da klip modeli telif gerekçesiyle reddedebilir (KR-028'de `seedream_5_5`
+  reddetmişti). Ret olursa kredi düşmez, filtreyi dolanacak deneme yapılmaz, kullanıcıya sorulur.
 - Tek çekimde dört kamera hareketi fazla gelebilir; o zaman bisikletli sahnesi ayrı 5 sn'lik klip olur (5 kredi).
 
 ## Açık sorular
 
 - Görünüm: gerçekçi (öneri) mi, stilize Vosvos karakteriyle mi. Esprinin gücü gerçek sanılmasında olduğu için
   gerçekçi önerildi; KR-026'daki genel stil stilize 3B'dir.
-- Kullanıcının kendi arabasının gösterge paneli fotoğrafı gelirse kare ona göre üretilir.
+- Kadran: arabanın kendi kadranı açık renkli ve videoda rakamları okunmuyor; kullanıcının gönderdiği ayrıntılı kadran
+  siyah, beyaz ibreli (İ-130). Siyah kadran önerildi, çünkü beyaz ibre telefonda da seçilir; gerçek arabadan farkı
+  budur.
 - Söz olacak mı. Olursa erkek sesi KR-030 gereği kullanıcının ses klonudur.

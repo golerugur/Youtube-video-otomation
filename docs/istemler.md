@@ -2180,3 +2180,45 @@ Bakiye notu: Higgsfield bakiyesi 58,12 okundu; son kayıt 167,85 idi (12 Aralık
 (2), bir "Nano Banana 2.1" (1,5), iki "Claude Opus 5.5" (1,23). Daha eski satırlar okunmadı; kalan yaklaşık 63 kredinin
 kaynağına bakılmadı. 8 Aralık'taki 707,85'ten bu yana hesap genelindeki net düşüş 649,73 kredidir; bu, KR-025'teki aylık
 600 kredi tavanının üstündedir. Depo kayıtlarındaki proje harcaması ise yaklaşık 74 kredidir.
+
+## İ-129 · 20 Aralık 2026 · Vosvos'un iç ve dış videoları
+
+Dönen ibre raporunun ardından, dört yerel video dosyasına başvurularak yazıldı. Rapordaki soru: ""Kaç basıyoruz?" için
+gerçekçi başlangıç karesini üreteyim mi? (1,5 kredi)"
+
+> @"C:\Users\<kullanıcı>\Downloads\WhatsApp Video 2026-12-20 at 17.00.11.mp4" @"C:\Users\<kullanıcı>\Downloads\WhatsApp Video 2026-12-20 at 17.00.07.mp4" @"C:\Users\<kullanıcı>\Downloads\WhatsApp Video 2026-12-20 at 17.00.06.mp4" @"C:\Users\<kullanıcı>\Downloads\WhatsApp Video 2026-12-20 at 16.59.23.mp4"
+> videoları incele hafızana al araç olarak vosvosu kullanacağız dıştan ve içten görüntüleri mevcut
+
+(Depo herkese açık olduğu için dosya yollarındaki Windows kullanıcı adı `<kullanıcı>` olarak yazıldı; gerisi aynıdır.)
+
+Bağlayıcı noktalar
+
+1. Dört video incelenir ve araç kalıcı olarak kayda (hafızaya) alınır.
+2. Yeni videoda araç olarak kullanıcının vosvosu kullanılır; dıştan ve içten görüntüleri bu videolardadır.
+3. Claude'un çıkarımı: araç gerçek hâliyle esas alınır; bu, gerçekçi görünüm önerisiyle uyumludur ama başlangıç
+   karesinin üretim onayı (1,5 kredi) açıkça verilmedi, ayrıca sorulur (kural 3). Videolar depoya eklenmez.
+
+## İ-130 · 20 Aralık 2026 · Arabanın içi ve gösterge
+
+İ-129 işlenirken, tur ortasında iki görselle birlikte gönderildi. Birincisi mavi bir klasik vosvosun önden çekilmiş
+içidir: krem direksiyon, yuvarlak hız göstergesi, sağında kare yakıt göstergesi, radyo. İkincisi bir satıcının
+filigranlı ürün fotoğrafıdır: siyah kadranlı, beyaz rakamlı (20–160 km/h) yuvarlak hız göstergesi. Görseller depoya
+eklenmedi.
+
+> içini de öğren sarı arabanın içi ama gösterge kısmı ön kısmının görüntüsünü ezberle
+
+Bağlayıcı noktalar
+
+1. Sarı arabanın içi de öğrenilir ve kayda alınır.
+2. Gösterge kısmının ve ön kısmın (ön konsol) görüntüsü ayrıntısıyla kaydedilir.
+3. Claude'un çıkarımı: iç mekân sarı arabanın kendi içidir (sarı konsol, siyah-krom direksiyon, turuncu raf); iki
+   görsel, videoda okunmayan gösterge ve ön konsol ayrıntısı için referanstır. Mavi arabanın rengi, krem direksiyonu
+   ve amblemi ile satıcının filigranı alınmaz.
+
+Uygulama notu (İ-129, İ-130): dört video kare kare incelendi (iç 6 sn; dış 15,9, 28,1 ve 12,6 sn). Araç kaydı
+`referanslar/vosvos-arac.md` olarak yazıldı; videoların kopyası, seçilen on kare ve iki gösterge görseli depo dışında
+`%USERPROFILE%\Videos\video-otomasyon\vosvos-arac\` altına alındı, özgünlere dokunulmadı. Karşılaştırma: sarı arabanın
+konsol düzeni mavi vosvosunkiyle aynı (yuvarlak hız göstergesi, yanında ayrı kare yakıt göstergesi); kadranı açık renkli
+görünüyor ve rakamları okunmuyor. Gönderilen siyah kadran bundan farklı: beyaz ibreli, yakıt göstergesi içinde.
+Senaryo gerçek araca göre güncellendi (aynadan sarkan süs çıktı), KR-038 yazıldı. Videoların sesi dinlenmedi. Hiçbir
+servise yükleme yapılmadı, kredi harcanmadı. Kadran seçimi ve başlangıç karesi kullanıcıya soruldu.
