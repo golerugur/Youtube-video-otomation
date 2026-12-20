@@ -172,27 +172,35 @@ kendi Python'u (numpy onda hazır). Kredi harcanmadı.
 | Deneme | Başlangıç | Bitiş | Sonuç |
 |---|---|---|---|
 | 1 | Klip A'nın 100. karesi (kapı kolu görünüyor) | Klip B'nin ilk karesi | Elendi (İ-149): bir el kapıyı açıyor, 4,8. saniyede iki görüntü üst üste eriyor. 10 kredi |
-| 2 | Aynı karenin cama yakın kırpımı, kapı kolu yok | 1. denemenin 4,10. saniyesi: ön koltuğun üstünden konsol, kapı görünmüyor | Kuruldu, gönderilmesi bekleniyor. 10 kredi |
+| 2 | Aynı karenin cama yakın kırpımı, kapı kolu yok | 1. denemenin 4,10. saniyesi: ön koltuğun üstünden konsol | Elendi (İ-152, İ-153): cam inip kalkıyor, kapı yine açılıyor, camın önünde bir drone beliriyor. 10 kredi |
+| 3 | 2. denemeyle aynı | 2. denemenin 3,60. saniyesinin kırpımı: aynı açı, eller direksiyonda, araba dışı görünmüyor | Yeni promptla kuruldu (İ-154, İ-155), gönderilmesi bekleniyor. Son 10 kredi |
 
 Öğrenilenler: başlangıç karesinde kapı kolu varsa ve tarif "içeri girer" diyorsa model kapıyı açtırıyor; kolu kadrajdan çıkarmak
 ve "cam zaten inik, kapı kapalı kalır" yazmak gerekir. İki karenin kamera yeri çok farklıysa (dışarıdan sürücünün gözüne) model
 aradaki yolu çekmek yerine erime yapıyor; bitiş karesi, kameranın gerçekten varabileceği bir yer olmalı.
 
-### Tarif (2. deneme)
+**En önemlisi:** model, tarifte adı geçen her nesneyi sahneye sokuyor ya da oynatıyor. "Kapı kapalı kalır" deyince kapı açıldı,
+"cam inik" deyince cam hareket etti, "drone" deyince görüntüye drone girdi. Tarifte yalnızca kameranın hareketi anlatılır;
+olmaması gereken nesnenin adı hiç yazılmaz, olumsuz cümle kurulmaz.
+
+### Prompt (3. deneme, İ-154)
 
 ```text
-One single continuous FPV drone shot, real footage, one unbroken forward movement. The yellow classic car is driving at speed
-on the open road during the whole shot and its door is shut and stays shut, locked and motionless, from the first frame to the
-last. The passenger window is already rolled down: it is an empty opening with no glass. A tiny drone flies straight through
-this open window into the cabin. It moves forward smoothly and steadily: the chrome window frame grows larger, slides past all
-four edges of the picture and leaves the frame, and the camera is inside the car, above the empty black passenger seat, still
-gliding slowly forward towards the dashboard. The yellow dashboard, the black radio, the switches, the steering wheel and the
-mirror stay solid, sharp and in their real places and only come closer through perspective. The driver keeps driving calmly
-with his left hand on the steering wheel and lowers his right hand to the gear lever; his face is never shown. The road and the
-dry steppe stream past outside the windscreen, light road vibration, natural motion blur, warm late afternoon light. Audio:
-strong rushing wind that becomes a muffled cabin hum as the camera passes through the window, old air-cooled engine. No music,
-no voices, no speech, no subtitles, no text.
+SHOT: one continuous photorealistic take, vertical 9:16, natural lens, deep focus, documentary look.
+SCENE: a yellow vintage car cruises at constant speed along an empty straight road through golden steppe, warm late-afternoon
+light.
+CAMERA: a slow, perfectly smooth push-in, straight ahead on one line at one constant speed. The view starts right beside the
+car, looking in through the open side window at the steering wheel and the yellow dashboard, and glides forward through this
+opening into the cabin. The yellow frame around the view simply grows larger and passes out of the picture on all four sides.
+The view then settles above the front seat, close to the steering wheel and the dashboard.
+ACTION: only the viewpoint moves. The whole car is one solid, rigid object, exactly as in the first picture; every part keeps
+its shape, size and place. The driver sits completely still, both hands resting on the steering wheel. Only the road and the
+dry grass stream past outside.
+SOUND: rushing wind that softens into a quiet cabin hum, steady old engine. Ambient sound only.
 ```
+
+**Yedek yol (kredisiz):** 3. deneme de tutmazsa yeni klip üretilmez. Klip A'daki kapalı kapı ön katman, 2. denemenin 2,5–3,6.
+saniyeleri arasındaki iç mekân arka katman yapılır; kamera camdan bilgisayarda geçirilir.
 
 ## Kurgu
 

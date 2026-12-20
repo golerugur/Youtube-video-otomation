@@ -2511,3 +2511,76 @@ Uygulama notu (İ-147…İ-150): klip B'de ibrenin 20–125 arasında gidip geld
 baştan sona saat yönünde saniyede iki tur dönüyor (kredisiz). Bağlantı klibinin ilk denemesi (10 Flow kredisi) kapı açıldığı
 için elendi. İkinci deneme Flow'da kuruldu: başlangıç karesinde kapı kolu yok, bitiş karesi ön koltuğun üstünden konsol.
 Ekrandaki tutar 10 kredi; gönderilmedi, gönder düğmesine kullanıcı basar. Birleştirme bu klibi bekliyor.
+
+## İ-151 · 20 Aralık 2026 · Camdan giriş klibi indirildi
+
+"Flow'da gönder (→) düğmesine basıp çıkan klibi indirdiniz mi?" sorusunun altındaki yanıt düğmesinden gönderildi.
+
+> Bastım, indirdim
+
+Bağlayıcı noktalar
+
+1. Kullanıcı camdan giriş klibini (klip C, 2. deneme) gönderdiğini ve indirdiğini bildirir.
+2. Klip denetlenir; üç klip birleştirilir, geçişler ve ses ayarlanır, bitmiş video kullanıcıya gösterilir.
+
+## İ-152 · 20 Aralık 2026 · İkinci giriş klibi de olmadı
+
+Camdan giriş klibinin ikinci denemesi Flow'da bitince, tur ortasında art arda dört iletiyle gönderildi.
+
+> olmamış
+
+> incele tek seferde düzgün yap
+
+> basit bir şey bu
+
+> kapının açılmasına gerek yok
+
+Bağlayıcı noktalar
+
+1. İkinci deneme de kabul edilmedi; kapı açılmayacak.
+2. Klip incelenir, düzgün sonuç tek seferde çıkarılır.
+3. Claude'un çıkarımı: modele üçüncü kez aynı iş bırakılmaz. Kapalı kapı klip A'nın gerçek karesinden alınır, camın içi
+   önceden üretilmiş iç mekân görüntüsünden gelir; giriş hareketi bilgisayarda kurulur, kredi harcanmaz.
+
+## İ-153 · 20 Aralık 2026 · İkinci klipteki kusurlar
+
+İ-152 işlenirken, tur ortasında art arda üç iletiyle gönderildi.
+
+> cam inip kalkıyor
+
+> arabanın içinde drone var
+
+> saçmalık bunlar
+
+Bağlayıcı noktalar
+
+1. İkinci giriş klibinde cam hareket ediyor ve görüntüde bir drone beliriyor; ikisi de istenmiyor.
+2. Claude'un çıkarımı: bitmiş videoda cam baştan açık ve hareketsizdir, görüntüde drone ya da başka bir cisim görünmez.
+
+## İ-154 · 20 Aralık 2026 · Profesyonel prompt
+
+İ-153 işlenirken, tur ortasında gönderildi.
+
+> düzgün anlaşılabilir bir profesyonel prompt oluştur
+
+Bağlayıcı noktalar
+
+1. Camdan giriş için düzgün, anlaşılır ve profesyonel bir prompt yazılır.
+2. Claude'un çıkarımı: prompt Flow'da kullanılmak içindir; İngilizce yazılır, Türkçe karşılığı da verilir. İlk iki denemede
+   tarifte adı geçen nesneleri (kapı, cam, drone, el) model oynattığı için bunlar tarife yazılmaz, yalnızca kamera anlatılır.
+
+## İ-155 · 20 Aralık 2026 · Promptla videoyu oluştur
+
+İ-154 işlenirken, tur ortasında gönderildi.
+
+> onunla videoyu oluştur
+
+Bağlayıcı noktalar
+
+1. Yeni profesyonel promptla camdan giriş videosu oluşturulur.
+2. Claude'un çıkarımı: bu, Flow'da üçüncü denemenin (10 kredi) onayıdır. Claude kareleri ve promptu yerine koyar; gönder
+   düğmesine kullanıcı basar, çünkü Flow otomasyonla gönderilen videoları durduruyor.
+
+Uygulama notu (İ-151…İ-155): ikinci klip kullanıcı "indirdim" dediğinde henüz üretiliyordu; diske inmedi. Flow'da kare kare
+incelendi ve elendi. Yeni prompt yazıldı, üçüncü deneme Flow'da kuruldu (Veo 3.1 Lite, 720p, 8 sn, 9:16, x1; ekrandaki tutar
+10, hesapta kalan 10 kredi). Gönderilmedi; gönder düğmesine kullanıcı basar.
