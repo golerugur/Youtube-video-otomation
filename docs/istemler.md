@@ -2153,3 +2153,30 @@ Bağlayıcı noktalar
 
 Uygulama notu: klasör `%USERPROFILE%\OneDrive\Desktop\CLAUDE YENİ` konumunda bulundu; boş, git deposu değil.
 Masaüstünde ve OneDrive kökünde `CLAUDE.md` ya da `.claude` yok.
+
+## İ-128 · 20 Aralık 2026 · Instagram paylaşımını analiz et, benzerini üret
+
+> https://www.instagram.com/reel/DhBc3D_s9EV/?avpt=MWM3OXY4bmZxbHUxOA==  bu paylaşımı analiz et benzer bir video oluşturacağız
+
+Bağlayıcı noktalar
+
+1. Bağlantıdaki Instagram paylaşımı (reel) analiz edilir.
+2. Ardından benzer bir video oluşturulur.
+3. Claude'un çıkarımı: inceleme `watch` skill'iyle (yerel motor, çerezsiz) yapılır; kullanıcı bağlantıyı incelenmesi
+   için verdiği için geçici indirme bu isteğin parçasıdır, dosya incelemeden sonra silinir (İ-118'deki yol).
+   "Benzer" yapı, tempo ve fikir kalıbı olarak alınır; özgün görüntü, ses ve kişiler kopyalanmaz. Kredi harcayan
+   üretim model ve maliyet onayını bekler (kural 3).
+
+Uygulama notu: paylaşım `watch` skill'iyle (yerel motor, çerezsiz) oturum açmadan okundu; 30,5 sn, tek çekim, 61 kare
+incelendi, geçici dosyalar silindi. Ses dinlenmedi; altyazı yok, frekans görüntüsü konuşmadan çok şarkıya benziyor.
+Analiz ve uyarlama önerisi `referanslar/donen-ibre.md` içinde: eski bir arabada yol sakin, devir saati kıpırtısız ama
+hız ibresi vantilatör gibi (saniyede yaklaşık üç tur) dönüyor; video yolda başlayıp yolda bittiği için döngü dikişsiz.
+Öneri "Kaç basıyoruz?": 15 sn, gerçekçi, sarı klasik vosvosun içinden tek çekim; ibre dönerken bisikletli bir amca
+arabayı sollar. Ücretsiz tahmin: kare `nano_banana_2_1` 1,5 kredi, klip `seedance_2_0_mini` 720p 15 sn 15 kredi.
+Üretim yapılmadı, kredi harcanmadı. Senaryo, görünüm ve başlangıç karesi kullanıcıya soruldu.
+
+Bakiye notu: Higgsfield bakiyesi 58,12 okundu; son kayıt 167,85 idi (12 Aralık). İşlem kaydının son 25 satırında
+14–16 Aralık 2026 arasında, depo kayıtlarında geçmeyen harcamalar var: 21 "Nano Banana Pro" (42 kredi), bir "Outpaint"
+(2), bir "Nano Banana 2.1" (1,5), iki "Claude Opus 5.5" (1,23). Daha eski satırlar okunmadı; kalan yaklaşık 63 kredinin
+kaynağına bakılmadı. 8 Aralık'taki 707,85'ten bu yana hesap genelindeki net düşüş 649,73 kredidir; bu, KR-025'teki aylık
+600 kredi tavanının üstündedir. Depo kayıtlarındaki proje harcaması ise yaklaşık 74 kredidir.

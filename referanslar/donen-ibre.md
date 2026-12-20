@@ -1,0 +1,97 @@
+# Dönen ibre — referans reel analizi ve uyarlama önerisi
+
+İ-128 için hazırlandı (20 Aralık 2026). Amaç: paylaşımın yapısını ve espri kalıbını çıkarmak, aynı kalıpla yeni bir
+video üretmek. Özgün görüntü, ses ve müzik kopyalanmaz. Durum: analiz bitti; senaryo ve kare onay bekliyor, üretim yok.
+
+## Kaynak
+
+| Alan | Değer |
+|---|---|
+| Adres | `https://www.instagram.com/reel/DhBc3D_s9EV/` |
+| Yükleme | 16 Aralık 2026 |
+| Süre, biçim | 30,5 sn, dikey 1080×1920, 60 kare/sn, tek kesintisiz çekim |
+| Beğeni, yorum | 34.631 beğeni, 1.445 yorum (20 Aralık 2026'da okundu); izlenme sayısı okunamadı |
+| Açıklama | Broadway'de Megane sinyal kolu olduğunu söyleyen şakalı tek cümle, iki etiket |
+
+İnceleme yöntemi: `watch` skill'i, yerel motor, çerezsiz; saniyede iki kare (61 kare), gösterge için ayrıca saniyede
+30 kare. Altyazı yok, ses **dinlenmedi**: yarım saniyelik ses düzeyi ve frekans görüntüsü okundu. Yorumlardan yalnızca
+açıkta görünen 10 tanesi okundu. İndirilen dosya ve kareler incelemeden sonra silindi.
+
+## Ne oluyor
+
+Yağmurlu, boş bir bölünmüş yol; eski bir Renault'nun içi. Telefon elde, yolcu tarafından ön cama ve direksiyona
+bakıyor. Yüz görünmüyor; yalnızca iki kez bir el sileceğin koluna uzanıyor.
+
+| Zaman | Görüntü |
+|---|---|
+| 0–1,5 sn | Yol, gri gökyüzü, damlalı cam, ön konsolda ıslak mendil paketi. Sıradan bir yolculuk. |
+| 1,5–2,5 sn | Kamera sola kayar; aynadan sallanan tespih ve süsler önden geçer, direksiyon görünür. |
+| 2,5–6 sn | Gösterge kadrajda: **hız ibresi vantilatör gibi dönüyor.** Yanındaki devir saati 3.000'in altında, kıpırtısız. |
+| 6,5–8 sn | Yeniden yol. Araba sakince gidiyor. |
+| 8,5–12 sn | Göstergeye dönüş ve yakınlaşma: esprinin en net görüldüğü yer. |
+| 12–21 sn | Geri açılma; el silecek koluna dokunur (17 ve 19 sn), silecek camı bir kez siler. |
+| 21,5–23 sn | Üçüncü kez yol. |
+| 24–29 sn | Son kez gösterge; ibre hâlâ dönüyor. |
+| 30 sn | Yolda biter; ilk kareyle neredeyse aynı görüntü, video başa sarınca dikiş belli olmuyor. |
+
+İbre saat yönünde, saniyede yaklaşık üç tur atıyor (30 kare/sn'lik şeritte bir tur 11 kare) ve 200'ü geçip sıfırın
+altından yeniden başlıyor.
+
+Ses: baştan sona düzenli bir vuruş ve titreşimli, ezgili bir insan sesi var; konuşmadan çok şarkıya benziyor. 10–20
+sn arası daha kısık. Hangi parça olduğu ve söz geçip geçmediği bilinmiyor.
+
+## Neden tutuyor
+
+1. **Tek, sözsüz ve hemen anlaşılan saçmalık.** Açıklama gerekmez; ibreyi gören güler. İlk 2,5 saniyede görünür.
+2. **Karşıtlık.** Yol bomboş, devir saati sakin, kimse telaşlı değil; yalnızca ibre çıldırmış.
+3. **Yol ve gösterge arasında gidip gelme.** Kamera üç kez yola bakıp dönüyor; her dönüşte "hâlâ dönüyor mu" merakı
+   yenileniyor.
+4. **Kimsenin yorum yapmaması.** Yüz ve tepki yok. Açıklama bile ibreden değil, sinyal kolundan söz ediyor;
+   asıl espriyi izleyenin yazması gerekiyor. (Claude'un yorumu.)
+5. **Yorumlar ikinci perde.** Okunan on yorumun çoğu benzetme yarışı: çarkıfelek, doğalgaz saati, "devrini tamamlamış".
+6. **Gerçeklik.** Damlalı cam, sallanan süs, titreyen telefon. Parlak bir çekim olsa espri kurgu sanılırdı.
+7. **Dikişsiz döngü.** Yolda başlar, yolda biter.
+
+## Uyarlama önerisi: "Kaç basıyoruz?"
+
+15 sn, dikey, tek çekim, telefonla yolcu koltuğundan çekilmiş gibi. Araba: klasik sarı bir vosvos. Vosvosun tek büyük
+yuvarlak göstergesi bu espriye özgün videodaki panelden daha uygundur, çünkü kadrajda dikkat dağıtan başka saat yoktur.
+
+| Zaman | Görüntü | Ses |
+|---|---|---|
+| 0–2 sn | Yağmurlu köy yolu, sarı kaput, çalışan küçük silecekler. | Hava soğutmalı motor, yağmur, silecek gıcırtısı |
+| 2–3 sn | Kamera direksiyona kayar; aynadan sallanan küçük süs önden geçer. | Aynı |
+| 3–7 sn | Tek yuvarlak gösterge; ibre vantilatör gibi döner. Hafif yakınlaşma. | İbrenin hafif vızıltısı |
+| 7–11 sn | Kamera yan cama döner: **bisikletli yaşlı bir amca arabayı sakince sollar**, başıyla selam verir. | Bisiklet zili |
+| 11–14 sn | Göstergeye dönüş; ibre daha da hızlı döner. | Vızıltı artar |
+| 14–15 sn | Yola dönüş; ilk kareyle aynı görüntü, döngü kapanır. | Motor, yağmur |
+
+Özgün videodan farkı bisikletlidir: ibre 200'ü turlarken bisiklet solluyor, yani araba aslında çok yavaş. Espri
+büyür ve video kopya olmaktan çıkar.
+
+Alınmayacak olan: özgün görüntü, şarkı, arabanın markası ve amblemi, konsoldaki ürün. Müzik istenirse kullanıcı
+yayınlarken platformun kendi kütüphanesinden ekler.
+
+## Maliyet (ücretsiz tahmin, 20 Aralık 2026)
+
+| Adım | Model | Kredi |
+|---|---|---|
+| Başlangıç karesi | `nano_banana_2_1`, 9:16 | 1,5 |
+| Klip, 15 sn, sesli | `seedance_2_0_mini`, 720p, 9:16 | 15 |
+| **Toplam** | | **16,5** |
+
+10 sn'lik klip 10 kredi. Higgsfield bakiyesi 58,12.
+
+## Riskler
+
+- İbrenin hızlı ve tek yönde dönmesi video modeli için zor bir harekettir; ibre titreyebilir, çoğalabilir ya da
+  rakamlar bozulabilir. Bozulursa klip bir kez daha üretilir (15 kredi) ya da ibre FFmpeg ile kısa bir yakın plana
+  ayrıca işlenir (kredisiz).
+- Tek çekimde dört kamera hareketi fazla gelebilir; o zaman bisikletli sahnesi ayrı 5 sn'lik klip olur (5 kredi).
+
+## Açık sorular
+
+- Görünüm: gerçekçi (öneri) mi, stilize Vosvos karakteriyle mi. Esprinin gücü gerçek sanılmasında olduğu için
+  gerçekçi önerildi; KR-026'daki genel stil stilize 3B'dir.
+- Kullanıcının kendi arabasının gösterge paneli fotoğrafı gelirse kare ona göre üretilir.
+- Söz olacak mı. Olursa erkek sesi KR-030 gereği kullanıcının ses klonudur.
