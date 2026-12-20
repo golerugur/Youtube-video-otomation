@@ -2456,3 +2456,58 @@ Bağlayıcı noktalar
 Uygulama notu: klip A üretildi (10 Flow kredisi) ve Flow'da kare kare denetlendi; akış storyboard'a uyuyor, bozulma
 görülmedi. Ses dinlenmedi, dosya indirilmedi. Klip B aynı ayarlarla kuruldu (başlangıç direksiyon boşluğu, bitiş yakınlaşmış
 kadran; 10 kredi), gönderilmedi.
+
+## İ-147 · 20 Aralık 2026 · İki klip indirildi
+
+"Klip B'yi gönderip iki klibi de indirdiniz mi?" sorusunun altındaki yanıt düğmesinden gönderildi.
+
+> İkisini de indirdim
+
+Bağlayıcı noktalar
+
+1. Kullanıcı klip B'yi gönderdiğini ve iki klibi de bilgisayara indirdiğini bildirir.
+2. Klipler denetlenir, FFmpeg ile birleştirilir, geçiş ve ses ayarlanır, bitmiş video kullanıcıya gösterilir.
+
+## İ-148 · 20 Aralık 2026 · İçeri girsin, kopukluk olmasın, ibre saat gibi dönsün
+
+İndirilen klipler denetlenirken, tur ortasında gönderildi.
+
+> içeriye doğru girip sonra göstergeyi gösterse daha iyi olur . iki video arasında kopukluk var gibi. kadran saat gibi dönmeli .videoda ileri geri hareket ediyor.
+
+Bağlayıcı noktalar
+
+1. Kamera önce içeri girer, sonra göstergeyi gösterir.
+2. İki klip arasındaki kopukluk giderilir.
+3. İbre saat gibi hep aynı yönde, tam tur döner; ileri geri gitmez.
+4. Claude'un çıkarımı: storyboard'daki "kısa bulanıklıkla geçiş" (İ-145, geçiş A) yetersiz bulundu. Klip A'nın gerçek bir
+   karesinden klip B'nin ilk karesine giden bir bağlantı klibi (klip C, 8 sn, 10 Flow kredisi) kurulur; gönder düğmesine
+   kullanıcı basar. İbre yeni kredi harcanmadan, klip B'nin üzerinde bilgisayarda düzeltilir.
+
+## İ-149 · 20 Aralık 2026 · Kapı açılmayacak, açık yan camdan girilecek
+
+Kullanıcı bağlantı klibini gönderip izledikten sonra, ibre düzeltilirken tur ortasında gönderildi.
+
+> olmamış kapıyı açıp binmeyeek. araç yolda gidiyor mantık dışı. drone görüntüsü gelecek açık olan yan camdan içeri girecek.
+
+Bağlayıcı noktalar
+
+1. Bağlantı klibinin ilk denemesi kabul edilmedi: kapı açılıyor, araca biniliyor; araç giderken bu mantık dışıdır.
+2. Drone görüntüsü gelir ve açık olan yan camdan içeri girer; kapı kapalı kalır.
+
+## İ-150 · 20 Aralık 2026 · İbre hep aynı hızda dönsün
+
+İ-149'un hemen ardından, tur ortasında gönderildi.
+
+> kadran sürekli dönsün aynbı hızda . yavaş hızlı olmasına gerek yok . bozuk kadran gibi düşün . hep aynı hızda hızlı dönsün aşırı hızlı olmasına gerek yok.4
+
+Bağlayıcı noktalar
+
+1. İbre bozuk bir kadran gibi sürekli döner; hızı baştan sona aynıdır, yavaşlayıp hızlanmaz.
+2. Hızlıdır ama aşırı hızlı değildir.
+3. Claude'un çıkarımı: storyboard'daki "önce sakin, sonra giderek hızlanır" (İ-145) kalkar. Cümlenin sonundaki "4" yazım
+   hatası sayıldı. Hız yaklaşık saniyede iki tur alınır.
+
+Uygulama notu (İ-147…İ-150): klip B'de ibrenin 20–125 arasında gidip geldiği görüldü; kadran bilgisayarda düzeltildi, ibre
+baştan sona saat yönünde saniyede iki tur dönüyor (kredisiz). Bağlantı klibinin ilk denemesi (10 Flow kredisi) kapı açıldığı
+için elendi. İkinci deneme Flow'da kuruldu: başlangıç karesinde kapı kolu yok, bitiş karesi ön koltuğun üstünden konsol.
+Ekrandaki tutar 10 kredi; gönderilmedi, gönder düğmesine kullanıcı basar. Birleştirme bu klibi bekliyor.

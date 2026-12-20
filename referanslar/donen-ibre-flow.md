@@ -123,8 +123,11 @@ yakınlaşma. İki karar kullanıcıya soruldu:
 **Karar (İ-145):** geçiş A, final A. Klip A 20 Aralık 2026, 18.03'te Flow'da kuruldu (Veo 3.1 Lite, 720p, 8 sn, 9:16, x1,
 ekrandaki tutar 10 kredi), kullanıcı gönderdi (İ-146); üretim iki
 dakikadan kısa sürdü. Flow'da on altı kareyle denetlendi: araba, port bagaj ve plaka bozulmuyor, drone 3,7. saniyede açık sağ
-cama varıyor, sonrası neredeyse sabit. Kurguda klip A yaklaşık 4,5–5. saniyede kesilir. Klip B aynı ayarlarla kuruldu,
-kullanıcının göndermesini bekliyor. Aşağıdaki iki tarif bu karara göredir.
+cama varıyor, sonrası neredeyse sabit. Klip B aynı ayarlarla kuruldu, kullanıcı gönderdi ve iki klibi indirdi (İ-147). Aşağıdaki
+iki tarif bu karara göredir.
+
+**Değişen karar (İ-148…İ-150):** kısa bulanıklıkla geçiş kopuk bulundu; kamera açık yan camdan gerçekten içeri girer, kapı hiç
+açılmaz. İbre de sakin başlayıp hızlanmaz: bozuk kadran gibi baştan sona aynı hızda, saat yönünde döner.
 
 ## Klip A tarifi (başlangıç plakalı drone, bitiş sağ cam, 8 sn)
 
@@ -157,11 +160,43 @@ late afternoon light. Audio: muffled cabin hum with small rattles, then a soft w
 No music, no voices, no speech, no subtitles, no text overlays.
 ```
 
+## Klip B'nin denetimi ve ibre düzeltmesi
+
+Kadran direksiyonun tam arkasında, konsol ve yol sabit; kusur, ibrenin tam tur atmayıp 20 ile 125 arasında gidip gelmesi
+(İ-148). Yeni klip üretilmedi: kadranın yeri kare kare izlendi, karelerin zaman ortancasından ibresiz temiz kadran çıkarıldı,
+üstüne saat yönünde sabit hızla (saniyede iki tur; İ-150) dönen ibre hareket bulanıklığıyla çizildi. Araç: FFmpeg ve Blender'ın
+kendi Python'u (numpy onda hazır). Kredi harcanmadı.
+
+## Klip C: camdan içeri giriş (bağlantı klibi)
+
+| Deneme | Başlangıç | Bitiş | Sonuç |
+|---|---|---|---|
+| 1 | Klip A'nın 100. karesi (kapı kolu görünüyor) | Klip B'nin ilk karesi | Elendi (İ-149): bir el kapıyı açıyor, 4,8. saniyede iki görüntü üst üste eriyor. 10 kredi |
+| 2 | Aynı karenin cama yakın kırpımı, kapı kolu yok | 1. denemenin 4,10. saniyesi: ön koltuğun üstünden konsol, kapı görünmüyor | Kuruldu, gönderilmesi bekleniyor. 10 kredi |
+
+Öğrenilenler: başlangıç karesinde kapı kolu varsa ve tarif "içeri girer" diyorsa model kapıyı açtırıyor; kolu kadrajdan çıkarmak
+ve "cam zaten inik, kapı kapalı kalır" yazmak gerekir. İki karenin kamera yeri çok farklıysa (dışarıdan sürücünün gözüne) model
+aradaki yolu çekmek yerine erime yapıyor; bitiş karesi, kameranın gerçekten varabileceği bir yer olmalı.
+
+### Tarif (2. deneme)
+
+```text
+One single continuous FPV drone shot, real footage, one unbroken forward movement. The yellow classic car is driving at speed
+on the open road during the whole shot and its door is shut and stays shut, locked and motionless, from the first frame to the
+last. The passenger window is already rolled down: it is an empty opening with no glass. A tiny drone flies straight through
+this open window into the cabin. It moves forward smoothly and steadily: the chrome window frame grows larger, slides past all
+four edges of the picture and leaves the frame, and the camera is inside the car, above the empty black passenger seat, still
+gliding slowly forward towards the dashboard. The yellow dashboard, the black radio, the switches, the steering wheel and the
+mirror stay solid, sharp and in their real places and only come closer through perspective. The driver keeps driving calmly
+with his left hand on the steering wheel and lowers his right hand to the gear lever; his face is never shown. The road and the
+dry steppe stream past outside the windscreen, light road vibration, natural motion blur, warm late afternoon light. Audio:
+strong rushing wind that becomes a muffled cabin hum as the camera passes through the window, old air-cooled engine. No music,
+no voices, no speech, no subtitles, no text.
+```
+
 ## Kurgu
 
-Klip A, cam kadrajı doldurunca kısa bir hareket bulanıklığı ve büyümeyle klip B'ye bağlanır (yaklaşık 16 sn); parlaklık ve
-renk farkı eşitlenir. Rüzgâr geçişte kesilir, kabin uğultusuna 0,3 sn çapraz geçilir. Sonra FFmpeg ile ses dengesi (−14 LUFS), 1080×1920, 30 kare/sn. Veo tarif
-yasaklasa da konuşma ekleyebiliyor; ses frekans görüntüsüyle denetlenir, konuşma varsa o aralık kesilir.
-
-İbre bozuk çıkarsa klip yenilenmez; ibre `kadran-ibresiz.svg` çizimine göre FFmpeg ile işlenir (kredisiz). Ters yöne
-dönüş de istenirse aynı yolla eklenir.
+Sıra: klip A (drone, cama varış) → klip C (camdan içeri) → klip B (kadran). A'dan C'ye aynı kareden, C'nin başlangıç kırpımına
+kadar kesintisiz yakınlaşarak geçilir; C'den B'ye kadrana doğru hızlı yakınlaşmayla, kadranın yeri ve boyu iki yanda eşlenerek
+geçilir. Parlaklık ve renk eşitlenir; rüzgâr cam geçişinde kabin uğultusuna döner. Sonra FFmpeg ile ses dengesi (−14 LUFS) ve
+1080×1920. Veo tarif yasaklasa da konuşma ekleyebiliyor; ses frekans görüntüsüyle denetlenir, konuşma varsa o aralık kesilir.
