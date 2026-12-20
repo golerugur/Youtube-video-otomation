@@ -2614,3 +2614,36 @@ Uygulama notu: üç klip bilgisayarda birleştirildi, kredi harcanmadı. Bitmiş
 (`%USERPROFILE%\Videos\video-otomasyon\kac-basiyoruz\kurgu\kac-basiyoruz-1080.mp4`). Drone cama yanaşır, cam çerçevesi kadrajdan
 çıkar, kamera içeri süzülür, hızla sürücünün gözüne dönüp kadranda kalır; ibre saat yönünde saniyede iki tur döner. Geçişler kare
 kare, ses düzey ve frekans ölçümüyle denetlendi; ses kulakla dinlenmedi. Video kullanıcıya gönderildi, onayı soruldu.
+
+## İ-158 · 20 Aralık 2026 · Geçiş gerçekçi olsun, ibre referanstaki gibi dönsün
+
+Bitmiş video gönderildikten sonra yazıldı. Rapordaki soru: "Video böyle uygun mu?"
+
+> 4. saniye arasında geçişte direksiyon bir yamuk duruyor ve geçiş çok yapay dönüş. Onu daha ultra realistik bir şekilde dönüştür. Geçişler kesintisiz birbiriyle orantılı. olsun. Kadran kısmını orijinal gibi göster. Yapay bir şekilde olmasın. İlk verdiğim referans videodaki gibi dönsün. Onu ayarla
+
+Bağlayıcı noktalar
+
+1. Video bu hâliyle onaylanmadı. Geçişte direksiyon yamuk görünüyor ve dönüş yapay; geçiş ultra gerçekçi hâle getirilir.
+2. Geçişler kesintisiz ve birbiriyle orantılı olur.
+3. Kadran özgün (gerçek) görünür, yapay durmaz; ibre ilk gönderilen referans videodaki (İ-128) gibi döner.
+
+## İ-159 · 20 Aralık 2026 · Kadran karelerini indirme izni
+
+Soru formundan gönderildi. Soru: "Geçişteki dönüşü tamamen kaldırıyorum: kamera camdan girip aynı çizgide, referans
+videodaki gibi yolcu tarafından kadrana yaklaşacak. Bunun için Flow'da ürettiğim kadran karelerini İndirilenler
+klasörünüze indireyim mi? En çok 3 resim (JPG/PNG, kadran-yakin 1–3), kaynak flow.google.com'daki projeniz, her biri
+yaklaşık 1–3 MB, 0 kredi."
+
+> Evet, indir (Recommended)
+
+Bağlayıcı noktalar
+
+1. Flow'da üretilen en çok üç kadran karesi indirilir (kural 6 izni); kredi harcanmaz.
+2. Claude'un çıkarımı: soru yeni kamera yolunu da anlatıyordu; sürücünün gözüne dönüş kalkar, kamera camdan girdiği
+   çizgide yolcu tarafından kadrana yaklaşır. Bitmiş video yine kullanıcının onayına sunulur.
+
+Uygulama notu (İ-158, İ-159): Flow'da iki kadran karesi üretildi (Nano Banana 3, 0 kredi) ve indirildi (2K JPG, 683 ve 622 KB);
+izin verilen üçüncü kare gerekmedi. Sürücünün gözüne dönüş kaldırıldı: kamera camdan girdiği çizgide kadrana yaklaşıyor. İbre
+gerçek görünümlü kadranın üstünde, saat yönünde, sabit hızda (saniyede 2,65 tur; referans reel'de ölçülen yaklaşık 2,75) dönüyor. 2. sürüm
+`kurgu\kac-basiyoruz-2-1080.mp4` olarak yazıldı (16,42 sn, 1080×1920, −14,0 LUFS), 1. sürüm silinmedi. Geçişler kare kare ve hız
+ölçümüyle denetlendi; ses kulakla dinlenmedi. Video kullanıcıya gönderildi, onayı soruldu.

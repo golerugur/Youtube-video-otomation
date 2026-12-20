@@ -202,9 +202,24 @@ SOUND: rushing wind that softens into a quiet cabin hum, steady old engine. Ambi
 **Yedek yol (kredisiz; gerek kalmadı):** 3. deneme de tutmazsa yeni klip üretilmez. Klip A'daki kapalı kapı ön katman, 2. denemenin 2,5–3,6.
 saniyeleri arasındaki iç mekân arka katman yapılır; kamera camdan bilgisayarda geçirilir.
 
-## Kurgu (20 Aralık 2026, kredisiz)
+## Yakın kadran kareleri (İ-158, İ-159; Nano Banana 3, 0 kredi)
 
-Bitmiş video: `%USERPROFILE%\Videos\video-otomasyon\kac-basiyoruz\kurgu\kac-basiyoruz-1080.mp4` (16,42 sn, 1080×1920, 24 kare/sn,
+Sürücünün gözüne dönüş yerine, klip C'nin son karesi (86) iki adımda büyütülüp aynı kompozisyonla yeniden üretildi.
+Kırpım referans verilir, "kompozisyon kilitli" denir; model yalnızca netliği ve malzemeyi ekler.
+
+| Dosya (`kurgu\yakin\`) | Kaynak | Sonuç |
+|---|---|---|
+| `n1-2k.jpg` | Klip C'nin 86. karesinden 2,4 kat kırpım + düz açılı kadran karesi | Kırpımla fark 0,43 piksel (720 ölçeğinde) |
+| `n2-2k.jpg` | `n1` karesinden 2 kat kırpım; "ibreyi ve kuyruğunu kaldır" | `n1` ile fark 0,07 piksel; kadran boş, ibre kurguda çizilir |
+
+Birinci tarifin özü: "Image 1 is a soft, low-resolution frame from a real phone video… Re-create exactly this same photograph in
+full sharpness… COMPOSITION LOCKED: identical framing, camera position, lens and perspective; every object keeps the same
+position, size, outline and tilt". İkincisinin özü: "Edit this real photograph. Keep the photo exactly as it is… Change only the
+printed face inside the round speedometer. 1) Remove the long pale pointer and its short tail completely".
+
+## Kurgu, 1. sürüm (20 Aralık 2026; onaylanmadı, İ-158)
+
+Video: `%USERPROFILE%\Videos\video-otomasyon\kac-basiyoruz\kurgu\kac-basiyoruz-1080.mp4` (16,42 sn, 1080×1920, 24 kare/sn,
 H.264, AAC; −14,0 LUFS, tepe −1,5 dBTP). Betikler aynı klasörde `betik\` altında.
 
 | Zaman | Görüntü | Kaynak |
@@ -221,3 +236,25 @@ kısıldı. Frekans görüntüsünde konuşma ve müzik yok; ses kulakla dinlenm
 Öğrenilenler: iki klibi bağlarken düz çapraz geçiş, kenarlar üst üste gelmediğinde çift görüntü verir; hareket eden kenarı ayrı
 katman yapıp kaydırmak bunu önler. FFmpeg'in `amix` zinciri bu dosyada ikinci ve üçüncü sesi düşürdü; ses numpy ile karıştırıldı,
 sonuç yarım saniyelik düzey dökümüyle denetlendi.
+
+## Kurgu, 2. sürüm (20 Aralık 2026, kredisiz; İ-158, İ-159)
+
+Video: `%USERPROFILE%\Videos\video-otomasyon\kac-basiyoruz\kurgu\kac-basiyoruz-2-1080.mp4` (16,42 sn, 1080×1920, 24 kare/sn;
+−14,0 LUFS, tepe −1,5 dB). 1. sürüm silinmedi. Betikler `betik\surum-2\` altında.
+
+| Zaman | Görüntü | Kaynak |
+|---|---|---|
+| 0–5,8 sn | Drone gelir, açık yan camdan girer | 1. sürümle aynı (klip A, A–C geçişi) |
+| 5,8–8,4 sn | Kamera içeride ilerlemeyi sürdürür, kadran belirginleşir | Klip C; 8. saniyeden sonra `n1` ve `n2` kareleri üstüne biner |
+| 8,4–10,9 sn | Aynı çizgide kadrana yaklaşır, yumuşakça durur | `n1`, `n2`; camın dışı klip C'nin yol görüntüsüyle akar |
+| 10,9–16,4 sn | Kadran, yolcu tarafından, elde çekim; ibre döner | `n2` üzerine çizilen ibre |
+
+- **Dönüş yok.** Sürücünün gözüne geçiş kalktı; klip B'nin görüntüsü artık kullanılmıyor, yalnızca sesi duruyor.
+- **İbre:** saniyede 2,65 tur, baştan sona aynı hızda, saat yönünde. Referans reel'de ölçülen hız yaklaşık aynıdır. Kadranın
+  eğimine göre çizilir, göbeğin altından ve direksiyonun arkasından geçer.
+- **Denetim:** yaklaşma hızı kareden kareye en çok 0,14 puan değişiyor (sıçrama yok); siyah ya da donmuş kare yok; el titremesi
+  kare başına ortalama 1,1–1,5 piksel. Ses kulakla dinlenmedi.
+
+Öğrenilenler: farklı açıdan iki görüntüyü bükerek bağlamak yapay durur; aynı açıda, daha ayrıntılı bir kareye yaklaşmak gerçekçi
+kalır. Üst üste binen iki görüntüde yakındaki nesneler (el, direksiyon) konsoldan farklı kayar; her pikselin hareketi ayrı
+ölçülmezse el çift görünür.

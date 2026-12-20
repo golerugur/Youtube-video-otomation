@@ -60,7 +60,8 @@ Flow'da, ücretsiz (İ-134); tarifler ve adımlar `referanslar/donen-ibre-flow.m
 
 **Sonradan değişenler (geçerli olan budur):** konsola vuruş ve ibrenin durması yok (İ-145); kamera açık yan camdan kesintisiz girer,
 kapı hep kapalıdır (İ-148, İ-149); ibre baştan sona aynı hızda, saat yönünde döner (İ-150). İki klip yerine üç klip kullanıldı.
-Gerçekleşen zaman çizelgesi `referanslar/donen-ibre-flow.md`, "Kurgu" bölümündedir.
+Sürücünün gözüne dönüş de kalktı: kamera camdan girdiği çizgide, yolcu tarafından kadrana yaklaşır (İ-158, İ-159).
+Gerçekleşen zaman çizelgesi `referanslar/donen-ibre-flow.md`, "Kurgu, 2. sürüm" bölümündedir.
 
 **Tek cümle:** Görkemli bir otomobil reklamı gibi başlar; kamera camdan içeri dalınca hız ibresinin vantilatör gibi
 döndüğü görülür.
