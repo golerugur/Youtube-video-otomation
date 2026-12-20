@@ -2312,3 +2312,19 @@ Bağlayıcı noktalar
 
 Uygulama notu: Flow yeniden açıldı; "Google Flow ile oluştur" düğmesi yine Google giriş sayfasına yönlendirdi, yani oturum
 kapalı. Girişi kullanıcı yapar; kare üretimi bunu bekliyor.
+
+## İ-137 · 20 Aralık 2026 · Kullanıcının Chrome'u
+
+"Google oturumunu tarayıcı bölmesinde açtınız mı?" sorusunun altındaki yanıt düğmesinden gönderildi.
+
+> Chrome'umu kullan
+
+Bağlayıcı noktalar
+
+1. Flow işi uygulamanın tarayıcısında değil, kullanıcının kendi Chrome'unda (Claude in Chrome uzantısı) yürütülür.
+2. Claude'un çıkarımı: orada açık olan Google oturumu kullanılır; oturum kapatılmaz, hesap ayarlarına ve kullanıcının
+   var olan Flow projelerine dokunulmaz. Videoda gönder düğmesine yine kullanıcı basar. Satın alma yapılmaz.
+
+Uygulama notu: Claude in Chrome uzantısı bağlı değil. Chrome açık, ama varsayılan profilinde uzantı kurulu görünmüyor; bu
+yüzden Flow'a Chrome'dan ulaşılamadı. Uzantıyı kurmak ve Claude hesabıyla oturum açmak kullanıcının işlemidir; mağaza
+bağlantısı verildi. Kare üretilmedi, kredi harcanmadı.
