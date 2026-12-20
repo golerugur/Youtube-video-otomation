@@ -81,7 +81,7 @@ herkesin eski arabada yaptığı gibi. İbre durur, izleyen "düzeldi" der, ibre
 - Kredi tek denemeye yetiyor (İ-135): deneme payı ücretsiz kare aşamasında kullanılır, klip yenilemeye güvenilmez.
 
 **Gerçekçilik kuralları.** Belgesel gibi: doğal renk, hafif toz ve pus, küçük sarsıntı, derin renk düzeltmesi yok.
-Sürücünün yüzü görünmez; yalnızca eli ve kolu. Marka, amblem, yazı ve okunur plaka yok.
+Sürücünün yüzü görünmez; yalnızca eli. Marka, amblem ve yazı yok. Arka plaka arabanın kendi plakasıdır ve görünür (İ-141).
 
 **Kadran.** Siyah, beyaz rakamlı (20–160), ince beyaz ibreli (İ-130 görseli). Arabanın kendi kadranı açık renkli;
 siyah kadran bilinçli bir tercihtir, çünkü beyaz ibre telefonda da seçilir. Satıcının filigranı taşınmasın diye

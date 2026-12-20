@@ -2328,3 +2328,98 @@ Bağlayıcı noktalar
 Uygulama notu: Claude in Chrome uzantısı bağlı değil. Chrome açık, ama varsayılan profilinde uzantı kurulu görünmüyor; bu
 yüzden Flow'a Chrome'dan ulaşılamadı. Uzantıyı kurmak ve Claude hesabıyla oturum açmak kullanıcının işlemidir; mağaza
 bağlantısı verildi. Kare üretilmedi, kredi harcanmadı.
+
+## İ-138 · 20 Aralık 2026 · Uzantı kuruldu, devam
+
+"Claude uzantısını Chrome'a kurup oturum açtınız mı?" sorusunun altındaki yanıt düğmesinden gönderildi.
+
+> Kurdum, devam et
+
+Bağlayıcı noktalar
+
+1. Kullanıcı Claude uzantısını Chrome'a kurduğunu bildirir.
+2. Flow işi Chrome'dan sürdürülür: önce D-1 ve D-2 kareleri ücretsiz üretilir.
+
+## İ-139 · 20 Aralık 2026 · Araba yolda gidiyor olacak
+
+İkinci drone karesi hazırlanırken, tur ortasında gönderildi.
+
+> yolda gidiyor olacak
+
+Bağlayıcı noktalar
+
+1. Araba yolda, giderken görünür.
+2. Claude'un çıkarımı: ilk drone karesinde araba yola çapraz duruyor ve orta çizgiyi aşıyordu. Araba sağ şeride paralel,
+   tekerlekleri dönerken ve asfalt hareket bulanıklığıyla yeniden üretilir.
+
+## İ-140 · 20 Aralık 2026 · İlk videoyu referans al
+
+İkinci drone karesi denetlenirken, tur ortasında gönderildi.
+
+> ilk videoyu referans al
+
+Bağlayıcı noktalar
+
+1. Yeni video için ilk video referans alınır.
+2. Claude'un çıkarımı: "ilk video", projede ilk gönderilen Instagram reel'idir (İ-128): araba yolda giderken içeriden
+   çekilmiş, hız ibresi dönen sahne. Yapısı, çekim açısı ve doğallığı esas alınır; özgün görüntü, ses ve marka
+   kopyalanmaz. Başka bir video kastedildiyse klipler gönderilmeden önce düzeltilir.
+
+## İ-141 · 20 Aralık 2026 · Plaka görünsün
+
+Kadran karesi hazırlanırken, tur ortasında gönderildi.
+
+> plaka gözüksün 35al0379
+
+Bağlayıcı noktalar
+
+1. Arabanın plakası videoda görünür ve bu numarayı taşır (İ-054'teki plaka).
+2. Claude'un çıkarımı: "okunur plaka yok" kuralı bu video için kalkar. Plaka drone karesine arkada eklenir. Depo herkese
+   açık olduğu için numara, istem kaydı dışındaki dosyalara yazılmaz.
+
+Uygulama notu (İ-138…İ-141): Flow kullanıcının Chrome'unda açıldı, oturum açıktı; yeni proje açıldı, var olan projelere
+dokunulmadı. Medya klasörüne bu oturum için izin alındı ve altı referans Flow'a yüklendi. Nano Banana 3 ile altı kare
+üretildi, bir üretim Flow tarafında başarısız oldu; hepsi 0 kredi. Seçilenler: plakalı drone karesi ve kadranın yakın çekimi
+(elenenler ve nedenleri `referanslar/donen-ibre-flow.md` içinde). Klip A, Veo 3.1 Lite 720p 8 sn 9:16 x1 olarak iki kareyle
+kuruldu; ekrandaki tutar 10 kredi. Gönderilmedi; gönder düğmesine kullanıcı basar.
+
+## İ-142 · 20 Aralık 2026 · Kadran direksiyonun arkasında
+
+Klip A hazırken, tur ortasında gönderildi.
+
+> kadran direksiyonun arkasında ona özen göster sağa sola kaydırma
+
+Bağlayıcı noktalar
+
+1. Kadran gerçekte olduğu gibi direksiyonun tam arkasında görünür; sağa ya da sola kaydırılmaz.
+2. Claude'un çıkarımı: direksiyonu sola iten yakın çekim karesi bırakılır; kadran direksiyonun içinden, onun ekseninde
+   görünecek şekilde yeniden üretilir. Klip A bu kare hazır olmadan gönderilmez.
+
+## İ-143 · 20 Aralık 2026 · Ön kısım net olsun, değişmesin
+
+İ-142'nin hemen ardından, tur ortasında gönderildi.
+
+> ön kısım net olsun değiştirme
+
+Bağlayıcı noktalar
+
+1. Arabanın ön kısmı (ön konsol) net görünür ve gerçeğinden farklılaştırılmaz.
+2. Claude'un çıkarımı: teyp, anahtarlar, flaşör, yakıt göstergesi ve ızgaralar gerçek fotoğraftaki yerinde ve biçiminde
+   kalır; karede bulanıklık olmaz.
+
+## İ-144 · 20 Aralık 2026 · Direksiyon boşluğundan, video çekiliyormuş gibi; storyboard
+
+Kadran karesi düzeltilirken, tur ortasında gönderildi.
+
+> direksiyon boşluğundan gözüküyormuş yada video çekiliyormuş gibi göster. storyboard oluştur birlikte karar verelim
+
+Bağlayıcı noktalar
+
+1. Kadran, direksiyonun boşluğundan görünüyormuş ya da biri video çekiyormuş gibi gösterilir.
+2. Storyboard hazırlanır; nasıl çekileceğine birlikte karar verilir.
+3. Claude'un çıkarımı: storyboard onaylanmadan klip gönderilmez. Storyboard kareleri Flow'da ücretsiz üretilir.
+
+Uygulama notu (İ-142…İ-144): önceki yakın çekim karesi bırakıldı, hazırlanan klip A istemi gönderilmeden temizlendi. Flow'da
+dört kare daha üretildi (0 kredi; biri ilk denemede Flow'da başarısız oldu): direksiyon boşluğundan kadran, sağ camdan giriş,
+yakınlaşmış dönen ibre, konsola vuruş. Storyboard depo dışında hazırlandı ve gönderildi; geçiş ve final kararı kullanıcıya
+soruldu. Klip üretilmedi, Flow kredisi harcanmadı.
