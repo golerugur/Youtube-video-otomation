@@ -60,9 +60,9 @@ kendi verdiği adlardır.
 | D-2, büyük kadran | Car speedometer on dashboard | Elendi: gösterge konsola göre dev gibi, gerçekçi değil |
 | D-2, yakın çekim | Car interior speedometer view | Elendi (İ-142): direksiyon sola kaymış, teyp yok |
 | **İç, direksiyon boşluğu** | **Filming speedometer from steering…** | **Kullanılıyor.** Kadran direksiyonun tam arkasında, konsol asıl hâliyle net (İ-142…İ-144); ilk deneme Flow'da başarısız, ikincisi oldu |
-| **Sağ cam** | (en yeni ikinci kare) | **Kullanılıyor.** Drone açık sağ cama yanaşmış, içeride sürücü ve konsol |
-| **İbre, yakınlaşmış** | (en yeni üçüncü kare) | **Kullanılıyor.** Aynı açı, kadran karenin yaklaşık üçte biri |
-| Konsola vuruş | (en yeni kare) | Storyboard'da seçenek; el kadranın kenarına değiyor |
+| **Sağ cam** | **Drone flying into car wi…** | **Kullanılıyor.** Drone açık sağ cama yanaşmış, içeride sürücü ve konsol |
+| **İbre, yakınlaşmış** | **Speedometer needle s…** | **Kullanılıyor.** Aynı açı, kadran karenin yaklaşık üçte biri |
+| Konsola vuruş | Hand knocking on car d… | Kullanılmıyor (İ-145, final A); el kadranın kenarına değiyordu |
 
 Öğrenilenler: "gösterge büyük olsun" denince model göstergeyi büyütüyor, kamerayı yaklaştırmıyor; "yeniden kadrajlama,
 hiçbir nesnenin boyu değişmez" ve karede **olmayacakların** listesi (koltuk, tavan, ayna, bacak) düzeltti. Arabanın yola
@@ -91,25 +91,25 @@ car body. No other vehicles. No text, no logos, no badges, blank licence plate, 
 Plaka ikinci adımda, yalnızca bu kare referans verilerek ve "tek değişiklik plaka, kalanı aynı" denerek eklendi. Numara
 depoda tekrar yazılmaz (İ-054, İ-141).
 
-## D-2 tarifi (yakın çekim; referans: geniş D-2 ve `kadran-temiz.png`)
+## İç kare tarifi (direksiyon boşluğu; referans: geniş D-2, `ic-1-elsiz`, `ic-3-torpido`, `kadran-temiz`)
 
 ```text
-Tight vertical close-up photograph of the same car interior as the first reference image, as if the camera zoomed in three
-times with a longer lens on the small area around the speedometer. This is a re-framing, not a redesign: every object keeps
-its true size relative to its neighbours. The round speedometer is the same height as the ribbed yellow grilles beside it
-and clearly smaller than the height of the yellow dashboard panel; do not enlarge the gauge itself, only the framing is
-tighter. What the frame contains, from top to bottom: upper third, the lower part of the windscreen with the straight empty
-asphalt road, dashed centre line and dry golden steppe, slight motion blur, warm low sun, and the black wiper; middle, the
-top edge of the yellow metal dashboard; centre and lower part, the dashboard panel with the round speedometer in the centre
-of the frame, about forty percent of the frame width, seen almost straight on, the ribbed grille and small square chrome
-fuel gauge to its right, the ribbed grille to its left; bottom, the lower edge of the dashboard in shadow. The thin black
-steering wheel rim curves through the left side of the frame between the camera and the dashboard without covering the dial,
-and the driver's fingers rest on it at the upper left edge. NOT in the frame: no seats, no roof, no mirror, no legs, no
-door. The dial of the speedometer is exactly the second reference image: black face, white numbers 20 40 60 80 100 120 140
-160, one thin white needle, chrome bezel, clean glass with a faint reflection; sharp and readable. Real worn yellow paint,
-dust, small scratches, natural documentary light and colours as in the first image, slight sensor noise, not CGI. No logos,
-no emblem, no other text, no watermark.
+Ultra-realistic vertical frame from a casual phone video filmed inside the driving yellow classic car of the first
+reference image. The person filming holds the phone right behind the steering wheel, slightly above its hub, and films the
+speedometer through the open gap of the steering wheel. COMPOSITION: the steering wheel is in the foreground, seen from the
+front and centred in the frame: its thin black rim runs near the left and right edges of the frame and arcs across above the
+speedometer; the horizontal chrome spokes, the chrome half-ring and the plain round hub without any emblem are in the lower
+part of the frame. Exactly behind the steering wheel, on its axis, in the centre of the open upper gap between rim and
+spokes, sits the round speedometer, as in the real car; it is not shifted to the left or to the right, it is completely
+visible through the gap and no rim, spoke or finger covers it. The speedometer keeps its true size relative to the
+dashboard. THE FRONT OF THE CAR IS UNCHANGED AND SHARP: the same real painted yellow metal dashboard as in the second and
+third reference images, with the ribbed grilles on both sides, the small square chrome fuel gauge, the black car radio, the
+toggle switches and the red hazard switch. The dial is exactly the fourth reference image. Deep focus, natural colours,
+slight sensor noise, not CGI. No phone visible, no other cars, no logos, no other text, no watermark.
 ```
+
+Yakınlaşmış ibre karesi yalnızca bu kareden üretildi ("aynı yerden iki kat yakınlaşma, sağa sola kaymaz, tek değişiklik
+dönen ibre"). Sağ cam karesi plakalı drone karesi, `dis-6-kapi-portbagaj` ve geniş D-2 ile üretildi.
 
 ## Storyboard (İ-144, 20 Aralık 2026)
 
@@ -120,44 +120,44 @@ yakınlaşma. İki karar kullanıcıya soruldu:
 - **Geçiş:** A) drone cama kadar gelir, kısa hareket bulanıklığıyla içeri geçilir (öneri); B) kesintisiz dalış.
 - **Final:** A) yalnızca ibre (öneri); B) konsola vurulur, ibre durur, daha hızlı döner.
 
-Karar gelene kadar klip gönderilmez. Aşağıdaki iki klip tarifi ilk plana aittir, karardan sonra yeniden yazılır.
+**Karar (İ-145):** geçiş A, final A. Klip A 20 Aralık 2026, 18.03'te Flow'da kuruldu (Veo 3.1 Lite, 720p, 8 sn, 9:16, x1,
+ekrandaki tutar 10 kredi), kullanıcının göndermesini bekliyor; klip B, A gönderilince kurulur. Aşağıdaki iki tarif bu karara göredir.
 
-## Klip A tarifi (başlangıç D-1 plakalı, bitiş D-2 yakın çekim, 8 sn)
+## Klip A tarifi (başlangıç plakalı drone, bitiş sağ cam, 8 sn)
 
 ```text
 One single continuous FPV drone shot, real footage, no cuts and no fades. The yellow classic car drives straight ahead at a
 steady speed in the right lane of the empty steppe road during the whole shot: its wheels spin, the asphalt and the dashed
-lines stream backwards under it, thin dust trails behind. The small drone follows close behind the car, then descends to
-door height and glides forward along the right side of the car, turns towards the open passenger window, flies smoothly
-through the window opening above the passenger seat into the cabin, slows down and gently settles in front of the yellow
-dashboard, framing the round black speedometer while the road keeps moving outside the windscreen. The car keeps exactly the
-same shape, yellow paint, roof rack, wheels and licence plate; nothing morphs, melts or duplicates; there is only one car.
-The driver sits calmly with a hand on the steering wheel. Natural late afternoon light, real motion blur, light camera
-vibration, documentary look. Audio: wind and an old air-cooled engine outside; when the camera enters the window the wind
-drops and turns into a muffled cabin hum with small rattles. No music, no voices, no speech, no subtitles, no text overlays.
+lines stream backwards under it, thin dust trails behind. For the first three seconds the small drone follows behind the
+car at the same speed, then it descends smoothly to window height, glides forward along the right side of the car and comes
+very close to the right front door, until the wide open passenger window fills the frame and we look into the cabin with
+the driver, the steering wheel and the yellow dashboard; the drone is still moving gently towards the opening at the end.
+The car keeps exactly the same shape, yellow paint, roof rack, wheels and licence plate; nothing morphs, melts or
+duplicates; there is only one car. The window is open, no glass. The driver sits calmly with a hand on the steering wheel
+and does not look at the camera. Natural late afternoon light, real motion blur, light camera vibration, documentary look.
+Audio: wind and an old air-cooled engine, louder as the camera gets closer. No music, no voices, no speech, no subtitles, no
+text overlays.
 ```
 
-## Klip B tarifi (başlangıç klip A'nın son karesi, 8 sn)
-
-Klip A'da ibre 45 civarında sakin durur; delirmesi klip B'nin ilk saniyesinde başlar.
+## Klip B tarifi (başlangıç direksiyon boşluğu, bitiş yakınlaşmış kadran, 8 sn)
 
 ```text
-One single continuous shot inside the moving car, real footage, no cuts. The camera is locked and keeps exactly the same
-framing the whole time; only a very slight engine vibration. The road and the dry steppe keep streaming past outside the
-windscreen. The speedometer is broken: for the first second its thin white needle trembles near 45, then it suddenly starts
-to spin clockwise round and round the whole dial without stopping, about three turns per second, like a small fan. Only the
-needle moves: the dial, the numbers, the chrome bezel, the yellow dashboard, the fuel gauge and the steering wheel stay
-still, sharp and unchanged. After about four seconds the driver's hand leaves the steering wheel and knocks twice on top of
-the yellow dashboard, above the gauge, never covering the dial, then goes back to the wheel. At the knocks the needle stops
-dead for one second, then spins again, even faster. Natural light. Audio: muffled cabin hum, a soft whirring from the gauge,
-two knocks on metal, a moment of quiet, then the whirring returns louder. No music, no voices, no speech, no subtitles, no
-text overlays.
+One single continuous phone video shot inside the moving car, real footage, no cuts. The camera looks through the open gap
+of the steering wheel at the round speedometer exactly behind it. The camera never pans or slides to the left or right; it
+only zooms in slowly and straight towards the speedometer, with a tiny natural road vibration. The straight road and the
+dry steppe keep streaming towards the car outside the windscreen. For the first two seconds everything is normal and the
+thin white needle rests near 45. Then the needle suddenly goes crazy: it spins clockwise round and round the whole dial
+without stopping, like a fan, about three turns per second, and gets even faster until the end. Only the needle moves: the
+dial, the white numbers, the chrome bezel, the yellow dashboard, the fuel gauge, the radio and the steering wheel stay
+still, sharp and unchanged. The driver's left hand rests calmly on the rim; no other hand appears and nobody reacts. Natural
+late afternoon light. Audio: muffled cabin hum with small rattles, then a soft whirring from the gauge that rises in pitch.
+No music, no voices, no speech, no subtitles, no text overlays.
 ```
 
 ## Kurgu
 
-A ve B uç uca, ortak kareden birleşir (16 sn); tekrar eden kare atılır, parlaklık ve renk farkı eşitlenir, kabin sesi iki
-klip arasında 0,3 sn çapraz geçirilir. Sonra FFmpeg ile ses dengesi (−14 LUFS), 1080×1920, 30 kare/sn. Veo tarif
+Klip A, cam kadrajı doldurunca kısa bir hareket bulanıklığı ve büyümeyle klip B'ye bağlanır (yaklaşık 16 sn); parlaklık ve
+renk farkı eşitlenir. Rüzgâr geçişte kesilir, kabin uğultusuna 0,3 sn çapraz geçilir. Sonra FFmpeg ile ses dengesi (−14 LUFS), 1080×1920, 30 kare/sn. Veo tarif
 yasaklasa da konuşma ekleyebiliyor; ses frekans görüntüsüyle denetlenir, konuşma varsa o aralık kesilir.
 
 İbre bozuk çıkarsa klip yenilenmez; ibre `kadran-ibresiz.svg` çizimine göre FFmpeg ile işlenir (kredisiz). Ters yöne

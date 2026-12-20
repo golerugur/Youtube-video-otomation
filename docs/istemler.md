@@ -2423,3 +2423,21 @@ Uygulama notu (İ-142…İ-144): önceki yakın çekim karesi bırakıldı, haz�
 dört kare daha üretildi (0 kredi; biri ilk denemede Flow'da başarısız oldu): direksiyon boşluğundan kadran, sağ camdan giriş,
 yakınlaşmış dönen ibre, konsola vuruş. Storyboard depo dışında hazırlandı ve gönderildi; geçiş ve final kararı kullanıcıya
 soruldu. Klip üretilmedi, Flow kredisi harcanmadı.
+
+## İ-145 · 20 Aralık 2026 · Storyboard onayı: geçiş A, final A
+
+Storyboard'un altındaki yanıt düğmesinden gönderildi. Soru: "Storyboard'u önerdiğim seçeneklerle (geçiş A, final A)
+onaylıyor musunuz?"
+
+> Evet, A ve A
+
+Bağlayıcı noktalar
+
+1. Storyboard onaylanmıştır: drone açık sağ cama kadar gelir, kısa bir hareket bulanıklığıyla direksiyon boşluğuna geçilir.
+2. Final yalnızca ibredir; kimse tepki vermez, konsola vurulmaz.
+3. Claude'un çıkarımı: iki klip bu karelerle kurulur (A: plakalı drone → sağ cam; B: direksiyon boşluğu → yakınlaşmış
+   kadran), klip başına 10 Flow kredisi. Gönder düğmesine kullanıcı basar.
+
+Uygulama notu (İ-145): klip tarifleri karara göre yeniden yazıldı. Klip A Flow'da kuruldu: Veo 3.1 Lite, 720p, 8 sn, 9:16, x1;
+başlangıç plakalı drone karesi, bitiş sağ cam karesi. Ekrandaki tutar 10 kredi. Gönderilmedi; gönder düğmesine kullanıcı
+basar. Klip B, istem kutusu boşalınca kurulacak.
