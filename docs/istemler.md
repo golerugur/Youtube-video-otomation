@@ -2647,3 +2647,34 @@ izin verilen üçüncü kare gerekmedi. Sürücünün gözüne dönüş kaldır�
 gerçek görünümlü kadranın üstünde, saat yönünde, sabit hızda (saniyede 2,65 tur; referans reel'de ölçülen yaklaşık 2,75) dönüyor. 2. sürüm
 `kurgu\kac-basiyoruz-2-1080.mp4` olarak yazıldı (16,42 sn, 1080×1920, −14,0 LUFS), 1. sürüm silinmedi. Geçişler kare kare ve hız
 ölçümüyle denetlendi; ses kulakla dinlenmedi. Video kullanıcıya gönderildi, onayı soruldu.
+
+## İ-160 · 20 Aralık 2026 · 4 ile 5. saniye arası
+
+2. sürüm gönderildikten sonra yazıldı; cümle yarım görünüyor. Rapordaki soru: "Yeni sürüm böyle uygun mu?"
+
+> 4 ile 5. saniye arasını
+
+Bağlayıcı noktalar
+
+1. Kullanıcı videonun 4–5. saniyelerini işaret ediyor.
+2. Claude'un çıkarımı: ne istendiği yazılmadı; soruya yanıt olduğu için bu aralıkta düzeltme istendiği varsayılır. Önce aralık
+   kare kare incelenir. Kusur açıksa kredisiz düzeltilir, değilse neyin değişeceği sorulur.
+
+## İ-161 · 20 Aralık 2026 · 4–5. saniyede direksiyon yamuk, geçiş yapay
+
+İ-160 işlenirken, tur ortasında gönderildi.
+
+> 4 ile 5. saniye arasında direksiyon yanıt başlıyor. Aradaki geçiş yapay duruyor. Onu düzelt.
+
+Bağlayıcı noktalar
+
+1. 4–5. saniyeler arasındaki geçiş yapay duruyor; düzeltilir.
+2. Claude'un çıkarımı: "yanıt başlıyor" yazım hatasıdır, "yamuk başlıyor" demektir (İ-158'deki "direksiyon bir yamuk
+   duruyor" ile aynı şikâyet). İ-158'deki "4. saniye" 8,4. saniyedeki dönüş sanılmıştı; asıl yer dışarıdan cama yaklaşma
+   bölümüdür.
+
+Uygulama notu (İ-160, İ-161): sorun 4–5. saniyedeydi. Drone klibinden iç klibe geçiş 10 kare boyunca üst üste eriyordu. İki
+kamera farklı yükseklikte olduğu için direksiyon drone klibinde yamuk görünüyordu, geçişte el ve direksiyon çiftleşiyordu.
+Geçiş 4,2. saniyeye alındı ve piksel eşlemeli yapıldı: iç mekân hareket alanıyla kayıyor, cam üst kenarı ve camın arka-alt
+kenarı ayrı katman olarak kayıyor. 3. sürüm `kurgu\kac-basiyoruz-3-1080.mp4` olarak yazıldı (16,42 sn, 1080×1920, −13,9
+LUFS); 1. ve 2. sürüm silinmedi. Kredi harcanmadı. Ses kulakla dinlenmedi. Video kullanıcıya gönderildi, onayı soruldu.

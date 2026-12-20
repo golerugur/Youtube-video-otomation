@@ -258,3 +258,35 @@ Video: `%USERPROFILE%\Videos\video-otomasyon\kac-basiyoruz\kurgu\kac-basiyoruz-2
 Öğrenilenler: farklı açıdan iki görüntüyü bükerek bağlamak yapay durur; aynı açıda, daha ayrıntılı bir kareye yaklaşmak gerçekçi
 kalır. Üst üste binen iki görüntüde yakındaki nesneler (el, direksiyon) konsoldan farklı kayar; her pikselin hareketi ayrı
 ölçülmezse el çift görünür.
+
+## Kurgu, 3. sürüm (20 Aralık 2026, kredisiz; İ-160, İ-161)
+
+Video: `%USERPROFILE%\Videos\video-otomasyon\kac-basiyoruz\kurgu\kac-basiyoruz-3-1080.mp4` (16,42 sn, 1080×1920, 24 kare/sn;
+−13,9 LUFS, tepe −1,5 dB). 1. ve 2. sürüm silinmedi. Betikler `betik\surum-3\` altında.
+
+**Neden:** 2. sürümde drone klibinden iç klibe geçiş 5,3. saniyedeydi ve 10 kare boyunca iki görüntü üst üste eriyordu. İki
+kamera farklı yükseklikte olduğu için direksiyon drone klibinde yamuk, iç klipte düz görünüyordu; geçişte el ve direksiyon
+çiftleşiyordu. Drone, geçişten önce yaklaşık bir saniye camın önünde dijital yakınlaşmayla bekliyordu.
+
+| Zaman | Görüntü | Yöntem |
+|---|---|---|
+| 0–2,9 sn | Drone arkadan gelir | Klip A, olduğu gibi |
+| 2,9–4,2 sn | Yana döner, cama hızla yaklaşıp yavaşlar | Klip A + ek yakınlaşma; hız iç mekânda ölçüldü |
+| 4,2–4,7 sn | Camdan girer | Klip A → klip C, piksel eşlemeli geçiş (12 kare) |
+| 4,7–5,1 sn | İçeride ilerler | Klip C, 12–21. kareler |
+| 5,1–16,4 sn | Kadrana yaklaşma ve dönen ibre | 2. sürümle aynı, kadran çekimi 0,7 sn uzadı |
+
+Geçişte üç katman ayrı tutuldu:
+- **İç mekân** (direksiyon, el, torpido): her piksel iki klip arasındaki hareket alanıyla kendi yerine kayar, aynı anda iki
+  görüntü görünmez.
+- **Cam üst kenarı ve tavan:** kenar drone klibindeki yerinden iç klipteki yerine kayar. Altında kalan tavan döşemesi yalnızca
+  iç klipten gelir. Tavanın kendisi hareket yönünde bulanıklaşır ve iki klip arasında 3 karede değişir.
+- **Camın arka-alt kenarı (sol):** iki klipte de eğik çizgi olarak ölçüldü. Sol alttan içeri kayar.
+
+Denetim: yaklaşma hızı saniyede kare başına %2,6'dan 12 karede düşer, camın önünde 2–3 kare duraksar, içeride %0,5'e çıkar.
+Siyah ya da donmuş kare yok. 106. karede bagaj demirinde çok kısa bir geçiş izi kaldı. Ses 0,67 sn öne kaydırıldı ve kulakla
+dinlenmedi.
+
+Öğrenilenler: farklı yükseklikten çekilmiş iki klip üst üste eritilerek bağlanmaz. Uzak nesneler hareket alanıyla, yakın
+kenarlar (cam çerçevesi, direk) ayrı katman olarak kaydırılır. Bir klibin kendi hızı, çerçeveyi dışarıda bırakan bir bölgede
+ölçülür; aksi hâlde hız eğrisi yanlış kurulur.
