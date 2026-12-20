@@ -259,7 +259,7 @@ Video: `%USERPROFILE%\Videos\video-otomasyon\kac-basiyoruz\kurgu\kac-basiyoruz-2
 kalır. Üst üste binen iki görüntüde yakındaki nesneler (el, direksiyon) konsoldan farklı kayar; her pikselin hareketi ayrı
 ölçülmezse el çift görünür.
 
-## Kurgu, 3. sürüm (20 Aralık 2026, kredisiz; İ-160, İ-161)
+## Kurgu, 3. sürüm (20 Aralık 2026, kredisiz; İ-160, İ-161; 21 Aralık 2026'da onaylandı, İ-162)
 
 Video: `%USERPROFILE%\Videos\video-otomasyon\kac-basiyoruz\kurgu\kac-basiyoruz-3-1080.mp4` (16,42 sn, 1080×1920, 24 kare/sn;
 −13,9 LUFS, tepe −1,5 dB). 1. ve 2. sürüm silinmedi. Betikler `betik\surum-3\` altında.

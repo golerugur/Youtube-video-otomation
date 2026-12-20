@@ -1,7 +1,7 @@
 # Dönen ibre — referans reel analizi ve uyarlama önerisi
 
 İ-128 için hazırlandı (20 Aralık 2026). Amaç: paylaşımın yapısını ve espri kalıbını çıkarmak, aynı kalıpla yeni bir
-video üretmek. Özgün görüntü, ses ve müzik kopyalanmaz. Durum: analiz bitti; senaryo kullanıcının fikriyle yeniden yazıldı (İ-133), klipler Google Flow'da üretildi (İ-134), kurgu bitti (İ-157); kullanıcı onayı bekleniyor.
+video üretmek. Özgün görüntü, ses ve müzik kopyalanmaz. Durum: analiz bitti; senaryo kullanıcının fikriyle yeniden yazıldı (İ-133), klipler Google Flow'da üretildi (İ-134), kurgu bitti (İ-157); 3. sürüm kullanıcı tarafından onaylandı (İ-162). Yayın istenmedi.
 
 ## Kaynak
 
@@ -61,7 +61,7 @@ Flow'da, ücretsiz (İ-134); tarifler ve adımlar `referanslar/donen-ibre-flow.m
 **Sonradan değişenler (geçerli olan budur):** konsola vuruş ve ibrenin durması yok (İ-145); kamera açık yan camdan kesintisiz girer,
 kapı hep kapalıdır (İ-148, İ-149); ibre baştan sona aynı hızda, saat yönünde döner (İ-150). İki klip yerine üç klip kullanıldı.
 Sürücünün gözüne dönüş de kalktı: kamera camdan girdiği çizgide, yolcu tarafından kadrana yaklaşır (İ-158, İ-159).
-Gerçekleşen zaman çizelgesi `referanslar/donen-ibre-flow.md`, "Kurgu, 2. sürüm" bölümündedir.
+Gerçekleşen zaman çizelgesi `referanslar/donen-ibre-flow.md`, "Kurgu, 3. sürüm" bölümündedir (onaylanan sürüm).
 
 **Tek cümle:** Görkemli bir otomobil reklamı gibi başlar; kamera camdan içeri dalınca hız ibresinin vantilatör gibi
 döndüğü görülür.
