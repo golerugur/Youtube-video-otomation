@@ -1,7 +1,7 @@
 # Dönen ibre — referans reel analizi ve uyarlama önerisi
 
 İ-128 için hazırlandı (20 Aralık 2026). Amaç: paylaşımın yapısını ve espri kalıbını çıkarmak, aynı kalıpla yeni bir
-video üretmek. Özgün görüntü, ses ve müzik kopyalanmaz. Durum: analiz bitti; senaryo ve kare onay bekliyor, üretim yok.
+video üretmek. Özgün görüntü, ses ve müzik kopyalanmaz. Durum: analiz bitti; senaryo kullanıcının fikriyle yeniden yazıldı (İ-133), üretim Google Flow'da yapılacak (İ-134).
 
 ## Kaynak
 
@@ -52,7 +52,45 @@ sn arası daha kısık. Hangi parça olduğu ve söz geçip geçmediği bilinmiy
 6. **Gerçeklik.** Damlalı cam, sallanan süs, titreyen telefon. Parlak bir çekim olsa espri kurgu sanılırdı.
 7. **Dikişsiz döngü.** Yolda başlar, yolda biter.
 
-## Uyarlama önerisi: "Kaç basıyoruz?"
+## Senaryo: "Kaç basıyoruz?" (geçerli sürüm, İ-133, İ-134)
+
+Fikir kullanıcının: dışarıdan drone çekimi, sağ camdan içeri giriş, kadran. Senaryo ve yönetmenlik Claude'un.
+16 sn, dikey 9:16, sesli, konuşmasız. Araba kullanıcının sarı vosvosu (`referanslar/vosvos-arac.md`). Üretim Google
+Flow'da, ücretsiz (İ-134); tarifler ve adımlar `referanslar/donen-ibre-flow.md` içinde.
+
+**Tek cümle:** Görkemli bir otomobil reklamı gibi başlar; kamera camdan içeri dalınca hız ibresinin vantilatör gibi
+döndüğü görülür.
+
+**Yönetmen notu.** Espri karşıtlıktan doğar. İlk yarı ciddidir: geniş yol, alçak güneş, süzülen drone. Müzik yok,
+göz kırpma yok. İkinci yarı da ciddi çekilir; komik olan yalnızca ibredir. Sürücü şaşırmaz, konsola iki kez vurur,
+herkesin eski arabada yaptığı gibi. İbre durur, izleyen "düzeldi" der, ibre bu kez daha hızlı döner.
+
+| Zaman | Görüntü | Kamera | Ses |
+|---|---|---|---|
+| 0–3 sn | Bozkırda dümdüz uzun yol, ikindi güneşi. Sarı vosvos tek başına gidiyor. | Drone, sağ arka çaprazdan, 4–5 m yükseklik; arabayla aynı hızda süzülür | Rüzgâr, uzaktan hava soğutmalı motor |
+| 3–5 sn | Araba büyür; açık sağ cam kadrajı doldurur. | Alçalır, arabanın sağına yanaşır, hızını kesmeden cama yönelir | Motor yaklaşır, lastik sesi |
+| 5–8 sn | Cam çerçevesinden geçiş; sarı konsol, direksiyon, sürücünün eli. | Kesintisiz dalış, içeride yavaşlayıp göstergeye döner | Rüzgâr bir anda kesilir; kabin uğultusu, hafif tıkırtılar |
+| 8–12 sn | Kadran: ibre fırıl fırıl dönüyor. Yol sakin, sürücü sakin. | Sabit, yalnızca motor titreşimi | İbrenin ince vızıltısı |
+| 12–13 sn | Sürücünün eli, kadranı kapatmadan, konsolun üstüne iki kez vurur. İbre **durur**. | Sabit | İki tıkırtı, sonra sessizlik |
+| 13–16 sn | Bir an sonra ibre daha da hızlı dönmeye başlar. | Sabit | Vızıltı geri gelir, yükselir |
+
+**Çekim planı.** İki klip, ortak kareyle birleşir; birleşme yeri belli olmaz.
+
+- Klip A, 8 sn: başlangıç karesi D-1 (drone), bitiş karesi D-2 (içeride gösterge).
+- Klip B, 8 sn: başlangıç karesi klip A'nın gerçek son karesi (D-2'nin karşılığı); ibre, vuruş, daha hızlı dönüş.
+- Kredi tek denemeye yetiyor (İ-135): deneme payı ücretsiz kare aşamasında kullanılır, klip yenilemeye güvenilmez.
+
+**Gerçekçilik kuralları.** Belgesel gibi: doğal renk, hafif toz ve pus, küçük sarsıntı, derin renk düzeltmesi yok.
+Sürücünün yüzü görünmez; yalnızca eli ve kolu. Marka, amblem, yazı ve okunur plaka yok.
+
+**Kadran.** Siyah, beyaz rakamlı (20–160), ince beyaz ibreli (İ-130 görseli). Arabanın kendi kadranı açık renkli;
+siyah kadran bilinçli bir tercihtir, çünkü beyaz ibre telefonda da seçilir. Satıcının filigranı taşınmasın diye
+kadran `kadran-temiz.png` olarak yeniden çizildi.
+
+**Yedek yol.** Video modeli ibreyi düzgün döndüremezse klip B'de kamera sabit tutulur, ibre FFmpeg ile bu temiz
+kadran çizimine göre ayrıca işlenir (kredisiz).
+
+## Önceki taslak (kullanılmıyor): bisikletli amca
 
 15 sn, dikey, tek çekim, telefonla yolcu koltuğundan çekilmiş gibi. Araba: **kullanıcının kendi sarı vosvosu** (İ-129,
 KR-038); iç ve dış ayrıntısı `referanslar/vosvos-arac.md` içinde. Tek büyük yuvarlak hız göstergesi bu espriye özgün
@@ -73,7 +111,7 @@ büyür ve video kopya olmaktan çıkar.
 Alınmayacak olan: özgün görüntü, şarkı, arabanın markası ve amblemi, konsoldaki ürün. Müzik istenirse kullanıcı
 yayınlarken platformun kendi kütüphanesinden ekler.
 
-## Maliyet (ücretsiz tahmin, 20 Aralık 2026)
+## Maliyet, Higgsfield (kullanılmıyor; ücretsiz tahmin, 20 Aralık 2026)
 
 | Adım | Model | Kredi |
 |---|---|---|

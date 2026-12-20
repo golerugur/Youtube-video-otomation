@@ -2247,3 +2247,68 @@ Bağlayıcı noktalar
 1. Senaryo kullanıcının kendi fikriyle başlar; "bisikletli amca" taslağı esas alınmaz.
 2. Claude'un çıkarımı: fikir bu iletide yazılmadı; anlatılması beklenir. O zamana kadar senaryo yazılmaz, üretim
    yapılmaz.
+
+## İ-133 · 20 Aralık 2026 · Drone çekimi, sağ camdan içeri, kadran
+
+"Fikriniz nedir?" sorusuna yanıt olarak yazıldı.
+
+> arabayı önce dışardan uzun yolda gidiyomuş gibi gösterip drone çekimi gibi olabilir . sağ camdan içeri girip sonra kadranı gösterebilir. sen iyi bir senaryo ve görsellerle daha güzel bir hale getir. kendini senarist gibi düşün . iyi bir yönetmen ve çok iyi bir kameraman gibi düşün. çekim kalitesi çok fazla olmasına gerek yok. ama ultra gerçekçi olmasına özen göster. kurguyu yap ve uygula.
+
+Bağlayıcı noktalar
+
+1. Video dışarıdan, drone çekimi gibi başlar; araba uzun yolda gider.
+2. Kamera sağ camdan içeri girer, sonra kadranı gösterir.
+3. Senaryo, yönetmenlik ve kamera Claude'a bırakılmıştır; görsellerle güzelleştirilir.
+4. Çekim kalitesinin çok yüksek olması gerekmez, ama görüntü ultra gerçekçi olur.
+5. Kurgu yapılır ve uygulanır.
+6. Claude'un çıkarımı: "uygula", fiyatı daha önce söylenmiş kare üretimini (kare başına 1,5 kredi) ve bunun için arabanın
+   karelerinin Higgsfield'a yüklenmesini kapsar; aylık tavanın aşıldığı da önceden söylenmişti. Klip üretimi, önceki
+   iletide "kareyi beğenirseniz" koşuluyla anlatıldığı için K2 onayını bekler. Kadran seçimi Claude'a kalmıştır.
+
+## İ-134 · 20 Aralık 2026 · Google Flow ile ücretsiz
+
+İ-133 işlenirken, tur ortasında gönderildi.
+
+> google flowu öğrenmiştin onunla ücretsiz üret 15-20 saniye yeterli olur.
+
+Bağlayıcı noktalar
+
+1. Üretim Higgsfield'da değil, Google Flow'da yapılır.
+2. Ücretsiz üretilir; kredi ya da para harcanmaz.
+3. Süre 15–20 saniye yeterlidir.
+4. Claude'un çıkarımı: Higgsfield'a yükleme ve üretim durdurulur. Flow, kullanıcının Google hesabıyla oturum açmayı
+   gerektirir; oturumu kullanıcı açar. Ücretsiz hak yetmezse satın alma yapılmaz, kullanıcıya söylenir.
+
+## İ-135 · 20 Aralık 2026 · İki klip, tek seferde, bağlantı iyi olsun
+
+İ-134 işlenirken, kullanıcı Google oturumunu açarken tur ortasında gönderildi.
+
+> 8 saniyelik iki  video oluşturup birleştirirsen kredi yeterli olur . sonra onları birleştirirsin. görüntüde videoda aksilikler olmasıtek seferde çıktıyı almamız lazım . çünkü kredi sadece tek sefere yetecek şekilde sahneler arası bağlantıyı iyi yap.
+
+Bağlayıcı noktalar
+
+1. 8 saniyelik iki video üretilir ve birleştirilir.
+2. Kredi yalnızca tek denemeye yeter; çıktı ilk seferde, görüntüde aksilik olmadan alınmalıdır.
+3. Sahneler arası bağlantı iyi olur.
+4. Claude'un çıkarımı: bütün deneme payı ücretsiz kare aşamasında kullanılır; kareler kusursuz olmadan video
+   gönderilmez. Klip B'nin ilk karesi, klip A'nın gerçek son karesi olur. Riskli hareket azaltılır (el kadranın
+   önüne gelmez, kamera sabit), ibre bozulursa yeni kredi harcamadan FFmpeg ile düzeltilir.
+
+Uygulama notu (İ-133…İ-135): senaryo kullanıcının fikriyle yeniden yazıldı (`referanslar/donen-ibre.md`): 16 sn, iki klip;
+drone çekimi, sağ camdan giriş, dönen ibre. Flow üretim paketi `referanslar/donen-ibre-flow.md` içinde, KR-039 yazıldı. Kadran,
+satıcı filigranı taşınmasın diye temiz bir çizim olarak yeniden yapıldı (depo dışında). Higgsfield için yükleme adresleri
+alınmıştı, ama Flow isteği gelince hiçbir dosya gönderilmedi. Flow, uygulamanın tarayıcısında Google girişi istedi; oturum
+henüz açılmadı. Hiçbir servise yükleme yapılmadı, kare ve klip üretilmedi, kredi harcanmadı.
+
+## İ-136 · 20 Aralık 2026 · Kaldığın yerden devam
+
+Bağlam sıkıştırmasının hemen ardından gönderildi; uygulamanın hata sonrası devam iletisi olabilir (Claude'un çıkarımı).
+
+> Siz çalışırken bir sorun oluştu. Lütfen kaldığınız yerden devam edin.
+
+Bağlayıcı noktalar
+
+1. İş kaldığı yerden sürdürülür: Flow oturumu denetlenir, bekleyen kayıtlar tamamlanır.
+
+Uygulama notu: Flow yeniden açıldı; "Google Flow ile oluştur" düğmesi yine Google giriş sayfasına yönlendirdi, yani oturum
+kapalı. Girişi kullanıcı yapar; kare üretimi bunu bekliyor.

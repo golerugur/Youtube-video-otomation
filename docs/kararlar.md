@@ -46,6 +46,7 @@ değişen karar yeni satırla yazılır ve eskisine atıf yapar. Kodlar `KR-` il
 | KR-036 | 8 Aralık 2026 | Faz 6 başladı. | Faz 5 kapandı (KR-035) | Kullanıcı (İ-099) |
 | KR-037 | 8 Aralık 2026 | S6: yayın 1. basamakta başlar. Yayın paketini Claude (Yayıncı) hazırlar, videoyu kullanıcı kendi platform hesabından yükler. 2. basamak (n8n'in YouTube'a özel ve zamanlı yüklemesi) n8n'de YouTube kimliği olmadığı için açılmadı; 3. basamak (ücretli aracı servis) seçilmedi. Yayın dosyaları depo dışında, filmin klasöründe `yayin\` altında durur. | Kurulumsuz ve ücretsiz; plan 1 ile başlamayı öneriyordu | Kullanıcı (İ-100) |
 | KR-038 | 20 Aralık 2026 | "Kaç basıyoruz?" (dönen ibre uyarlaması) videosunda araç kullanıcının kendi sarı vosvosudur; gerçek iç ve dış görünüş `referanslar/vosvos-arac.md` kaydından alınır. Video ve kareler depo dışında, `%USERPROFILE%\Videos\video-otomasyon\vosvos-arac\` altında durur. Üretim onayı ayrıca sorulur. | Kullanıcı aracın iç ve dış videolarını verdi | Kullanıcı (İ-129, İ-130) |
+| KR-039 | 20 Aralık 2026 | "Kaç basıyoruz?" videosu Higgsfield yerine Google Flow'da, ücretsiz hakla üretilir: kareler Nano Banana 3 (0 kredi), iki 8 sn klip Veo 3.1 Lite 720p (klip başına 10, günlük hak 50 kredi). Süre 16 sn. Satın alma yapılmaz. Oturumu ve videoda gönderme düğmesini kullanıcı kullanır (`referanslar/donen-ibre-flow.md`). KR-024 ve KR-028 diğer üretimler için geçerli kalır. | Kullanıcı ücretsiz üretim istedi; Higgsfield'da aylık tavan aşılmıştı | Kullanıcı (İ-134) |
 
 ## Onay bekleyen kararlar
 
