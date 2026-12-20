@@ -2222,3 +2222,16 @@ konsol düzeni mavi vosvosunkiyle aynı (yuvarlak hız göstergesi, yanında ayr
 görünüyor ve rakamları okunmuyor. Gönderilen siyah kadran bundan farklı: beyaz ibreli, yakıt göstergesi içinde.
 Senaryo gerçek araca göre güncellendi (aynadan sarkan süs çıktı), KR-038 yazıldı. Videoların sesi dinlenmedi. Hiçbir
 servise yükleme yapılmadı, kredi harcanmadı. Kadran seçimi ve başlangıç karesi kullanıcıya soruldu.
+
+## İ-131 · 20 Aralık 2026 · "Hazırım" de, senaryo ve video birlikte
+
+Araç kaydı raporunun ardından yazıldı. Rapordaki soru: "Başlangıç karesini hangi kadranla üreteyim? (1,5 kredi)"
+
+> hepsini ezberlediğinde hazırım de seninle hem senaryo hem de videoyu oluşturacağız
+
+Bağlayıcı noktalar
+
+1. Araç ve gösterge kaydı tamamlanınca Claude "hazırım" der.
+2. Senaryo da video da kullanıcıyla birlikte oluşturulur.
+3. Claude'un çıkarımı: "Kaç basıyoruz?" senaryosu onaylanmış değil, taslaktır; önce senaryo birlikte netleşir. Kadran
+   sorusu yanıtlanmadı, kare üretimi için onay verilmedi; üretim yapılmaz (kural 3).
