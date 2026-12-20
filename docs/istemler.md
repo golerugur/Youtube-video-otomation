@@ -2235,3 +2235,15 @@ Bağlayıcı noktalar
 2. Senaryo da video da kullanıcıyla birlikte oluşturulur.
 3. Claude'un çıkarımı: "Kaç basıyoruz?" senaryosu onaylanmış değil, taslaktır; önce senaryo birlikte netleşir. Kadran
    sorusu yanıtlanmadı, kare üretimi için onay verilmedi; üretim yapılmaz (kural 3).
+
+## İ-132 · 20 Aralık 2026 · Senaryo için kullanıcının fikri
+
+"Senaryoya hangi fikirle başlayalım?" sorusunun altındaki yanıt düğmesinden gönderildi.
+
+> Benim fikrim var
+
+Bağlayıcı noktalar
+
+1. Senaryo kullanıcının kendi fikriyle başlar; "bisikletli amca" taslağı esas alınmaz.
+2. Claude'un çıkarımı: fikir bu iletide yazılmadı; anlatılması beklenir. O zamana kadar senaryo yazılmaz, üretim
+   yapılmaz.
