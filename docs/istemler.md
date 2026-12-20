@@ -2441,3 +2441,18 @@ Bağlayıcı noktalar
 Uygulama notu (İ-145): klip tarifleri karara göre yeniden yazıldı. Klip A Flow'da kuruldu: Veo 3.1 Lite, 720p, 8 sn, 9:16, x1;
 başlangıç plakalı drone karesi, bitiş sağ cam karesi. Ekrandaki tutar 10 kredi. Gönderilmedi; gönder düğmesine kullanıcı
 basar. Klip B, istem kutusu boşalınca kurulacak.
+
+## İ-146 · 20 Aralık 2026 · Klip A gönderildi
+
+"Chrome'daki Flow sekmesinde gönder (→) düğmesine bastınız mı?" sorusunun altındaki yanıt düğmesinden gönderildi.
+
+> Bastım, devam et
+
+Bağlayıcı noktalar
+
+1. Kullanıcı klip A'yı Flow'da gönderdiğini bildirir.
+2. Klip A'nın üretimi denetlenir, klip B Flow'da kurulur; klip B'nin gönder düğmesine yine kullanıcı basar.
+
+Uygulama notu: klip A üretildi (10 Flow kredisi) ve Flow'da kare kare denetlendi; akış storyboard'a uyuyor, bozulma
+görülmedi. Ses dinlenmedi, dosya indirilmedi. Klip B aynı ayarlarla kuruldu (başlangıç direksiyon boşluğu, bitiş yakınlaşmış
+kadran; 10 kredi), gönderilmedi.

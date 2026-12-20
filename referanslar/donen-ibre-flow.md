@@ -121,7 +121,10 @@ yakınlaşma. İki karar kullanıcıya soruldu:
 - **Final:** A) yalnızca ibre (öneri); B) konsola vurulur, ibre durur, daha hızlı döner.
 
 **Karar (İ-145):** geçiş A, final A. Klip A 20 Aralık 2026, 18.03'te Flow'da kuruldu (Veo 3.1 Lite, 720p, 8 sn, 9:16, x1,
-ekrandaki tutar 10 kredi), kullanıcının göndermesini bekliyor; klip B, A gönderilince kurulur. Aşağıdaki iki tarif bu karara göredir.
+ekrandaki tutar 10 kredi), kullanıcı gönderdi (İ-146); üretim iki
+dakikadan kısa sürdü. Flow'da on altı kareyle denetlendi: araba, port bagaj ve plaka bozulmuyor, drone 3,7. saniyede açık sağ
+cama varıyor, sonrası neredeyse sabit. Kurguda klip A yaklaşık 4,5–5. saniyede kesilir. Klip B aynı ayarlarla kuruldu,
+kullanıcının göndermesini bekliyor. Aşağıdaki iki tarif bu karara göredir.
 
 ## Klip A tarifi (başlangıç plakalı drone, bitiş sağ cam, 8 sn)
 
