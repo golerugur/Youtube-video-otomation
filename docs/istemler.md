@@ -2584,3 +2584,17 @@ Bağlayıcı noktalar
 Uygulama notu (İ-151…İ-155): ikinci klip kullanıcı "indirdim" dediğinde henüz üretiliyordu; diske inmedi. Flow'da kare kare
 incelendi ve elendi. Yeni prompt yazıldı, üçüncü deneme Flow'da kuruldu (Veo 3.1 Lite, 720p, 8 sn, 9:16, x1; ekrandaki tutar
 10, hesapta kalan 10 kredi). Gönderilmedi; gönder düğmesine kullanıcı basar.
+
+## İ-156 · 20 Aralık 2026 · Promptun Türkçesi
+
+Üçüncü denemenin promptu İngilizce olarak yapıştırılıp altına yazıldı. Yapıştırılan metin, `referanslar/donen-ibre-flow.md`
+içindeki "Prompt (3. deneme)" ile aynıdır.
+
+> SHOT: one continuous photorealistic take, vertical 9:16, natural lens, deep focus, documentary look. SCENE: a yellow vintage car cruises at constant speed along an empty straight road through golden steppe, warm late-afternoon light. CAMERA: a slow, perfectly smooth push-in, straight ahead on one line at one constant speed. The view starts right beside the car, looking in through the open side window at the steering wheel and the yellow dashboard, and glides forward through this opening into the cabin. The yellow frame around the view simply grows larger and passes out of the picture on all four sides. The view then settles above the front seat, close to the steering wheel and the dashboard. ACTION: only the viewpoint moves. The whole car is one solid, rigid object, exactly as in the first picture; every part keeps its shape, size and place. The driver sits completely still, both hands resting on the steering wheel. Only the road and the dry grass stream past outside. SOUND: rushing wind that softens into a quiet cabin hum, steady old engine. Ambient sound only.
+>
+> türkçesini göster
+
+Bağlayıcı noktalar
+
+1. Promptun tam Türkçe çevirisi gösterilir.
+2. Claude'un çıkarımı: bu bir çeviri isteğidir; Flow'daki prompt değiştirilmez, üretim yapılmaz.
